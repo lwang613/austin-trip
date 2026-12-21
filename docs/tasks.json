@@ -1,0 +1,31 @@
+[
+{"group":"Book today or tomorrow","items":[
+ {"id":"franklin","t":"Franklin Barbecue preorder","when":"Pickup Fri Jan 1, 11:00–11:30","get":"6–7 lb of mixed meat plus sides, for 9 people. You pay in full online.","after":"Forward the confirmation to Samuel and Hyrum. They pick it up.","links":[["Order","https://preorder.franklinbbq.com"]]},
+ {"id":"bamboo","t":"Bamboo House, Christmas Eve","when":"Thu Dec 24, 4:45 pm, 12 people","get":"Ask: Are you open Christmas Eve, and until when? Can you seat 12 with 3 little ones at 4:45? Can you hold 2 Peking ducks?","after":"If they won't hold a table, send two people at 4:15 to get in line. If they're closed, swap: Old Alley on Dec 24, Bamboo House on Sat Jan 2.","links":[["Call (682) 428-7846","tel:+16824287846"]]},
+ {"id":"dune","t":"Dune: Part Three, 5 tickets","when":"Tue Dec 29, the show closest to 12:15–12:30","get":"AMC Dine-In Tech Ridge 10. You, Yu Pei, Samuel, Hyrum, Ben. Join AMC Stubs (free) first for 50% off Tuesdays.","after":"If Dec 29 times aren't posted yet, check again the day after Christmas.","links":[["AMC Tuesday deal","https://www.amctheatres.com/discount-tuesdays"],["Showtimes","https://www.fandango.com/amc-dine-in-tech-ridge-10-aaysf/theater-page?format=all"]]},
+ {"id":"spa","t":"Spa for Mom and Yu Pei","when":"Wed Dec 30, 10:00 am, 2 people","get":"Viva Day Spa, Domain Northside. They need to be done by about 12:00 for lunch.","links":[["Call (512) 361-2558","tel:+15123612558"],["Book online","https://www.vivadayspa.com/book-an-appointment-online/"]]},
+ {"id":"skate","t":"Ice skating, 3 tickets","when":"Sun Dec 27, 7:00 pm session","get":"Long Center rink. Samuel, Hyrum, Ben. $25–33 each, skates included.","after":"Send them the tickets and the waiver link.","links":[["Tickets","https://thelongcenter.org/icerink/"]]},
+ {"id":"depot","t":"Home Depot Kids Workshop","when":"Sat Jan 2, 9:00 am, 2 kids","get":"Free. Register your older one and Ben for the Claw Machine Bank.","links":[["Register","https://www.homedepot.com/c/kids-workshop"]]},
+ {"id":"gym","t":"Gold's Gym guest passes","when":"Dec 24, 28 and 30, 7:00 am","get":"Ask: What are your Christmas Eve hours? Can I bring Thomas, Samuel, Hyrum and a 12-year-old, and what does it cost? Does his parent need to sign a waiver?","links":[["Call (512) 222-6131","tel:+15122226131"]]}
+]},
+{"group":"Book by Sat Dec 26","items":[
+ {"id":"titaya","t":"Titaya's Thai","when":"Wed Dec 30, 6:00 pm, 5 people","get":"Dad, Mom, Samuel, Hyrum, Ben. Ask if they take a reservation for 5.","after":"If not, have them arrive at 5:30.","links":[["Call (512) 458-1792","tel:+15124581792"]]},
+ {"id":"alley","t":"Old Alley Hot Pot, farewell dinner","when":"Sat Jan 2, 4:45 pm, 9 people","get":"Ask for one big table and a high chair.","after":"They open at 4:30 on weekdays, so call after that.","links":[["Call (512) 582-0088","tel:+15125820088"]]},
+ {"id":"thinkery","t":"Thinkery tickets","when":"Sat Dec 26, 10:45 am and Wed Dec 30, 9:45 am (opens at 10)","get":"Dec 26: Thomas, Joanna, Yu Pei + 3 kids. Dec 30: Dad, Hyrum, Ben + your 2. Check for special holiday hours.","links":[["Hours + tickets","https://thinkeryaustin.org/visit-us"]]}
+]},
+{"group":"Before Wednesday morning","items":[
+ {"id":"house","t":"House ready by 11 am Wed Dec 23","get":"Cleaned, and Dec 23 – Jan 3 blocked on Airbnb and OwnerRez."},
+ {"id":"text","t":"Text everyone","get":"The house address, how to get in, the Wi-Fi, and their own link to this page.","copy":true},
+ {"id":"flights","t":"Thomas and Joanna book their flight home","get":"Tue Dec 29, leaving Austin after about 1:30 pm."},
+ {"id":"apps","t":"Set up rides","get":"Install the Tesla Robotaxi app and add a card. In Uber: Account > Settings > Ride Preferences > Autonomous vehicles."},
+ {"id":"pack","t":"Pack","get":"Kite, board games, your two car seats, pack-and-play, high chair, diaper bag."},
+ {"id":"cal","t":"Clear your calendar","get":"Delete the Ruiz Lab, weekly Ruiz and Prept meetings on Dec 25 and Jan 1."}
+]},
+{"group":"Order on the day","items":[
+ {"id":"p24","t":"Paprika + Chicha lunch","when":"Thu Dec 24, about 12:15","get":"30 tacos and boba for everyone. Samuel and Hyrum pick up. Check that both are open Christmas Eve."},
+ {"id":"p26","t":"Paprika + Chicha lunch","when":"Sat Dec 26, about 12:45","get":"25 tacos (al pastor day) and boba. Thomas picks up."},
+ {"id":"loro","t":"Loro dinner: just show up","when":"Sat Dec 26, 6:00 pm, 7 people","get":"No reservations. Order at the counter."},
+ {"id":"bins","t":"Roll the bins to the curb","when":"Tue Dec 29, evening"},
+ {"id":"p2","t":"Paprika + Chicha lunch","when":"Sat Jan 2, about 11:45","get":"25 tacos (al pastor day) and boba. Samuel and Hyrum pick up."}
+]}
+]

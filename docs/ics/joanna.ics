@@ -1,0 +1,452 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Austin trip//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Austin trip - Joanna
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7de0f5eda9d4a00bc52522e70da45a05@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261223T122500
+DTEND;TZID=America/Chicago:20261223T125500
+SUMMARY:Land at AUS\; Lucas picks you up
+LOCATION:Austin-Bergstrom International Airport\, 3600 Presidential Blvd\
+ , Austin\, TX 78719
+DESCRIPTION:Bring the baby's car seat for Lucas's car.\n\nWith: Thomas
+END:VEVENT
+BEGIN:VEVENT
+UID:7d04499cc124e1b8f6c21ca834d88129@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261223T130000
+DTEND;TZID=America/Chicago:20261223T134000
+SUMMARY:Drive to the house with Lucas
+LOCATION:The house
+DESCRIPTION:With: Thomas
+END:VEVENT
+BEGIN:VEVENT
+UID:8516eee24bc4078b511a87d3bddb3167@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261223T134500
+DTEND;TZID=America/Chicago:20261223T153000
+SUMMARY:Settle in + afternoon nap at the house
+LOCATION:The house
+END:VEVENT
+BEGIN:VEVENT
+UID:5b9caaae4aa2c9d7534483278f7e2ab8@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261223T184500
+DTEND;TZID=America/Chicago:20261223T194500
+SUMMARY:Dinner at home: Costco rotisserie chicken
+LOCATION:The house
+DESCRIPTION:With: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Lucas\, Yu 
+ Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:0012a6367f1f52b8421fe0b6006d6403@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261223T200000
+DTEND;TZID=America/Chicago:20261223T220000
+SUMMARY:Board game night
+LOCATION:The house
+DESCRIPTION:Kids in bed by 7:30. Quiet hours start at 10 pm.\n\nWith: Dad
+ \, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Lucas\, Yu Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:326fd3f6aba31e719ab3d5b60e155b49@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261224T091500
+DTEND;TZID=America/Chicago:20261224T104000
+SUMMARY:Morning nap (Thomas + Joanna's little one)
+LOCATION:The house
+END:VEVENT
+BEGIN:VEVENT
+UID:bb8696d8c58c1a3fd35e76a3557aaf8a@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261224T110000
+DTEND;TZID=America/Chicago:20261224T121500
+SUMMARY:Kite flying + playground: Mueller Lake Park
+LOCATION:Mueller Lake Park\, 4550 Mueller Blvd\, Austin\, TX 78723
+DESCRIPTION:Bring the kite. Big lawn plus a playground by the lake. Ride:
+  two cars\, plus an Uber for Samuel and Hyrum.\n\nWith: Dad\, Mom\, Thoma
+ s\, Samuel\, Hyrum\, Ben\, Lucas\, Yu Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:39e8fef61fed829244163ecc9732a634@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261224T131500
+DTEND;TZID=America/Chicago:20261224T140000
+SUMMARY:Lunch at home: Paprika + boba
+LOCATION:The house
+DESCRIPTION:With: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Lucas\, Yu 
+ Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:f4566f3af86e867e16b6527c4e0a0ce6@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261224T140000
+DTEND;TZID=America/Chicago:20261224T160000
+SUMMARY:Afternoon naps (E + Thomas & Joanna's little one)\; free time for
+  everyone else
+LOCATION:The house
+DESCRIPTION:With: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Lucas\, Yu 
+ Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:44a040ac4da8ab971620ce7c6df6f329@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261224T164500
+DTEND;TZID=America/Chicago:20261224T183000
+SUMMARY:Christmas Eve dinner: Bamboo House (Peking duck)
+LOCATION:Bamboo House\, 7010 Easy Wind Dr #100\, Austin\, TX 78752
+DESCRIPTION:The Peking duck is dine-in only and limited\, so be on time. 
+ Arcade games for the kids while you wait. Ride: two cars plus an Uber for
+  Samuel and Hyrum.\n\nWith: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, L
+ ucas\, Yu Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:7329026c791c22abbd7035c1b732f277@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261224T184500
+DTEND;TZID=America/Chicago:20261224T193000
+SUMMARY:Holiday lights walk: 37th Street
+LOCATION:W 37th St (Guadalupe to Speedway)\, Austin\, TX 78705
+DESCRIPTION:Free neighborhood light display\, about 10 minutes from Bambo
+ o House.\n\nWith: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Lucas\, Yu 
+ Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:c6b839df8bef3ec990ae28e6ffeaa5af@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261224T200000
+DTEND;TZID=America/Chicago:20261224T220000
+SUMMARY:Christmas Eve game night + gift wrapping
+LOCATION:The house
+DESCRIPTION:With: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Lucas\, Yu 
+ Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:4348ebbbb7e14c830bad28bea85a9f3a@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261225T073000
+DTEND;TZID=America/Chicago:20261225T090000
+SUMMARY:Christmas morning: gifts + breakfast
+LOCATION:The house
+DESCRIPTION:With: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Lucas\, Yu 
+ Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:c8c8119d3dbbe651532e213dc5acc264@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261225T093000
+DTEND;TZID=America/Chicago:20261225T110000
+SUMMARY:Morning nap (Thomas + Joanna's little one)
+LOCATION:The house
+END:VEVENT
+BEGIN:VEVENT
+UID:f58b3b1a388872f1fd382a5c4794f2ac@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261225T121500
+DTEND;TZID=America/Chicago:20261225T130000
+SUMMARY:Light lunch at home
+LOCATION:The house
+DESCRIPTION:With: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Lucas\, Yu 
+ Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:c8016eeabdeb348bc907554e524af4ca@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261225T131500
+DTEND;TZID=America/Chicago:20261225T151500
+SUMMARY:Afternoon naps (E + Thomas & Joanna's little one)\; free time for
+  everyone else
+LOCATION:The house
+DESCRIPTION:With: Thomas\, Yu Pei\, Ben\, Hyrum
+END:VEVENT
+BEGIN:VEVENT
+UID:d23e0f2c4610846e142cbf622e42ce96@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261225T153000
+DTEND;TZID=America/Chicago:20261225T164500
+SUMMARY:Christmas walk + kite: Walnut Creek Metropolitan Park
+LOCATION:Walnut Creek Metropolitan Park\, 12138 N Lamar Blvd\, Austin\, T
+ X 78753
+DESCRIPTION:Dad\, Mom and Samuel stay home to cook.\n\nWith: Thomas\, Hyr
+ um\, Ben\, Lucas\, Yu Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:39611897fe45152eb0b3f9773f2faef6@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261225T173000
+DTEND;TZID=America/Chicago:20261225T190000
+SUMMARY:Christmas dinner at home
+LOCATION:The house
+DESCRIPTION:With: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Lucas\, Yu 
+ Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:78aac68a0423dea6148085d2844d7fdd@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261225T193000
+DTEND;TZID=America/Chicago:20261225T220000
+SUMMARY:Christmas movie + board games
+LOCATION:The house
+DESCRIPTION:With: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Lucas\, Yu 
+ Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:297fda2b12426ef67ffaae32bb35520e@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261226T091500
+DTEND;TZID=America/Chicago:20261226T103000
+SUMMARY:Morning nap (Thomas + Joanna's little one)
+LOCATION:The house
+END:VEVENT
+BEGIN:VEVENT
+UID:9d85dd3b9be3445e84b6b0c4480ce791@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261226T104500
+DTEND;TZID=America/Chicago:20261226T124500
+SUMMARY:Thinkery children's museum (3 little ones)
+LOCATION:Thinkery\, 1830 Simond Ave\, Austin\, TX 78723
+DESCRIPTION:Open 10-5. Garage parking is validated for 3 hours. Ride: Joa
+ nna and Yu Pei drive the three kids in the second car\; Thomas meets you 
+ there.\n\nWith: Thomas\, Yu Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:6329a41794f54e44cbe94c2a25c12fc5@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261226T124500
+DTEND;TZID=America/Chicago:20261226T131500
+SUMMARY:Drive the kids home from Thinkery
+LOCATION:The house
+DESCRIPTION:With: Yu Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:60e7272c2d21ccfd75d339976998f0ad@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261226T133000
+DTEND;TZID=America/Chicago:20261226T140000
+SUMMARY:Lunch at home
+LOCATION:The house
+DESCRIPTION:With: Thomas\, Yu Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:057c3b79a7052a63c1b5b36d06c7b527@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261226T140000
+DTEND;TZID=America/Chicago:20261226T154500
+SUMMARY:Afternoon naps (E + Thomas & Joanna's little one)\; free time for
+  everyone else
+LOCATION:The house
+DESCRIPTION:With: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Yu Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:1a9eb088f80ee0077ce263e97dc8b0b8@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261226T180000
+DTEND;TZID=America/Chicago:20261226T200000
+SUMMARY:Kid-free dinner: Loro (Domain Northside)
+LOCATION:Loro\, 11601 Domain Dr #200\, Austin\, TX 78758
+DESCRIPTION:No reservations: order at the counter and grab a table. Dad a
+ nd Mom have the kids tonight. Ride: one car plus an Uber.\n\nWith: Lucas\
+ , Yu Pei\, Thomas\, Samuel\, Hyrum\, Ben
+END:VEVENT
+BEGIN:VEVENT
+UID:8f3bcc19470cb0ab6bf4c1695ca69cba@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261226T201500
+DTEND;TZID=America/Chicago:20261226T220000
+SUMMARY:Board games
+LOCATION:The house
+DESCRIPTION:With: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Lucas\, Yu 
+ Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:31b97baba78b1c84609d1bc05de493dc@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261227T064500
+DTEND;TZID=America/Chicago:20261227T072500
+SUMMARY:Early breakfast at home
+LOCATION:The house
+DESCRIPTION:With: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Lucas\, Yu 
+ Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:2e315117dbea90c41bf93588b2f6f2b5@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261227T073000
+DTEND;TZID=America/Chicago:20261227T084500
+SUMMARY:Early hike: Mount Bonnell (about 100 stone steps\, lake view)
+LOCATION:Mount Bonnell\, 3800 Mount Bonnell Rd\, Austin\, TX 78731
+DESCRIPTION:Leave at 7:30 sharp so the baby is home for the morning nap. 
+ Carry the toddlers on the stairs. Ride: two cars plus an Uber for Samuel 
+ and Hyrum.\n\nWith: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Lucas\, Y
+ u Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:f3bcabd394a7c96ee01ee305d04f0466@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261227T085500
+DTEND;TZID=America/Chicago:20261227T093000
+SUMMARY:Peacocks + garden trails: Mayfield Park
+LOCATION:Mayfield Park\, 3505 W 35th St\, Austin\, TX 78703
+DESCRIPTION:Free\; open 5 am-10 pm. Don't feed the peacocks. Head home by
+  9:30.\n\nWith: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Lucas\, Yu Pe
+ i
+END:VEVENT
+BEGIN:VEVENT
+UID:1410195c69a7f44a1db03aad4184ce6f@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261227T100000
+DTEND;TZID=America/Chicago:20261227T113000
+SUMMARY:Morning nap (Thomas + Joanna's little one)
+LOCATION:The house
+END:VEVENT
+BEGIN:VEVENT
+UID:a748e07bd414b33b313559fec2da360c@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261227T121000
+DTEND;TZID=America/Chicago:20261227T131000
+SUMMARY:Lunch out: Phil's Ice House (burgers)
+LOCATION:Phil's Ice House\, 13265 US Hwy 183 N\, Austin\, TX 78750
+DESCRIPTION:Ride: two cars plus an Uber for Samuel and Hyrum.\n\nWith: Da
+ d\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Lucas\, Yu Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:44990be76783a1b978c4d82cc75e697d@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261227T133000
+DTEND;TZID=America/Chicago:20261227T153000
+SUMMARY:Afternoon naps (E + Thomas & Joanna's little one)\; free time for
+  everyone else
+LOCATION:The house
+DESCRIPTION:With: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Yu Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:9a9422a8484b366df6d9bd52e5556732@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261227T173000
+DTEND;TZID=America/Chicago:20261227T181000
+SUMMARY:Dinner at home (save a plate for Lucas)
+LOCATION:The house
+DESCRIPTION:With: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Yu Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:3263af4fb6dc77c56d4661e0f1dcb260@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261227T181500
+DTEND;TZID=America/Chicago:20261227T200000
+SUMMARY:Kid duty: bath + bedtime
+LOCATION:The house
+DESCRIPTION:With: Thomas\, Yu Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:02d0322b6db846a97e3888b4ce24a882@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261227T204500
+DTEND;TZID=America/Chicago:20261227T220000
+SUMMARY:Board games
+LOCATION:The house
+DESCRIPTION:With: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Lucas\, Yu 
+ Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:cb2a77e946aac2d0a2b3c0cb1a4fdbdf@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261228T091500
+DTEND;TZID=America/Chicago:20261228T103000
+SUMMARY:Texas Capitol guided tour (free\, ~40 min)
+LOCATION:Texas State Capitol\, 1100 Congress Ave\, Austin\, TX 78701
+DESCRIPTION:Leave the house at 9:15 for a tour around 9:45. Free\, no boo
+ king needed. Security line is at the north entrance. Ride: two cars (10 p
+ eople).\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas\, Yu Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:f1f65bde01868ed6b2fcbe97b84742a3@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261228T104000
+DTEND;TZID=America/Chicago:20261228T121500
+SUMMARY:Bullock Texas State History Museum
+LOCATION:Bullock Museum\, 1800 N Congress Ave\, Austin\, TX 78701
+DESCRIPTION:Open 10-5\; ages 3 and under are free. It's a short walk up C
+ ongress.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas\, Yu Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:b015f46b4b24f2fef29143d2bce509b1@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261228T124500
+DTEND;TZID=America/Chicago:20261228T133000
+SUMMARY:Lunch at home
+LOCATION:The house
+DESCRIPTION:With: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Lucas\, Yu 
+ Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:d883569b8b749bd2313be60fd2473782@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261228T133000
+DTEND;TZID=America/Chicago:20261228T153000
+SUMMARY:Afternoon naps (E + Thomas & Joanna's little one)\; free time for
+  everyone else
+LOCATION:The house
+DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:de7461afcfb1dd5edecd060ff309190e@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261228T184500
+DTEND;TZID=America/Chicago:20261228T193000
+SUMMARY:Dinner at home
+LOCATION:The house
+DESCRIPTION:With: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Lucas\, Yu 
+ Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:aff3fa0efa44d9c4831eb68afff4f4f3@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261228T200000
+DTEND;TZID=America/Chicago:20261228T220000
+SUMMARY:Board games
+LOCATION:The house
+DESCRIPTION:With: Dad\, Mom\, Thomas\, Samuel\, Hyrum\, Ben\, Lucas\, Yu 
+ Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:4868e42880a2e98aa46a1fb2d75e0a0c@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261229T093000
+DTEND;TZID=America/Chicago:20261229T110000
+SUMMARY:Morning nap (Thomas + Joanna's little one)
+LOCATION:The house
+END:VEVENT
+BEGIN:VEVENT
+UID:4131e72dc3cab278194d6b716e3ea514@austin-trip
+DTSTAMP:20261221T200300Z
+DTSTART;TZID=America/Chicago:20261229T110000
+DTEND;TZID=America/Chicago:20261229T120000
+SUMMARY:Dad drives you to the airport (AUS)
+LOCATION:Austin-Bergstrom International Airport\, 3600 Presidential Blvd\
+ , Austin\, TX 78719
+DESCRIPTION:Book a flight leaving after about 1:30 pm so the little one g
+ ets the morning nap at the house. Safe travels!\n\nWith: Thomas
+END:VEVENT
+END:VCALENDAR
