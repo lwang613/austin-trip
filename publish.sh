@@ -1,11 +1,13 @@
 #!/bin/bash
-# First-time setup: creates the GitHub repo, pushes, and turns on GitHub Pages. Safe to run again.
+# Saves changes, pushes to GitHub, and turns on GitHub Pages the first time. Run it after every update.
 set -e
 cd "$(dirname "$0")"
 command -v gh >/dev/null || { echo "Install the GitHub CLI first:  brew install gh"; exit 1; }
 gh auth status >/dev/null 2>&1 || gh auth login --web --git-protocol https
 gh auth setup-git
 U=$(gh api user -q .login)
+git add -A
+git diff --cached --quiet || git commit -qm "Update plan"
 if gh repo view "$U/austin-trip" >/dev/null 2>&1; then
   git remote get-url origin >/dev/null 2>&1 || git remote add origin "https://github.com/$U/austin-trip.git"
   git push -u origin main

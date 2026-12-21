@@ -12,6 +12,8 @@ Never commit the house address, entry details, Wi-Fi, the kids' names, or studen
 
 ## Rules the plan must respect
 - Two 5-seat cars. Anything bigger needs an Uber.
-- Naps happen only at the house: Thomas and Joanna's baby 9:30-11 and 1:30-3:30 (through Dec 29), {E} 1:30-3:30.
+- Naps happen only at the house: Thomas and Joanna's baby 9:30-11 and 1:30-3:30 (through Dec 30), {E} 1:30-3:30.
 - Study is never at the house. Lucas teaches online from the car.
 - `"own": true` events are already on Lucas's calendar, so they stay out of his .ics.
+- Sundays (Dec 27, Jan 3): church, then no spending except transportation. Eat at home; only free activities.
+- Event times are when people are at the place. Leave a gap for the drive and put "Leave at ..." in the notes.

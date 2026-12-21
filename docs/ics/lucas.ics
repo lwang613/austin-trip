@@ -25,7 +25,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d381ed939491f03306e6b400184f59ad@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261223T111500
 DTEND;TZID=America/Chicago:20261223T114000
 SUMMARY:Arrive at the house\, drop off Yu Pei + kids
@@ -35,27 +35,28 @@ DESCRIPTION:Take your kids' two car seats out here. The airport run needs
 END:VEVENT
 BEGIN:VEVENT
 UID:17fc28f9eb1c0f6c40d38f198d5f0c4d@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261223T114000
-DTEND;TZID=America/Chicago:20261223T125500
+DTEND;TZID=America/Chicago:20261223T130000
 SUMMARY:Airport pickup: Thomas\, Joanna + their little one (AUS)
 LOCATION:Austin-Bergstrom International Airport\, 3600 Presidential Blvd\
  , Austin\, TX 78719
-DESCRIPTION:They land at 12:25. Joanna and the baby go to the house\; Tho
- mas stays with you.
+DESCRIPTION:Leave at 11:40. They land at 12:25. Joanna and the baby go to
+  the house\; Thomas stays with you.
 END:VEVENT
 BEGIN:VEVENT
-UID:e4713758c041005e8bf8e8aaeb90db4b@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20261223T125500
-DTEND;TZID=America/Chicago:20261223T141000
-SUMMARY:Drop Joanna + baby at the house\, then putt-putt with Thomas
+UID:6b00d617bf5edb82bdd3b03b02703ef8@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261223T130000
+DTEND;TZID=America/Chicago:20261223T134000
+SUMMARY:Drive to the house\, drop off Joanna + baby
 LOCATION:The house
-DESCRIPTION:Grab lunch on the way.
+DESCRIPTION:Grab lunch on the way. Leave for putt-putt with Thomas by 1:4
+ 0.
 END:VEVENT
 BEGIN:VEVENT
 UID:a74e013dd717a2b64374403d82cab732@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261223T184500
 DTEND;TZID=America/Chicago:20261223T194500
 SUMMARY:Dinner at home: Costco rotisserie chicken
@@ -65,7 +66,7 @@ DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu
 END:VEVENT
 BEGIN:VEVENT
 UID:392d3ebb49764e28134739939c68244f@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261223T200000
 DTEND;TZID=America/Chicago:20261223T220000
 SUMMARY:Board game night
@@ -75,42 +76,43 @@ DESCRIPTION:Kids in bed by 7:30. Quiet hours start at 10 pm.\n\nWith: Dad
 END:VEVENT
 BEGIN:VEVENT
 UID:c7e30b020b6eede53e43c8d23a88bbf7@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261224T070000
 DTEND;TZID=America/Chicago:20261224T081500
 SUMMARY:Gym with the guys: Gold's Gym
 LOCATION:Gold's Gym Austin Burnet\, 7301 Burnet Rd #300A\, Austin\, TX 78
  757
-DESCRIPTION:Guests may need passes. Ben stays with an adult and needs a p
- arent's waiver. Lucas is confirming Christmas Eve hours.\n\nWith: Thomas\
- , Samuel\, Hyrum\, Ben
+DESCRIPTION:Leave at 6:40 in both cars. Afterward Lucas and Thomas go stu
+ dy\, and the others drive the second car home. Guests may need passes. Be
+ n stays with an adult and needs a parent's waiver.\n\nWith: Thomas\, Samu
+ el\, Hyrum\, Ben
 END:VEVENT
 BEGIN:VEVENT
-UID:8bf88e611843fbdb8cb9a863ed44ac94@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20261224T083000
-DTEND;TZID=America/Chicago:20261224T103500
+UID:7665324bfc9b317bd0ac619e24552b40@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261224T083500
+DTEND;TZID=America/Chicago:20261224T102500
 SUMMARY:Study / work block: Houndstooth Rock Rose (library closed)
 LOCATION:Houndstooth Coffee\, 11501 Rock Rose Ave #118\, Austin\, TX 7875
  8
-DESCRIPTION:Tea and pastries\; quiet tables in the morning. Confirm Chris
- tmas Eve hours.\n\nWith: Thomas
+DESCRIPTION:Be back at the house by 10:40. Tea and pastries\; quiet table
+ s in the morning. Confirm Christmas Eve hours.\n\nWith: Thomas
 END:VEVENT
 BEGIN:VEVENT
-UID:5ceae2d1171d788145b91d9b03ae214a@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20261224T110000
-DTEND;TZID=America/Chicago:20261224T121500
+UID:424dc3d1bbf0228851a7d570986d5099@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261224T111000
+DTEND;TZID=America/Chicago:20261224T121000
 SUMMARY:Kite flying + playground: Mueller Lake Park
 LOCATION:Mueller Lake Park\, 4550 Mueller Blvd\, Austin\, TX 78723
-DESCRIPTION:Bring the kite. Big lawn plus a playground by the lake. Ride:
-  two cars\, plus an Uber for Samuel and Hyrum.\n\nWith: Dad\, Mom\, Thoma
- s\, Joanna\, Samuel\, Hyrum\, Ben\, Yu Pei
+DESCRIPTION:Leave the house at 10:45. Bring the kite. Big lawn plus a pla
+ yground by the lake. Ride: two cars\, plus an Uber for Samuel and Hyrum.\
+ n\nWith: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
-UID:924479dbe973d86555f8fad1fc1f696f@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20261224T131500
+UID:4085aa4d15c8100c152e80bb4fdff54a@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261224T132000
 DTEND;TZID=America/Chicago:20261224T140000
 SUMMARY:Lunch at home: Paprika + boba
 LOCATION:The house
@@ -119,7 +121,7 @@ DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu
 END:VEVENT
 BEGIN:VEVENT
 UID:cceea2a89396328262da8b7ba0f3a8ba@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261224T140000
 DTEND;TZID=America/Chicago:20261224T160000
 SUMMARY:Afternoon naps (E + Thomas & Joanna's little one)\; free time for
@@ -130,19 +132,19 @@ DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu
 END:VEVENT
 BEGIN:VEVENT
 UID:79e5a205d3786ea3731295d00aa40cd0@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261224T164500
-DTEND;TZID=America/Chicago:20261224T183000
+DTEND;TZID=America/Chicago:20261224T182500
 SUMMARY:Christmas Eve dinner: Bamboo House (Peking duck)
 LOCATION:Bamboo House\, 7010 Easy Wind Dr #100\, Austin\, TX 78752
-DESCRIPTION:The Peking duck is dine-in only and limited\, so be on time. 
- Arcade games for the kids while you wait. Ride: two cars plus an Uber for
-  Samuel and Hyrum.\n\nWith: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\
- , Ben\, Yu Pei
+DESCRIPTION:Leave the house at 4:20. The Peking duck is dine-in only and 
+ limited\, so be on time. Arcade games for the kids while you wait. Ride: 
+ two cars plus an Uber for Samuel and Hyrum.\n\nWith: Dad\, Mom\, Thomas\,
+  Joanna\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
 UID:12cc25e91547300dd3a5ef9fd1c6fc75@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261224T184500
 DTEND;TZID=America/Chicago:20261224T193000
 SUMMARY:Holiday lights walk: 37th Street
@@ -153,7 +155,7 @@ DESCRIPTION:Free neighborhood light display\, about 10 minutes from Bambo
 END:VEVENT
 BEGIN:VEVENT
 UID:088b0f13772e0815e21556177a27a48b@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261224T200000
 DTEND;TZID=America/Chicago:20261224T220000
 SUMMARY:Christmas Eve game night + gift wrapping
@@ -163,28 +165,28 @@ DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu
 END:VEVENT
 BEGIN:VEVENT
 UID:d7c5b9585a5a254107f0d660c0a2af4b@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261225T073000
-DTEND;TZID=America/Chicago:20261225T090000
+DTEND;TZID=America/Chicago:20261225T085500
 SUMMARY:Christmas morning: gifts + breakfast
 LOCATION:The house
 DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu
   Pei
 END:VEVENT
 BEGIN:VEVENT
-UID:dd5e9640a81c383efac125f4192f12c7@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20261225T091500
+UID:3d9ed555739966146586c754a50a8a28@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261225T092500
 DTEND;TZID=America/Chicago:20261225T111500
 SUMMARY:Study / work block: Epoch Coffee (open 24/7\, incl. Christmas)
 LOCATION:Epoch Coffee (open 24/7)\, 221 W North Loop Blvd\, Austin\, TX 7
  8751
-DESCRIPTION:About 20 minutes away. Libraries are closed today.\n\nWith: T
- homas
+DESCRIPTION:Leave at 9:00. About 20 minutes away. Libraries are closed to
+ day.\n\nWith: Thomas
 END:VEVENT
 BEGIN:VEVENT
 UID:6fc83878cd65a413db66161702bf8ed9@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261225T121500
 DTEND;TZID=America/Chicago:20261225T130000
 SUMMARY:Light lunch at home
@@ -194,18 +196,18 @@ DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu
 END:VEVENT
 BEGIN:VEVENT
 UID:04be45e8fc03a8b6f8e800aaa5dc009a@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261225T153000
 DTEND;TZID=America/Chicago:20261225T164500
 SUMMARY:Christmas walk + kite: Walnut Creek Metropolitan Park
 LOCATION:Walnut Creek Metropolitan Park\, 12138 N Lamar Blvd\, Austin\, T
  X 78753
-DESCRIPTION:Dad\, Mom and Samuel stay home to cook.\n\nWith: Thomas\, Joa
- nna\, Hyrum\, Ben\, Yu Pei
+DESCRIPTION:Leave at 3:15 in two cars. Dad\, Mom and Samuel stay home to 
+ cook.\n\nWith: Thomas\, Joanna\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
 UID:21ccb87e2c518e4b94dd812f195cd449@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261225T173000
 DTEND;TZID=America/Chicago:20261225T190000
 SUMMARY:Christmas dinner at home
@@ -215,7 +217,7 @@ DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu
 END:VEVENT
 BEGIN:VEVENT
 UID:1b588dee31d90629c98773633d69cf97@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261225T193000
 DTEND;TZID=America/Chicago:20261225T220000
 SUMMARY:Christmas movie + board games
@@ -225,28 +227,35 @@ DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu
 END:VEVENT
 BEGIN:VEVENT
 UID:2453f74340878829bc98f760d0c266fc@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261226T080000
 DTEND;TZID=America/Chicago:20261226T094500
 SUMMARY:Study / work block: Houndstooth Rock Rose
 LOCATION:Houndstooth Coffee\, 11501 Rock Rose Ave #118\, Austin\, TX 7875
  8
-DESCRIPTION:Lucas teaches from the car at 10\, 12 and 1.
+DESCRIPTION:Leave at 7:45. Lucas teaches from the car at 10\, 12 and 1.
 END:VEVENT
 BEGIN:VEVENT
-UID:c4e144c5d2675a89a0bb25cd5742335a@austin-trip
-DTSTAMP:20261221T200300Z
+UID:38149e3d279f89310bf22691f234d2b1@austin-trip
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261226T180000
+DTEND;TZID=America/Chicago:20261226T184500
+SUMMARY:Dinner at home: Loro takeout (guys + kids)
+LOCATION:The house
+DESCRIPTION:With: Dad\, Thomas\, Samuel\, Hyrum\, Ben
+END:VEVENT
+BEGIN:VEVENT
+UID:d6d9c5c915e69a2bee565f06a324205d@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261226T184500
 DTEND;TZID=America/Chicago:20261226T200000
-SUMMARY:Kid-free dinner: Loro (Domain Northside)
-LOCATION:Loro\, 11601 Domain Dr #200\, Austin\, TX 78758
-DESCRIPTION:No reservations: order at the counter and grab a table. Dad a
- nd Mom have the kids tonight. Ride: one car plus an Uber.\n\nWith: Yu Pei
- \, Thomas\, Joanna\, Samuel\, Hyrum\, Ben
+SUMMARY:Kid duty: bath + bedtime (all 3 little ones)
+LOCATION:The house
+DESCRIPTION:With: Dad\, Thomas
 END:VEVENT
 BEGIN:VEVENT
 UID:b49516a2ecf446bba603ae71ed22b73d@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261226T201500
 DTEND;TZID=America/Chicago:20261226T220000
 SUMMARY:Board games
@@ -255,122 +264,114 @@ DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu
   Pei
 END:VEVENT
 BEGIN:VEVENT
-UID:3afa72c3b7ba0e3cc203eb0bc4afce97@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20261227T064500
-DTEND;TZID=America/Chicago:20261227T072500
-SUMMARY:Early breakfast at home
+UID:34bfcc66460ecd1ab065853d88b481ec@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261227T073000
+DTEND;TZID=America/Chicago:20261227T082000
+SUMMARY:Breakfast at home
 LOCATION:The house
 DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu
   Pei
 END:VEVENT
 BEGIN:VEVENT
-UID:b984a4842265dd2438ec3abff14493ca@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20261227T073000
-DTEND;TZID=America/Chicago:20261227T084500
-SUMMARY:Early hike: Mount Bonnell (about 100 stone steps\, lake view)
-LOCATION:Mount Bonnell\, 3800 Mount Bonnell Rd\, Austin\, TX 78731
-DESCRIPTION:Leave at 7:30 sharp so the baby is home for the morning nap. 
- Carry the toddlers on the stairs. Ride: two cars plus an Uber for Samuel 
- and Hyrum.\n\nWith: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, 
- Yu Pei
-END:VEVENT
-BEGIN:VEVENT
-UID:43334442ba9138e5eaaf71e3b1ca567b@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20261227T085500
-DTEND;TZID=America/Chicago:20261227T093000
-SUMMARY:Peacocks + garden trails: Mayfield Park
-LOCATION:Mayfield Park\, 3505 W 35th St\, Austin\, TX 78703
-DESCRIPTION:Free\; open 5 am-10 pm. Don't feed the peacocks. Head home by
-  9:30.\n\nWith: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu P
- ei
-END:VEVENT
-BEGIN:VEVENT
-UID:ee0b08c02aaccc42c4dc106eb83aa8bd@austin-trip
-DTSTAMP:20261221T200300Z
+UID:fade8a008e752b449164c03959ca5fe8@austin-trip
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261227T101500
-DTEND;TZID=America/Chicago:20261227T113500
-SUMMARY:Study / work block: Houndstooth Rock Rose
-LOCATION:Houndstooth Coffee\, 11501 Rock Rose Ave #118\, Austin\, TX 7875
- 8
-DESCRIPTION:The library is closed on Sundays. Head home by 11:35 so both 
- cars are back for lunch. Backup: Epoch Coffee (24/7).\n\nWith: Thomas
+DTEND;TZID=America/Chicago:20261227T123000
+SUMMARY:Church: Barton Creek Ward
+LOCATION:The Church of Jesus Christ of Latter-day Saints\, 12001 Bee Cave
+ s Rd\, Bee Cave\, TX 78738
+DESCRIPTION:Leave the house at 9:35 (about 40 minutes). Starts 10:30\, tw
+ o hours\, sacrament meeting first. Ward scouting: Eanes / Westlake side. 
+ Ride: two cars plus an Uber for Samuel and Hyrum. Book the ride home earl
+ y.\n\nWith: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
-UID:0756dc094bba60ce9e70ed8945fab545@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20261227T121000
-DTEND;TZID=America/Chicago:20261227T131000
-SUMMARY:Lunch out: Phil's Ice House (burgers)
-LOCATION:Phil's Ice House\, 13265 US Hwy 183 N\, Austin\, TX 78750
-DESCRIPTION:Ride: two cars plus an Uber for Samuel and Hyrum.\n\nWith: Da
- d\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu Pei
+UID:b55d51db67dcda51f84851016aeeec95@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261227T131500
+DTEND;TZID=America/Chicago:20261227T134500
+SUMMARY:Lunch at home
+LOCATION:The house
+DESCRIPTION:Make it from the Costco run.\n\nWith: Dad\, Mom\, Thomas\, Jo
+ anna\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
-UID:0dc9ddd154cac032bd1189fc7a1d075e@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20261227T204500
+UID:7e5f351aefff7a71272ca5b4b278cedc@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261227T140000
+DTEND;TZID=America/Chicago:20261227T145000
+SUMMARY:Study / work block: Domain Northside (free outdoor tables)
+LOCATION:Domain Northside\, Rock Rose Ave\, Austin\, TX 78758
+DESCRIPTION:Free tables outside\, so nothing to buy. Lucas teaches from t
+ he car at 3.
+END:VEVENT
+BEGIN:VEVENT
+UID:dc8b1b7ea1cbeda5f53788018582b0e0@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261227T201500
 DTEND;TZID=America/Chicago:20261227T220000
-SUMMARY:Board games
+SUMMARY:Board games (everyone)
 LOCATION:The house
 DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu
   Pei
 END:VEVENT
 BEGIN:VEVENT
 UID:da91246b630f6de5c921dfc03a68545b@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261228T070000
 DTEND;TZID=America/Chicago:20261228T081500
 SUMMARY:Gym with the guys: Gold's Gym
 LOCATION:Gold's Gym Austin Burnet\, 7301 Burnet Rd #300A\, Austin\, TX 78
  757
-DESCRIPTION:With: Thomas\, Samuel\, Hyrum\, Ben
+DESCRIPTION:Leave at 6:40.\n\nWith: Thomas\, Samuel\, Hyrum\, Ben
 END:VEVENT
 BEGIN:VEVENT
-UID:2b7eb8f3192e3df84da479ca26faad35@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20261228T091500
-DTEND;TZID=America/Chicago:20261228T103000
-SUMMARY:Texas Capitol guided tour (free\, ~40 min)
+UID:a27224a5cb9a09c1d4f60527dc5f2cbf@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261228T094500
+DTEND;TZID=America/Chicago:20261228T111500
+SUMMARY:Texas Capitol: free guided tour + grounds
 LOCATION:Texas State Capitol\, 1100 Congress Ave\, Austin\, TX 78701
-DESCRIPTION:Leave the house at 9:15 for a tour around 9:45. Free\, no boo
- king needed. Security line is at the north entrance. Ride: two cars (10 p
- eople).\n\nWith: Dad\, Mom\, Joanna\, Samuel\, Hyrum\, Ben\, Yu Pei
+DESCRIPTION:Leave the house at 9:15. The tour takes about 40 minutes\, th
+ en look around the grounds. Free\, no booking needed. Security line is at
+  the north entrance. Ride: two cars (10 people). Head home at 11:15.\n\nW
+ ith: Dad\, Mom\, Joanna\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
-UID:57e3d63a57ce31d5e9990e51070f1ec6@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20261228T104000
-DTEND;TZID=America/Chicago:20261228T121500
-SUMMARY:Bullock Texas State History Museum
-LOCATION:Bullock Museum\, 1800 N Congress Ave\, Austin\, TX 78701
-DESCRIPTION:Open 10-5\; ages 3 and under are free. It's a short walk up C
- ongress.\n\nWith: Dad\, Mom\, Joanna\, Samuel\, Hyrum\, Ben\, Yu Pei
-END:VEVENT
-BEGIN:VEVENT
-UID:b5747ccb933cd8ccbd09c30148f8bc90@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20261228T124500
-DTEND;TZID=America/Chicago:20261228T133000
+UID:6d94f8aff40740ff6d646b5e57bac1ff@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261228T120000
+DTEND;TZID=America/Chicago:20261228T124500
 SUMMARY:Lunch at home
 LOCATION:The house
 DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu
   Pei
 END:VEVENT
 BEGIN:VEVENT
-UID:896a791e568e78deae4b4bfaded6cd41@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20261228T134500
-DTEND;TZID=America/Chicago:20261228T164500
+UID:376da2d5bf2d9744c3bdef099a9c2e76@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261228T131000
+DTEND;TZID=America/Chicago:20261228T145000
+SUMMARY:Guys' outing: laser tag at Pinballz
+LOCATION:Pinballz Lake Creek\, 13729 Research Blvd\, Austin\, TX 78750
+DESCRIPTION:Leave at 12:50 in both cars. Wear closed-toe shoes. Ben's par
+ ent signs any waiver. Go-karts are there too\, but Ben can't race with th
+ e adults (14+). Afterward Lucas and Thomas go to the library\; Dad drives
+  the others home.\n\nWith: Dad\, Thomas\, Samuel\, Hyrum\, Ben
+END:VEVENT
+BEGIN:VEVENT
+UID:d64f0eb9f706c009858975f28c87911b@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261228T151500
+DTEND;TZID=America/Chicago:20261228T171000
 SUMMARY:Study / work block: Milwood Library
 LOCATION:Milwood Branch Library\, 12500 Amherst Dr\, Austin\, TX 78727
-DESCRIPTION:Free. Mon-Thu 9-8.\n\nWith: Thomas
+DESCRIPTION:Open until 8. Straight from laser tag.\n\nWith: Thomas
 END:VEVENT
 BEGIN:VEVENT
 UID:fc06c37027f447b13a875ab4a614914f@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261228T184500
 DTEND;TZID=America/Chicago:20261228T193000
 SUMMARY:Dinner at home
@@ -380,7 +381,7 @@ DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu
 END:VEVENT
 BEGIN:VEVENT
 UID:cdae779f4040dd1f0c57c932c09f46a4@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261228T200000
 DTEND;TZID=America/Chicago:20261228T220000
 SUMMARY:Board games
@@ -389,74 +390,121 @@ DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu
   Pei
 END:VEVENT
 BEGIN:VEVENT
-UID:9407061a7e9ff0d592a43263a1cb4926@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20261229T090000
-DTEND;TZID=America/Chicago:20261229T113000
+UID:cfb2f99b623b8f2e3b4cb8c4cedf6e61@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261229T064500
+DTEND;TZID=America/Chicago:20261229T072000
+SUMMARY:Early breakfast at home
+LOCATION:The house
+DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu
+  Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:da9329b4e1db516e7d607b322d37e404@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261229T075000
+DTEND;TZID=America/Chicago:20261229T084500
+SUMMARY:Early hike: Mount Bonnell (about 100 stone steps\, lake view)
+LOCATION:Mount Bonnell\, 3800 Mount Bonnell Rd\, Austin\, TX 78731
+DESCRIPTION:Leave at 7:25 (about 25 minutes). Carry the toddlers on the s
+ tairs. Ride: two cars plus an Uber for Samuel and Hyrum.\n\nWith: Dad\, M
+ om\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:a8b8b66cfb57b922cebd35ab629abee5@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261229T085500
+DTEND;TZID=America/Chicago:20261229T092000
+SUMMARY:Peacocks + garden trails: Mayfield Park
+LOCATION:Mayfield Park\, 3505 W 35th St\, Austin\, TX 78703
+DESCRIPTION:Free\; open 5 am-10 pm. Don't feed the peacocks. Head home at
+  9:20.\n\nWith: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu P
+ ei
+END:VEVENT
+BEGIN:VEVENT
+UID:8ad30700fabe1e08c72a7f0344cf5201@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261229T095500
+DTEND;TZID=America/Chicago:20261229T111500
 SUMMARY:Study / work block: Milwood Library
 LOCATION:Milwood Branch Library\, 12500 Amherst Dr\, Austin\, TX 78727
-DESCRIPTION:Opens at 9. Head home by 11:30 for the robotaxi.
+DESCRIPTION:Drop everyone at the house first. Be home by 11:30 for the mo
+ vie.\n\nWith: Thomas
 END:VEVENT
 BEGIN:VEVENT
-UID:7ef738ee8130e728a12c114179c606d3@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20261229T114500
-DTEND;TZID=America/Chicago:20261229T121500
-SUMMARY:First robotaxi ride\, to the movie
-LOCATION:Tesla Robotaxi app (or Waymo through Uber)
-DESCRIPTION:Two rides (3 + 2). Ben rides with an adult. If nothing shows 
- up within 10 minutes\, take the car.\n\nWith: Yu Pei\, Samuel\, Hyrum\, B
- en
+UID:613fdd999fc59438aaa7b98a07805407@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261229T114000
+DTEND;TZID=America/Chicago:20261229T121000
+SUMMARY:Drive to the movie
+LOCATION:AMC Dine-In Tech Ridge 10\, 12625 N I-35\, Austin\, TX 78753
+DESCRIPTION:Two cars. Bring a snack only\; you order lunch at your seat.\
+ n\nWith: Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
-UID:7e99982de87cea355fde0777b6ae191e@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20261229T123000
-DTEND;TZID=America/Chicago:20261229T153000
+UID:42f06f58497a744c08f47653ca4bbd7b@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261229T121500
+DTEND;TZID=America/Chicago:20261229T151500
 SUMMARY:Dune: Part Three matinee
 LOCATION:AMC Dine-In Tech Ridge 10\, 12625 N I-35\, Austin\, TX 78753
 DESCRIPTION:Lucas has the tickets. Order lunch from your seat. PG-13\, 2h
- 30m.\n\nWith: Yu Pei\, Samuel\, Hyrum\, Ben
+ 30m plus trailers.\n\nWith: Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\
+ , Yu Pei
 END:VEVENT
 BEGIN:VEVENT
 UID:ecf2a13abad52c46252ab0bca97d53f1@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261229T173000
 DTEND;TZID=America/Chicago:20261229T183000
 SUMMARY:Dinner at home (early\, before Lucas's lecture)
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
+DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Yu
+  Pei
 END:VEVENT
 BEGIN:VEVENT
 UID:4fe48f4d2f4e2486534e088b8ce11c0b@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261230T070000
 DTEND;TZID=America/Chicago:20261230T081500
 SUMMARY:Gym with the guys: Gold's Gym
 LOCATION:Gold's Gym Austin Burnet\, 7301 Burnet Rd #300A\, Austin\, TX 78
  757
-DESCRIPTION:With: Samuel\, Hyrum\, Ben
+DESCRIPTION:Leave at 6:40.\n\nWith: Thomas\, Samuel\, Hyrum\, Ben
 END:VEVENT
 BEGIN:VEVENT
 UID:66db14ba402b722368bee4a69a50f386@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261230T090000
-DTEND;TZID=America/Chicago:20261230T113000
+DTEND;TZID=America/Chicago:20261230T111000
 SUMMARY:Study / work block: Milwood Library
 LOCATION:Milwood Branch Library\, 12500 Amherst Dr\, Austin\, TX 78727
+DESCRIPTION:Home by 11:20 for the airport run.\n\nWith: Thomas
+END:VEVENT
+BEGIN:VEVENT
+UID:2a23bc09732dbe2f4d00f92d0b0a3190@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261230T113000
+DTEND;TZID=America/Chicago:20261230T124500
+SUMMARY:Airport run: Thomas\, Joanna + little one to AUS (time not final)
+LOCATION:Austin-Bergstrom International Airport\, 3600 Presidential Blvd\
+ , Austin\, TX 78719
+DESCRIPTION:Leave the house at 11:30. Placeholder until the flight is boo
+ ked\; this time fits a flight after about 2:00 pm. Put their car seat in 
+ Lucas's car\; Dad has the second car at Thinkery.
 END:VEVENT
 BEGIN:VEVENT
 UID:3dcdebe70e25351a50c840984e138ddf@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261230T124500
 DTEND;TZID=America/Chicago:20261230T133000
 SUMMARY:Lunch at home
 LOCATION:The house
-DESCRIPTION:With: Dad\, Samuel\, Hyrum\, Ben
+DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
 UID:e78fbef908a90109d3d9a6e6073aa937@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261230T133000
 DTEND;TZID=America/Chicago:20261230T153000
 SUMMARY:Afternoon nap (E)\; free time for everyone else
@@ -465,7 +513,7 @@ DESCRIPTION:With: Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
 UID:8d012c7fee155420705423370ebdabe1@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261230T170000
 DTEND;TZID=America/Chicago:20261230T173000
 SUMMARY:Early dinner at home
@@ -473,19 +521,19 @@ LOCATION:The house
 DESCRIPTION:With: Yu Pei
 END:VEVENT
 BEGIN:VEVENT
-UID:fec8f5848b79b31d9398f1afe671672d@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20261231T094500
-DTEND;TZID=America/Chicago:20261231T120000
+UID:b0a79a33e2e3addda1d673fd56ccb384@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20261231T100500
+DTEND;TZID=America/Chicago:20261231T115500
 SUMMARY:Easy creek hike: Bull Creek District Park
 LOCATION:Bull Creek District Park\, 6701 Lakewood Dr\, Austin\, TX 78731
-DESCRIPTION:Flat creekside trail\; wear shoes that can get wet. Bring the
-  kite. Home for lunch and E's nap.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, 
- Ben\, Yu Pei
+DESCRIPTION:Leave at 9:45 in two cars. Flat creekside trail\; wear shoes 
+ that can get wet. Bring the kite. Home for lunch and E's nap.\n\nWith: Da
+ d\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
 UID:b1fc9bf0461dfa1da34d17c6cb8fa15f@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261231T123000
 DTEND;TZID=America/Chicago:20261231T131500
 SUMMARY:Lunch at home
@@ -494,7 +542,7 @@ DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
 UID:8ce078c66db2df4c51c36c535969f066@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261231T133000
 DTEND;TZID=America/Chicago:20261231T154500
 SUMMARY:Study / work block: Milwood Library (during E's nap)
@@ -503,7 +551,7 @@ DESCRIPTION:The library closes at 5 on New Year's Eve.
 END:VEVENT
 BEGIN:VEVENT
 UID:903e22239a6b0a9d267f84e41323b478@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261231T160000
 DTEND;TZID=America/Chicago:20261231T173000
 SUMMARY:Dumpling-making party (everyone folds)
@@ -513,7 +561,7 @@ DESCRIPTION:Dad and Mom lead.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\,
 END:VEVENT
 BEGIN:VEVENT
 UID:99d68ad7658f930863c531f2441386ec@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261231T173000
 DTEND;TZID=America/Chicago:20261231T183000
 SUMMARY:New Year's Eve dinner: dumplings + long noodles
@@ -522,7 +570,7 @@ DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
 UID:be3908c9ba5b3ba6d950880223b7310e@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261231T184500
 DTEND;TZID=America/Chicago:20261231T191500
 SUMMARY:Kids' New Year countdown + balloon drop
@@ -532,7 +580,7 @@ DESCRIPTION:An early countdown for the little ones before bedtime.\n\nWit
 END:VEVENT
 BEGIN:VEVENT
 UID:af4a601c5a28eac667e5ec8ae044f67f@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20261231T200000
 DTEND;TZID=America/Chicago:20270101T001500
 SUMMARY:Board game marathon + midnight countdown
@@ -542,46 +590,46 @@ DESCRIPTION:Quiet hours start at 10 pm\, so stay indoors.\n\nWith: Dad\,
 END:VEVENT
 BEGIN:VEVENT
 UID:ea3c3943ddc2e012623b6c6109a3b503@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20270101T083000
 DTEND;TZID=America/Chicago:20270101T103000
 SUMMARY:Study / work block: Epoch Coffee (open 24/7)
 LOCATION:Epoch Coffee (open 24/7)\, 221 W North Loop Blvd\, Austin\, TX 7
  8751
-DESCRIPTION:Libraries are closed on New Year's Day.
+DESCRIPTION:Leave at 8:05. Libraries are closed on New Year's Day.
 END:VEVENT
 BEGIN:VEVENT
-UID:c0222799e393bfd47cc3accfc79907e7@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20270101T120000
-DTEND;TZID=America/Chicago:20270101T130000
+UID:637f9936e7a91858878a99360cdcdf70@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20270101T122000
+DTEND;TZID=America/Chicago:20270101T130500
 SUMMARY:New Year's lunch: Franklin Barbecue feast
 LOCATION:The house
 DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
 UID:5edade6052cef520be044872443b838c@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20270101T160000
 DTEND;TZID=America/Chicago:20270101T174500
 SUMMARY:Kite flying: Zilker Park
 LOCATION:Zilker Park\, 2100 Barton Springs Rd\, Austin\, TX 78746
-DESCRIPTION:Austin's classic kite lawn. Sunset is around 5:40.\n\nWith: D
- ad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
+DESCRIPTION:Leave at 3:30 in two cars. Austin's classic kite lawn. Sunset
+  is around 5:40.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
 UID:c67edb01be97eac8bffa74037f53b6f7@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20270101T174500
 DTEND;TZID=America/Chicago:20270101T183000
 SUMMARY:Zilker Holiday Tree lights (last night lit)
-LOCATION:Zilker Holiday Tree\, Zilker Park
+LOCATION:Zilker Holiday Tree\, 2100 Barton Springs Rd\, Austin\, TX 78746
 DESCRIPTION:Lights come on at dusk. Kids love spinning under the tree.\n\
  nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
 UID:9fd0d535592a6f4fe0ee8339a95053c6@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20270101T191500
 DTEND;TZID=America/Chicago:20270101T200000
 SUMMARY:Dinner at home: Franklin leftovers
@@ -590,7 +638,7 @@ DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
 UID:6448adfe910cc0c84c69a84a6dcee63c@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20270101T200000
 DTEND;TZID=America/Chicago:20270101T220000
 SUMMARY:Board games
@@ -598,17 +646,30 @@ LOCATION:The house
 DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
-UID:ec5c10cc75394ec7f333f1e8e80d1ca0@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20270102T110000
-DTEND;TZID=America/Chicago:20270102T121500
+UID:3a84b2c39aa8931e5ea249c10762f593@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20270102T093000
+DTEND;TZID=America/Chicago:20270102T110000
+SUMMARY:Explore Austin's parks: Pease Park
+LOCATION:Pease Park (Kingsbury Commons)\, 1100 Kingsbury St\, Austin\, TX
+  78703
+DESCRIPTION:Leave at 9:05 in two cars\; home by 11:25. Free. Playground a
+ nd treehouse for the little ones\, trails along Shoal Creek for everyone 
+ else. If the small lot is full\, park free in the ACC Rio Grande garage\,
+  816 W 12th St.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:499dc2ce02f92ac4e69a9847dd59e157@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20270102T114000
+DTEND;TZID=America/Chicago:20270102T122500
 SUMMARY:Study / work block: Milwood Library
 LOCATION:Milwood Branch Library\, 12500 Amherst Dr\, Austin\, TX 78727
-DESCRIPTION:Drop Ben and A at the house first.
+DESCRIPTION:Drop everyone at the house first.
 END:VEVENT
 BEGIN:VEVENT
 UID:8eadae087e04739314633fe2df8b73fa@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20270102T124500
 DTEND;TZID=America/Chicago:20270102T133000
 SUMMARY:Lunch at home
@@ -617,7 +678,7 @@ DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
 UID:0e0c3812a9c517edd299c3a2a11b5e51@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20270102T133000
 DTEND;TZID=America/Chicago:20270102T154500
 SUMMARY:Afternoon naps + packing
@@ -626,18 +687,18 @@ DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
 UID:0fecdc456fcc6af02b805a45653baae2@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20270102T164500
 DTEND;TZID=America/Chicago:20270102T184500
 SUMMARY:Farewell dinner: Old Alley Hot Pot
 LOCATION:Old Alley Hot Pot\, 11900 Metric Blvd Ste F\, Austin\, TX 78758
-DESCRIPTION:Go early with the kids. Order the tomato or chicken broth alo
- ngside the spicy one\, and seat the toddlers away from the burners.\n\nWi
- th: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
+DESCRIPTION:Leave at 4:30 in two cars. Go early with the kids. Order the 
+ tomato or chicken broth alongside the spicy one\, and seat the toddlers a
+ way from the burners.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
 UID:b0965ecaedf30b6ade259a572cd350f2@austin-trip
-DTSTAMP:20261221T200300Z
+DTSTAMP:20261221T221530Z
 DTSTART;TZID=America/Chicago:20270102T193000
 DTEND;TZID=America/Chicago:20270102T220000
 SUMMARY:Last board game night + pack
@@ -645,23 +706,50 @@ LOCATION:The house
 DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
-UID:847e723ef48d209dbadd3b885cc52cca@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20270103T080000
-DTEND;TZID=America/Chicago:20270103T104500
+UID:6badf4f4fbe49ac5fb276fd6a6662512@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20270103T064500
+DTEND;TZID=America/Chicago:20270103T075500
 SUMMARY:Breakfast\, pack\, tidy up
 LOCATION:The house
-DESCRIPTION:Run the dishwasher (one pod)\, take out the trash\, strip the
-  beds\, lock up.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
+DESCRIPTION:Pack the night before\, sandwiches for lunch included. Run th
+ e dishwasher (one pod)\, take out the trash\, strip the beds\, lock up.\n
+ \nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
-UID:083e3615e9dd7c40149db0e282fac378@austin-trip
-DTSTAMP:20261221T200300Z
-DTSTART;TZID=America/Chicago:20270103T104500
-DTEND;TZID=America/Chicago:20270103T110000
-SUMMARY:Check out and head home
+UID:a07cd7411d84eb846af0978e90006763@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20270103T075500
+DTEND;TZID=America/Chicago:20270103T081000
+SUMMARY:Check out
 LOCATION:The house
-DESCRIPTION:Checkout is before 11 am. Safe travels!\n\nWith: Dad\, Mom\, 
- Samuel\, Hyrum\, Ben\, Yu Pei
+DESCRIPTION:Everything in the cars\; you don't come back to the house.\n\
+ nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:ba8b3f307fd3d4ceec8c41b0662ffc1e@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20270103T085000
+DTEND;TZID=America/Chicago:20270103T110000
+SUMMARY:Church: Lake Travis Ward
+LOCATION:The Church of Jesus Christ of Latter-day Saints\, 12001 Bee Cave
+ s Rd\, Bee Cave\, TX 78738
+DESCRIPTION:Leave at 8:10 with bags packed (about 40 minutes). Starts 9:0
+ 0\, two hours\, sacrament meeting first. Ward scouting: Lake Travis side.
+  Times can change in January\, so Lucas is confirming.\n\nWith: Dad\, Mom
+ \, Samuel\, Hyrum\, Ben\, Yu Pei
+END:VEVENT
+BEGIN:VEVENT
+UID:445f54268cad7994cae3a0a303db6c36@austin-trip
+DTSTAMP:20261221T221530Z
+DTSTART;TZID=America/Chicago:20270103T114000
+DTEND;TZID=America/Chicago:20270103T124500
+SUMMARY:Bullock Texas State History Museum (free day)\, on the way home
+LOCATION:Bullock Museum\, 1800 N Congress Ave\, Austin\, TX 78701
+DESCRIPTION:Exhibits are free all day on the first Sunday of the month. E
+ at your packed sandwiches first. Park on the street\, where meters are fr
+ ee on Sundays\; or use the museum garage for $15. Lucas leaves by 12:45 t
+ o be home before teaching at 3. Lock bags out of sight in the cars. Safe 
+ travels!\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Yu Pei
 END:VEVENT
 END:VCALENDAR

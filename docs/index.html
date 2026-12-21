@@ -115,12 +115,12 @@ footer{color:var(--mute);font-size:15px;padding-block:26px 48px}footer p{max-wid
 </style>
 <nav class="wrap" id="dn" aria-label="Days"></nav>
 <main id="days"><div class="wrap"><p>Loading the plan…</p></div></main>
-<footer><div class="wrap"><p>Naps happen only at the house. Thomas and Joanna's little one: 9:30–11 and 1:30–3:30, through Dec 29. E: 1:30–3:30.</p><p>“A” and “E” are Lucas and Yu Pei's kids. All times are Austin time. Holiday hours can change, so call ahead.</p></div></footer>
+<footer><div class="wrap"><p>Naps happen only at the house. Thomas and Joanna's little one: 9:30–11 and 1:30–3:30, through Dec 30. E: 1:30–3:30.</p><p>“A” and “E” are Lucas and Yu Pei's kids. All times are Austin time. Holiday hours can change, so call ahead.</p></div></footer>
 
 <script>
 {
-const C={study:"#2e6f8e",gym:"#b83227",meal:"#b9550f",outdoors:"#267a47",lights:"#8a6500",history:"#1f4fbf",kids:"#b83268",nap:"#775ca3",games:"#6047b0",spa:"#0f7776",movie:"#2b3a47",ride:"#0a62c7",errand:"#7a5f32",home:"#5f6c78",cook:"#a4481f",outing:"#2f6a78",lucas:"#65727e"};
-const N={"2026-12-23":"Arrival day","2026-12-24":"Christmas Eve","2026-12-25":"Christmas Day","2026-12-26":"Thinkery + Domain","2026-12-27":"Mount Bonnell + peacocks","2026-12-28":"Capitol + Bullock","2026-12-29":"Robotaxi + Dune","2026-12-30":"Spa + Thinkery","2026-12-31":"New Year's Eve","2027-01-01":"Franklin + kites","2027-01-02":"Farewell hot pot","2027-01-03":"Check out"};
+const C={church:"#4b4a8f",study:"#2e6f8e",gym:"#b83227",meal:"#b9550f",outdoors:"#267a47",lights:"#8a6500",history:"#1f4fbf",kids:"#b83268",nap:"#775ca3",games:"#6047b0",spa:"#0f7776",movie:"#2b3a47",ride:"#0a62c7",errand:"#7a5f32",home:"#5f6c78",cook:"#a4481f",outing:"#2f6a78",lucas:"#65727e"};
+const N={"2026-12-23":"Arrival day","2026-12-24":"Christmas Eve","2026-12-25":"Christmas Day","2026-12-26":"Thinkery, Domain + spa","2026-12-27":"Church + rest day","2026-12-28":"Capitol + laser tag","2026-12-29":"Mount Bonnell + Dune","2026-12-30":"Thinkery + Thai dinner","2026-12-31":"New Year's Eve","2027-01-01":"Franklin + kites","2027-01-02":"Pease Park + hot pot","2027-01-03":"Church + Bullock"};
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";"),slug=s=>s.toLowerCase().replace(/ /g,"-");
 const min=t=>t.slice(0,2)*60+ +t.slice(3),span=e=>{const s=min(e.start),t=min(e.end);return[s,t<=s?t+1440:t]};
 const hr=h=>h%24==0?"12am":h==12?"noon":h%12+(h<12?"am":"pm"),fmt=t=>{const m=min(t),h=m/60|0;return(h%12||12)+(m%60?":"+t.slice(3):"")+(h<12?"am":"pm")};
@@ -129,7 +129,7 @@ const name=t=>t.replace("Study / work block: ","Study: ").replace(/^(Gym) with.*
 const H0=6,PX=48;let D,T,sel="",wk=0,done={};
 try{done=JSON.parse(localStorage.getItem("austin-todo")||"{}")}catch(e){}
 const now=new Date(),today=`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,"0")}-${String(now.getDate()).padStart(2,"0")}`;
-const all=e=>{const here=D.people.filter(p=>e.date<"2026-12-29"||(e.date=="2026-12-29"&&e.start<"11:00")||(p!="Thomas"&&p!="Joanna"));return here.every(p=>e.who.includes(p))?"Everyone":e.who.join(", ")};
+const all=e=>{const here=D.people.filter(p=>e.date<"2026-12-30"||(e.date=="2026-12-30"&&e.start<"11:30")||(p!="Thomas"&&p!="Joanna"));return here.every(p=>e.who.includes(p))?"Everyone":e.who.join(", ")};
 const map=l=>/\d/.test(l)&&!l.includes(";")?`<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(l)}">${esc(l)}</a>`:esc(l);
 
 function todo(){
@@ -169,7 +169,7 @@ $("dn").onclick=e=>{const d=e.target.dataset.d;if(d){e.preventDefault();$("d"+d)
 function render(){
  document.querySelectorAll("#who button").forEach(b=>{const on=b.dataset.p==sel;b.setAttribute("aria-selected",on);if(on)b.parentNode.scrollLeft=b.offsetLeft-b.parentNode.offsetWidth/2+b.offsetWidth/2});
  $("ttl").textContent=sel?`${sel}'s Austin trip`:"Austin trip";
- $("lead").textContent=sel?(sel=="Thomas"||sel=="Joanna"?"Dec 23 – 29.":"Dec 23 – Jan 3."):"Dec 23 – Jan 3. Tap your name for your own week.";
+ $("lead").textContent=sel?(sel=="Thomas"||sel=="Joanna"?"Dec 23 – 30.":"Dec 23 – Jan 3."):"Dec 23 – Jan 3. Tap your name for your own week.";
  const web=location.hostname.endsWith("github.io");$("sub").hidden=!sel||!web;
  if(sel&&web){const u=new URL(`ics/${slug(sel)}.ics`,location.href.split("#")[0]);$("dl").href=u;$("dl").download=`Austin trip - ${sel}.ics`;$("subs").href="webcal://"+u.host+u.pathname}
  $("shop").hidden=!["Dad","Mom","Samuel","Lucas"].includes(sel);
@@ -177,7 +177,7 @@ function render(){
 }
 function route(){const h=location.hash.slice(1);sel=D.people.find(p=>slug(p)==h)||"";render()}
 $("who").onclick=e=>{const p=e.target.dataset.p;if(p==null)return;sel=p;history.replaceState(null,"",p?"#"+slug(p):location.pathname+location.search);render();scrollTo(0,0)};
-Promise.all(["data.json","tasks.json"].map(f=>fetch(f,{cache:"no-cache"}).then(r=>r.json()))).then(([d,t])=>{D=d;T=t;D.days=Object.keys(N);
+Promise.all(["data.json","tasks.json"].map(f=>fetch(f,{cache:"no-cache"}).then(r=>r.json()))).then(([d,t])=>{D=d;T=t;T.forEach(g=>g.items.forEach(i=>{if(i.done&&!(i.id in done))done[i.id]=true}));D.days=Object.keys(N);
  if(today>="2026-12-30")wk=1;
  $("who").innerHTML=["",...D.people].map(p=>`<button role="tab" data-p="${p}">${p||"Everyone"}</button>`).join("");
  addEventListener("hashchange",route);route();

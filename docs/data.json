@@ -27,19 +27,19 @@
 {
 "date": "2026-12-23",
 "start": "11:40",
-"end": "12:55",
+"end": "13:00",
 "title": "Airport pickup: Thomas, Joanna + their little one (AUS)",
 "who": [
 "Lucas"
 ],
 "cat": "ride",
 "loc": "Austin-Bergstrom International Airport, 3600 Presidential Blvd, Austin, TX 78719",
-"notes": "They land at 12:25. Joanna and the baby go to the house; Thomas stays with you."
+"notes": "Leave at 11:40. They land at 12:25. Joanna and the baby go to the house; Thomas stays with you."
 },
 {
 "date": "2026-12-23",
 "start": "12:25",
-"end": "12:55",
+"end": "13:00",
 "title": "Land at AUS; Lucas picks you up",
 "who": [
 "Thomas",
@@ -47,19 +47,19 @@
 ],
 "cat": "ride",
 "loc": "Austin-Bergstrom International Airport, 3600 Presidential Blvd, Austin, TX 78719",
-"notes": "Bring the baby's car seat for Lucas's car."
+"notes": "Bring the baby's car seat for Lucas's car. Text Lucas when you have your bags."
 },
 {
 "date": "2026-12-23",
-"start": "12:55",
-"end": "14:10",
-"title": "Drop Joanna + baby at the house, then putt-putt with Thomas",
+"start": "13:00",
+"end": "13:40",
+"title": "Drive to the house, drop off Joanna + baby",
 "who": [
 "Lucas"
 ],
 "cat": "ride",
 "loc": "The house",
-"notes": "Grab lunch on the way."
+"notes": "Grab lunch on the way. Leave for putt-putt with Thomas by 1:40."
 },
 {
 "date": "2026-12-23",
@@ -77,18 +77,6 @@
 {
 "date": "2026-12-23",
 "start": "13:45",
-"end": "16:45",
-"title": "Putt-putt with Lucas and friends",
-"who": [
-"Thomas"
-],
-"cat": "outing",
-"loc": "1207 Barton Springs Rd, Austin, TX 78704",
-"notes": "Lucas drives. Back at the house around 4:45."
-},
-{
-"date": "2026-12-23",
-"start": "13:45",
 "end": "15:30",
 "title": "Settle in + afternoon nap at the house",
 "who": [
@@ -97,6 +85,18 @@
 "cat": "nap",
 "loc": "The house",
 "notes": ""
+},
+{
+"date": "2026-12-23",
+"start": "14:10",
+"end": "16:00",
+"title": "Putt-putt with Lucas and friends",
+"who": [
+"Thomas"
+],
+"cat": "outing",
+"loc": "1207 Barton Springs Rd, Austin, TX 78704",
+"notes": "Lucas drives. Leave the house at 1:40; back around 4:30."
 },
 {
 "date": "2026-12-23",
@@ -114,7 +114,7 @@
 {
 "date": "2026-12-23",
 "start": "15:00",
-"end": "16:00",
+"end": "15:55",
 "title": "Drive in, arrive and settle in (text the group your ETA)",
 "who": [
 "Dad",
@@ -129,8 +129,8 @@
 },
 {
 "date": "2026-12-23",
-"start": "16:00",
-"end": "17:30",
+"start": "16:15",
+"end": "17:15",
 "title": "Costco run (the big stock-up)",
 "who": [
 "Dad",
@@ -138,8 +138,8 @@
 "Samuel"
 ],
 "cat": "errand",
-"loc": "Nearest Costco",
-"notes": "Go once you've arrived; shift it if the drive runs late. The shopping list is on this page. Costco is closed Dec 25 and Jan 1."
+"loc": "Costco, 10401 Research Blvd, Austin, TX 78759",
+"notes": "Leave the house at 4:00. Go once you've arrived; shift it if the drive runs late. The shopping list is on this page. Costco is closed Dec 25 and Jan 1."
 },
 {
 "date": "2026-12-23",
@@ -208,12 +208,12 @@
 ],
 "cat": "gym",
 "loc": "Gold's Gym Austin Burnet, 7301 Burnet Rd #300A, Austin, TX 78757",
-"notes": "Guests may need passes. Ben stays with an adult and needs a parent's waiver. Lucas is confirming Christmas Eve hours."
+"notes": "Leave at 6:40 in both cars. Afterward Lucas and Thomas go study, and the others drive the second car home. Guests may need passes. Ben stays with an adult and needs a parent's waiver."
 },
 {
 "date": "2026-12-24",
-"start": "08:30",
-"end": "10:35",
+"start": "08:35",
+"end": "10:25",
 "title": "Study / work block: Houndstooth Rock Rose (library closed)",
 "who": [
 "Lucas",
@@ -221,12 +221,12 @@
 ],
 "cat": "study",
 "loc": "Houndstooth Coffee, 11501 Rock Rose Ave #118, Austin, TX 78758",
-"notes": "Tea and pastries; quiet tables in the morning. Confirm Christmas Eve hours."
+"notes": "Be back at the house by 10:40. Tea and pastries; quiet tables in the morning. Confirm Christmas Eve hours."
 },
 {
 "date": "2026-12-24",
 "start": "08:45",
-"end": "10:45",
+"end": "10:40",
 "title": "Kid duty + breakfast",
 "who": [
 "Mom",
@@ -239,7 +239,7 @@
 {
 "date": "2026-12-24",
 "start": "09:15",
-"end": "10:40",
+"end": "10:35",
 "title": "Morning nap (Thomas + Joanna's little one)",
 "who": [
 "Joanna"
@@ -250,8 +250,8 @@
 },
 {
 "date": "2026-12-24",
-"start": "11:00",
-"end": "12:15",
+"start": "11:10",
+"end": "12:10",
 "title": "Kite flying + playground: Mueller Lake Park",
 "who": [
 "Dad",
@@ -266,11 +266,11 @@
 ],
 "cat": "outdoors",
 "loc": "Mueller Lake Park, 4550 Mueller Blvd, Austin, TX 78723",
-"notes": "Bring the kite. Big lawn plus a playground by the lake. Ride: two cars, plus an Uber for Samuel and Hyrum."
+"notes": "Leave the house at 10:45. Bring the kite. Big lawn plus a playground by the lake. Ride: two cars, plus an Uber for Samuel and Hyrum."
 },
 {
 "date": "2026-12-24",
-"start": "12:15",
+"start": "12:20",
 "end": "13:15",
 "title": "Pick up lunch: Paprika tacos + Chicha San Chen boba",
 "who": [
@@ -278,12 +278,12 @@
 "Hyrum"
 ],
 "cat": "errand",
-"loc": "Paprika, 6539 N Lamar Blvd; Chicha San Chen, 6501 Airport Blvd #100",
-"notes": "About 30 tacos (suadero, carnitas, quesitacos) and boba for everyone. Paprika sells out, so go straight from the park by Uber."
+"loc": "Paprika, 6539 N Lamar Blvd, Austin, TX 78752",
+"notes": "Uber straight from the park at 12:10. About 30 tacos (suadero, carnitas, quesitacos), and boba for everyone. Paprika sells out, so don't wait. Second stop: Chicha San Chen, 6501 Airport Blvd #100, Austin, TX 78752. Home by 1:15."
 },
 {
 "date": "2026-12-24",
-"start": "13:15",
+"start": "13:20",
 "end": "14:00",
 "title": "Lunch at home: Paprika + boba",
 "who": [
@@ -324,7 +324,7 @@
 {
 "date": "2026-12-24",
 "start": "16:45",
-"end": "18:30",
+"end": "18:25",
 "title": "Christmas Eve dinner: Bamboo House (Peking duck)",
 "who": [
 "Dad",
@@ -339,7 +339,7 @@
 ],
 "cat": "meal",
 "loc": "Bamboo House, 7010 Easy Wind Dr #100, Austin, TX 78752",
-"notes": "The Peking duck is dine-in only and limited, so be on time. Arcade games for the kids while you wait. Ride: two cars plus an Uber for Samuel and Hyrum."
+"notes": "Leave the house at 4:20. The Peking duck is dine-in only and limited, so be on time. Arcade games for the kids while you wait. Ride: two cars plus an Uber for Samuel and Hyrum."
 },
 {
 "date": "2026-12-24",
@@ -384,7 +384,7 @@
 {
 "date": "2026-12-25",
 "start": "07:30",
-"end": "09:00",
+"end": "08:55",
 "title": "Christmas morning: gifts + breakfast",
 "who": [
 "Dad",
@@ -403,7 +403,7 @@
 },
 {
 "date": "2026-12-25",
-"start": "09:15",
+"start": "09:25",
 "end": "11:15",
 "title": "Study / work block: Epoch Coffee (open 24/7, incl. Christmas)",
 "who": [
@@ -412,7 +412,7 @@
 ],
 "cat": "study",
 "loc": "Epoch Coffee (open 24/7), 221 W North Loop Blvd, Austin, TX 78751",
-"notes": "About 20 minutes away. Libraries are closed today."
+"notes": "Leave at 9:00. About 20 minutes away. Libraries are closed today."
 },
 {
 "date": "2026-12-25",
@@ -449,7 +449,7 @@
 {
 "date": "2026-12-25",
 "start": "13:15",
-"end": "15:15",
+"end": "15:10",
 "title": "Afternoon naps (E + Thomas & Joanna's little one); free time for everyone else",
 "who": [
 "Thomas",
@@ -477,7 +477,7 @@
 ],
 "cat": "outdoors",
 "loc": "Walnut Creek Metropolitan Park, 12138 N Lamar Blvd, Austin, TX 78753",
-"notes": "Dad, Mom and Samuel stay home to cook."
+"notes": "Leave at 3:15 in two cars. Dad, Mom and Samuel stay home to cook."
 },
 {
 "date": "2026-12-25",
@@ -543,29 +543,32 @@
 ],
 "cat": "study",
 "loc": "Houndstooth Coffee, 11501 Rock Rose Ave #118, Austin, TX 78758",
-"notes": "Lucas teaches from the car at 10, 12 and 1."
+"notes": "Leave at 7:45. Lucas teaches from the car at 10, 12 and 1."
 },
 {
 "date": "2026-12-26",
 "start": "08:00",
-"end": "10:15",
-"title": "Study / work block: Houndstooth Rock Rose",
+"end": "09:40",
+"title": "Thinkery children's museum: Baby Bloomers (3 little ones)",
 "who": [
-"Thomas"
+"Thomas",
+"Joanna",
+"Yu Pei"
 ],
-"cat": "study",
-"loc": "Houndstooth Coffee, 11501 Rock Rose Ave #118, Austin, TX 78758",
-"notes": "Uber from here to Thinkery at 10:15."
+"cat": "kids",
+"loc": "Thinkery, 1830 Simond Ave, Austin, TX 78723",
+"notes": "Leave at 7:30. Doors open at 8 for this session, which ends at 10. Lucas sends you the QR tickets. Snacks are allowed in the snack area only. Parking: McBee or Simond garage, free for 3 hours with a Metropolis account (set it up beforehand). Ride: Joanna and Yu Pei drive the three kids in the second car; Thomas takes an Uber."
 },
 {
 "date": "2026-12-26",
-"start": "09:15",
-"end": "10:30",
-"title": "Morning nap (Thomas + Joanna's little one)",
+"start": "09:40",
+"end": "10:10",
+"title": "Drive the kids home from Thinkery",
 "who": [
-"Joanna"
+"Joanna",
+"Yu Pei"
 ],
-"cat": "nap",
+"cat": "ride",
 "loc": "The house",
 "notes": ""
 },
@@ -584,33 +587,55 @@
 },
 {
 "date": "2026-12-26",
+"start": "10:10",
+"end": "12:30",
+"title": "Study / work block: Houndstooth Rock Rose",
+"who": [
+"Thomas"
+],
+"cat": "study",
+"loc": "Houndstooth Coffee, 11501 Rock Rose Ave #118, Austin, TX 78758",
+"notes": "Uber here from Thinkery. The Domain group picks you up at 12:30."
+},
+{
+"date": "2026-12-26",
+"start": "10:15",
+"end": "11:30",
+"title": "Morning nap (Thomas + Joanna's little one)",
+"who": [
+"Joanna"
+],
+"cat": "nap",
+"loc": "The house",
+"notes": ""
+},
+{
+"date": "2026-12-26",
+"start": "10:15",
+"end": "13:30",
+"title": "Slow morning at the house",
+"who": [
+"Mom",
+"Yu Pei"
+],
+"cat": "home",
+"loc": "The house",
+"notes": "Lunch for A and E around noon. Your Domain trip is this afternoon, with Joanna."
+},
+{
+"date": "2026-12-26",
 "start": "10:30",
-"end": "13:00",
+"end": "12:30",
 "title": "The Domain + Domain Northside: post-Christmas shopping and lunch",
 "who": [
 "Dad",
-"Mom",
 "Samuel",
 "Hyrum",
 "Ben"
 ],
 "cat": "outing",
 "loc": "Domain Northside, Rock Rose Ave, Austin, TX 78758",
-"notes": "Ride: Uber XL there and back (5 people). Both cars are in use this morning."
-},
-{
-"date": "2026-12-26",
-"start": "10:45",
-"end": "12:45",
-"title": "Thinkery children's museum (3 little ones)",
-"who": [
-"Thomas",
-"Joanna",
-"Yu Pei"
-],
-"cat": "kids",
-"loc": "Thinkery, 1830 Simond Ave, Austin, TX 78723",
-"notes": "Open 10-5. Garage parking is validated for 3 hours. Ride: Joanna and Yu Pei drive the three kids in the second car; Thomas meets you there."
+"notes": "Leave at 10:15 in the second car, once it's back from Thinkery."
 },
 {
 "date": "2026-12-26",
@@ -628,27 +653,18 @@
 {
 "date": "2026-12-26",
 "start": "12:45",
-"end": "13:15",
-"title": "Drive the kids home from Thinkery",
-"who": [
-"Joanna",
-"Yu Pei"
-],
-"cat": "ride",
-"loc": "The house",
-"notes": ""
-},
-{
-"date": "2026-12-26",
-"start": "12:45",
-"end": "13:30",
+"end": "13:25",
 "title": "Pick up Paprika (Saturday al pastor) + Chicha boba",
 "who": [
-"Thomas"
+"Dad",
+"Thomas",
+"Samuel",
+"Hyrum",
+"Ben"
 ],
 "cat": "errand",
-"loc": "Paprika, 6539 N Lamar Blvd",
-"notes": "Uber from Thinkery, then home. Save some for Lucas; he finishes teaching at 2."
+"loc": "Paprika, 6539 N Lamar Blvd, Austin, TX 78752",
+"notes": "Leave Domain Northside at 12:30 in the second car, all five of you. Save some for Lucas; he finishes teaching at 2. Second stop: Chicha San Chen, 6501 Airport Blvd #100, Austin, TX 78752. Home by 1:25."
 },
 {
 "date": "2026-12-26",
@@ -669,6 +685,7 @@
 "end": "14:00",
 "title": "Lunch at home",
 "who": [
+"Mom",
 "Thomas",
 "Joanna",
 "Yu Pei"
@@ -680,52 +697,104 @@
 {
 "date": "2026-12-26",
 "start": "14:00",
-"end": "15:45",
-"title": "Afternoon naps (E + Thomas & Joanna's little one); free time for everyone else",
+"end": "16:30",
+"title": "Kid duty: naps, then playtime (all 3 little ones)",
 "who": [
 "Dad",
-"Mom",
 "Thomas",
+"Samuel",
+"Hyrum",
+"Ben"
+],
+"cat": "kids",
+"loc": "The house",
+"notes": "Naps 2:00-3:45 for E and Thomas & Joanna's little one. The ladies are out until about 7:45."
+},
+{
+"date": "2026-12-26",
+"start": "14:30",
+"end": "15:55",
+"title": "Ladies' afternoon: shopping at Domain Northside",
+"who": [
+"Mom",
 "Joanna",
+"Yu Pei"
+],
+"cat": "outing",
+"loc": "Domain Northside, Rock Rose Ave, Austin, TX 78758",
+"notes": "Put the little ones down for naps, then leave at 2:15 in the second car."
+},
+{
+"date": "2026-12-26",
+"start": "16:00",
+"end": "16:50",
+"title": "Early dinner: Loro",
+"who": [
+"Mom",
+"Joanna",
+"Yu Pei"
+],
+"cat": "meal",
+"loc": "Loro, 11601 Domain Dr #200, Austin, TX 78758",
+"notes": "No reservations: order at the counter. Finish by 4:50, then walk to the spa."
+},
+{
+"date": "2026-12-26",
+"start": "17:05",
+"end": "19:45",
+"title": "Spa evening: Viva Day Spa, Domain Northside",
+"who": [
+"Mom",
+"Joanna",
+"Yu Pei"
+],
+"cat": "spa",
+"loc": "Viva Day Spa + Med Spa, 11601 Rock Rose Ave, Austin, TX 78758",
+"notes": "Be there by 5:05 to fill out forms. Appointments start at 5:30 and finish about 7:15, then drive home."
+},
+{
+"date": "2026-12-26",
+"start": "17:25",
+"end": "17:50",
+"title": "Pick up Loro takeout",
+"who": [
+"Samuel",
+"Hyrum"
+],
+"cat": "errand",
+"loc": "Loro, 11601 Domain Dr #200, Austin, TX 78758",
+"notes": "Leave at 5:10 in Lucas's car. Lucas orders ahead for 5:30. Home by 5:50."
+},
+{
+"date": "2026-12-26",
+"start": "18:00",
+"end": "18:45",
+"title": "Dinner at home: Loro takeout (guys + kids)",
+"who": [
+"Dad",
+"Thomas",
 "Samuel",
 "Hyrum",
 "Ben",
-"Yu Pei"
+"Lucas"
 ],
-"cat": "home",
+"cat": "meal",
 "loc": "The house",
 "notes": ""
 },
 {
 "date": "2026-12-26",
-"start": "17:30",
+"start": "18:45",
 "end": "20:00",
-"title": "Kid duty: dinner, bath + bedtime (all 3 little ones)",
+"title": "Kid duty: bath + bedtime (all 3 little ones)",
 "who": [
 "Dad",
-"Mom"
+"Thomas",
+"Lucas"
 ],
 "cat": "kids",
 "loc": "The house",
-"notes": "Everyone else is at Loro. Thanks, Dad and Mom!"
-},
-{
-"date": "2026-12-26",
-"start": "18:00",
-"end": "20:00",
-"title": "Kid-free dinner: Loro (Domain Northside)",
-"who": [
-"Lucas",
-"Yu Pei",
-"Thomas",
-"Joanna",
-"Samuel",
-"Hyrum",
-"Ben"
-],
-"cat": "meal",
-"loc": "Loro, 11601 Domain Dr #200, Austin, TX 78758",
-"notes": "No reservations: order at the counter and grab a table. Dad and Mom have the kids tonight. Ride: one car plus an Uber."
+"notes": ""
 },
 {
 "date": "2026-12-26",
@@ -749,9 +818,9 @@
 },
 {
 "date": "2026-12-27",
-"start": "06:45",
-"end": "07:25",
-"title": "Early breakfast at home",
+"start": "07:30",
+"end": "08:20",
+"title": "Breakfast at home",
 "who": [
 "Dad",
 "Mom",
@@ -769,74 +838,41 @@
 },
 {
 "date": "2026-12-27",
-"start": "07:30",
-"end": "08:45",
-"title": "Early hike: Mount Bonnell (about 100 stone steps, lake view)",
-"who": [
-"Dad",
-"Mom",
-"Thomas",
-"Joanna",
-"Samuel",
-"Hyrum",
-"Ben",
-"Lucas",
-"Yu Pei"
-],
-"cat": "outdoors",
-"loc": "Mount Bonnell, 3800 Mount Bonnell Rd, Austin, TX 78731",
-"notes": "Leave at 7:30 sharp so the baby is home for the morning nap. Carry the toddlers on the stairs. Ride: two cars plus an Uber for Samuel and Hyrum."
-},
-{
-"date": "2026-12-27",
-"start": "08:55",
-"end": "09:30",
-"title": "Peacocks + garden trails: Mayfield Park",
-"who": [
-"Dad",
-"Mom",
-"Thomas",
-"Joanna",
-"Samuel",
-"Hyrum",
-"Ben",
-"Lucas",
-"Yu Pei"
-],
-"cat": "outdoors",
-"loc": "Mayfield Park, 3505 W 35th St, Austin, TX 78703",
-"notes": "Free; open 5 am-10 pm. Don't feed the peacocks. Head home by 9:30."
-},
-{
-"date": "2026-12-27",
-"start": "10:00",
-"end": "11:30",
+"start": "08:20",
+"end": "09:25",
 "title": "Morning nap (Thomas + Joanna's little one)",
 "who": [
 "Joanna"
 ],
 "cat": "nap",
 "loc": "The house",
-"notes": ""
+"notes": "Earlier than usual because of church."
 },
 {
 "date": "2026-12-27",
 "start": "10:15",
-"end": "11:35",
-"title": "Study / work block: Houndstooth Rock Rose",
+"end": "12:30",
+"title": "Church: Barton Creek Ward",
 "who": [
+"Dad",
+"Mom",
+"Thomas",
+"Joanna",
+"Samuel",
+"Hyrum",
+"Ben",
 "Lucas",
-"Thomas"
+"Yu Pei"
 ],
-"cat": "study",
-"loc": "Houndstooth Coffee, 11501 Rock Rose Ave #118, Austin, TX 78758",
-"notes": "The library is closed on Sundays. Head home by 11:35 so both cars are back for lunch. Backup: Epoch Coffee (24/7)."
+"cat": "church",
+"loc": "The Church of Jesus Christ of Latter-day Saints, 12001 Bee Caves Rd, Bee Cave, TX 78738",
+"notes": "Leave the house at 9:35 (about 40 minutes). Starts 10:30, two hours, sacrament meeting first. Ward scouting: Eanes / Westlake side. Ride: two cars plus an Uber for Samuel and Hyrum. Book the ride home early."
 },
 {
 "date": "2026-12-27",
-"start": "12:10",
-"end": "13:10",
-"title": "Lunch out: Phil's Ice House (burgers)",
+"start": "13:15",
+"end": "13:45",
+"title": "Lunch at home",
 "who": [
 "Dad",
 "Mom",
@@ -849,18 +885,17 @@
 "Yu Pei"
 ],
 "cat": "meal",
-"loc": "Phil's Ice House, 13265 US Hwy 183 N, Austin, TX 78750",
-"notes": "Ride: two cars plus an Uber for Samuel and Hyrum."
+"loc": "The house",
+"notes": "Make it from the Costco run."
 },
 {
 "date": "2026-12-27",
-"start": "13:30",
-"end": "15:30",
+"start": "13:45",
+"end": "15:45",
 "title": "Afternoon naps (E + Thomas & Joanna's little one); free time for everyone else",
 "who": [
 "Dad",
 "Mom",
-"Thomas",
 "Joanna",
 "Samuel",
 "Hyrum",
@@ -870,6 +905,30 @@
 "cat": "home",
 "loc": "The house",
 "notes": ""
+},
+{
+"date": "2026-12-27",
+"start": "14:00",
+"end": "14:50",
+"title": "Study / work block: Domain Northside (free outdoor tables)",
+"who": [
+"Lucas"
+],
+"cat": "study",
+"loc": "Domain Northside, Rock Rose Ave, Austin, TX 78758",
+"notes": "Free tables outside, so nothing to buy. Lucas teaches from the car at 3."
+},
+{
+"date": "2026-12-27",
+"start": "14:00",
+"end": "16:15",
+"title": "Study / work block: Domain Northside (free outdoor tables)",
+"who": [
+"Thomas"
+],
+"cat": "study",
+"loc": "Domain Northside, Rock Rose Ave, Austin, TX 78758",
+"notes": "Free tables outside, so nothing to buy. If it's cold, use the car. Take the second car, since Lucas stays out to teach."
 },
 {
 "date": "2026-12-27",
@@ -883,6 +942,22 @@
 "loc": "",
 "notes": "Online, from the car.",
 "own": true
+},
+{
+"date": "2026-12-27",
+"start": "15:55",
+"end": "17:10",
+"title": "Free walk from the house",
+"who": [
+"Joanna",
+"Samuel",
+"Hyrum",
+"Ben",
+"Yu Pei"
+],
+"cat": "outdoors",
+"loc": "The house",
+"notes": "With the little ones after their naps. Bring the kite."
 },
 {
 "date": "2026-12-27",
@@ -945,16 +1020,16 @@
 {
 "date": "2026-12-27",
 "start": "18:15",
-"end": "20:30",
-"title": "Ice skating: Long Center rink",
+"end": "20:15",
+"title": "Board games at home",
 "who": [
 "Samuel",
 "Hyrum",
 "Ben"
 ],
-"cat": "outing",
-"loc": "The Long Center terrace, 701 W Riverside Dr, Austin, TX 78704",
-"notes": "Tickets are for the 7:00 session; Lucas has them. Fill out the waiver before you go. Ride: second car."
+"cat": "games",
+"loc": "The house",
+"notes": "Keep it quiet during the little ones' bedtime."
 },
 {
 "date": "2026-12-27",
@@ -985,9 +1060,9 @@
 },
 {
 "date": "2026-12-27",
-"start": "20:45",
+"start": "20:15",
 "end": "22:00",
-"title": "Board games",
+"title": "Board games (everyone)",
 "who": [
 "Dad",
 "Mom",
@@ -1017,25 +1092,25 @@
 ],
 "cat": "gym",
 "loc": "Gold's Gym Austin Burnet, 7301 Burnet Rd #300A, Austin, TX 78757",
-"notes": ""
+"notes": "Leave at 6:40."
 },
 {
 "date": "2026-12-28",
 "start": "09:00",
-"end": "12:30",
+"end": "11:45",
 "title": "Home with the baby (morning nap 9:30-11)",
 "who": [
 "Thomas"
 ],
 "cat": "nap",
 "loc": "The house",
-"notes": "Naps happen only at the house, so Thomas covers this morning while the others are downtown. His study block is 1:45-4:45."
+"notes": "Naps happen only at the house, so Thomas covers this morning while the others are downtown."
 },
 {
 "date": "2026-12-28",
-"start": "09:15",
-"end": "10:30",
-"title": "Texas Capitol guided tour (free, ~40 min)",
+"start": "09:45",
+"end": "11:15",
+"title": "Texas Capitol: free guided tour + grounds",
 "who": [
 "Dad",
 "Mom",
@@ -1048,31 +1123,12 @@
 ],
 "cat": "history",
 "loc": "Texas State Capitol, 1100 Congress Ave, Austin, TX 78701",
-"notes": "Leave the house at 9:15 for a tour around 9:45. Free, no booking needed. Security line is at the north entrance. Ride: two cars (10 people)."
+"notes": "Leave the house at 9:15. The tour takes about 40 minutes, then look around the grounds. Free, no booking needed. Security line is at the north entrance. Ride: two cars (10 people). Head home at 11:15."
 },
 {
 "date": "2026-12-28",
-"start": "10:40",
-"end": "12:15",
-"title": "Bullock Texas State History Museum",
-"who": [
-"Dad",
-"Mom",
-"Joanna",
-"Samuel",
-"Hyrum",
-"Ben",
-"Lucas",
-"Yu Pei"
-],
-"cat": "history",
-"loc": "Bullock Museum, 1800 N Congress Ave, Austin, TX 78701",
-"notes": "Open 10-5; ages 3 and under are free. It's a short walk up Congress."
-},
-{
-"date": "2026-12-28",
-"start": "12:45",
-"end": "13:30",
+"start": "12:00",
+"end": "12:45",
 "title": "Lunch at home",
 "who": [
 "Dad",
@@ -1091,26 +1147,39 @@
 },
 {
 "date": "2026-12-28",
-"start": "13:30",
+"start": "13:00",
 "end": "15:30",
-"title": "Afternoon naps (E + Thomas & Joanna's little one); free time for everyone else",
+"title": "Kid duty: naps (E + Thomas & Joanna's little one)",
 "who": [
-"Dad",
 "Mom",
 "Joanna",
-"Samuel",
-"Hyrum",
-"Ben",
 "Yu Pei"
 ],
-"cat": "home",
+"cat": "kids",
 "loc": "The house",
-"notes": ""
+"notes": "The guys are at laser tag until about 3:15."
 },
 {
 "date": "2026-12-28",
-"start": "13:45",
-"end": "16:45",
+"start": "13:10",
+"end": "14:50",
+"title": "Guys' outing: laser tag at Pinballz",
+"who": [
+"Dad",
+"Thomas",
+"Samuel",
+"Hyrum",
+"Ben",
+"Lucas"
+],
+"cat": "outing",
+"loc": "Pinballz Lake Creek, 13729 Research Blvd, Austin, TX 78750",
+"notes": "Leave at 12:50 in both cars. Wear closed-toe shoes. Ben's parent signs any waiver. Go-karts are there too, but Ben can't race with the adults (14+). Afterward Lucas and Thomas go to the library; Dad drives the others home."
+},
+{
+"date": "2026-12-28",
+"start": "15:15",
+"end": "17:10",
 "title": "Study / work block: Milwood Library",
 "who": [
 "Lucas",
@@ -1118,7 +1187,7 @@
 ],
 "cat": "study",
 "loc": "Milwood Branch Library, 12500 Amherst Dr, Austin, TX 78727",
-"notes": "Free. Mon-Thu 9-8."
+"notes": "Open until 8. Straight from laser tag."
 },
 {
 "date": "2026-12-28",
@@ -1175,20 +1244,68 @@
 },
 {
 "date": "2026-12-29",
-"start": "09:00",
-"end": "11:00",
-"title": "Pack up (Joanna on the morning nap 9:30-11)",
+"start": "06:45",
+"end": "07:20",
+"title": "Early breakfast at home",
 "who": [
-"Thomas"
+"Dad",
+"Mom",
+"Thomas",
+"Joanna",
+"Samuel",
+"Hyrum",
+"Ben",
+"Lucas",
+"Yu Pei"
 ],
-"cat": "home",
+"cat": "meal",
 "loc": "The house",
 "notes": ""
 },
 {
 "date": "2026-12-29",
-"start": "09:00",
-"end": "10:50",
+"start": "07:50",
+"end": "08:45",
+"title": "Early hike: Mount Bonnell (about 100 stone steps, lake view)",
+"who": [
+"Dad",
+"Mom",
+"Thomas",
+"Joanna",
+"Samuel",
+"Hyrum",
+"Ben",
+"Lucas",
+"Yu Pei"
+],
+"cat": "outdoors",
+"loc": "Mount Bonnell, 3800 Mount Bonnell Rd, Austin, TX 78731",
+"notes": "Leave at 7:25 (about 25 minutes). Carry the toddlers on the stairs. Ride: two cars plus an Uber for Samuel and Hyrum."
+},
+{
+"date": "2026-12-29",
+"start": "08:55",
+"end": "09:20",
+"title": "Peacocks + garden trails: Mayfield Park",
+"who": [
+"Dad",
+"Mom",
+"Thomas",
+"Joanna",
+"Samuel",
+"Hyrum",
+"Ben",
+"Lucas",
+"Yu Pei"
+],
+"cat": "outdoors",
+"loc": "Mayfield Park, 3505 W 35th St, Austin, TX 78703",
+"notes": "Free; open 5 am-10 pm. Don't feed the peacocks. Head home at 9:20."
+},
+{
+"date": "2026-12-29",
+"start": "09:45",
+"end": "11:30",
 "title": "Slow morning at the house",
 "who": [
 "Dad",
@@ -1200,23 +1317,11 @@
 ],
 "cat": "home",
 "loc": "The house",
-"notes": "Say goodbye to Thomas, Joanna and the baby before 11."
+"notes": ""
 },
 {
 "date": "2026-12-29",
-"start": "09:00",
-"end": "11:30",
-"title": "Study / work block: Milwood Library",
-"who": [
-"Lucas"
-],
-"cat": "study",
-"loc": "Milwood Branch Library, 12500 Amherst Dr, Austin, TX 78727",
-"notes": "Opens at 9. Head home by 11:30 for the robotaxi."
-},
-{
-"date": "2026-12-29",
-"start": "09:30",
+"start": "09:45",
 "end": "11:00",
 "title": "Morning nap (Thomas + Joanna's little one)",
 "who": [
@@ -1228,73 +1333,66 @@
 },
 {
 "date": "2026-12-29",
-"start": "11:00",
-"end": "12:15",
-"title": "Airport run: Thomas, Joanna + little one to AUS",
+"start": "09:55",
+"end": "11:15",
+"title": "Study / work block: Milwood Library",
+"who": [
+"Lucas",
+"Thomas"
+],
+"cat": "study",
+"loc": "Milwood Branch Library, 12500 Amherst Dr, Austin, TX 78727",
+"notes": "Drop everyone at the house first. Be home by 11:30 for the movie."
+},
+{
+"date": "2026-12-29",
+"start": "11:40",
+"end": "12:10",
+"title": "Drive to the movie",
+"who": [
+"Mom",
+"Thomas",
+"Joanna",
+"Samuel",
+"Hyrum",
+"Ben",
+"Lucas",
+"Yu Pei"
+],
+"cat": "ride",
+"loc": "AMC Dine-In Tech Ridge 10, 12625 N I-35, Austin, TX 78753",
+"notes": "Two cars. Bring a snack only; you order lunch at your seat."
+},
+{
+"date": "2026-12-29",
+"start": "11:40",
+"end": "15:45",
+"title": "Kid duty: lunch + naps (all 3 little ones)",
 "who": [
 "Dad"
 ],
-"cat": "ride",
-"loc": "Austin-Bergstrom International Airport, 3600 Presidential Blvd, Austin, TX 78719",
-"notes": "Take the second car with their car seat. Back around 12:15."
-},
-{
-"date": "2026-12-29",
-"start": "11:00",
-"end": "12:00",
-"title": "Dad drives you to the airport (AUS)",
-"who": [
-"Thomas",
-"Joanna"
-],
-"cat": "ride",
-"loc": "Austin-Bergstrom International Airport, 3600 Presidential Blvd, Austin, TX 78719",
-"notes": "Book a flight leaving after about 1:30 pm so the little one gets the morning nap at the house. Safe travels!"
-},
-{
-"date": "2026-12-29",
-"start": "11:45",
-"end": "12:15",
-"title": "First robotaxi ride, to the movie",
-"who": [
-"Lucas",
-"Yu Pei",
-"Samuel",
-"Hyrum",
-"Ben"
-],
-"cat": "ride",
-"loc": "Tesla Robotaxi app (or Waymo through Uber)",
-"notes": "Two rides (3 + 2). Ben rides with an adult. If nothing shows up within 10 minutes, take the car."
+"cat": "kids",
+"loc": "The house",
+"notes": "Naps 1:30-3:30 for E and Thomas & Joanna's little one. Everyone else is at the movie. Thanks, Dad!"
 },
 {
 "date": "2026-12-29",
 "start": "12:15",
-"end": "16:00",
-"title": "Kid duty: lunch + E's nap (A + E)",
-"who": [
-"Dad",
-"Mom"
-],
-"cat": "kids",
-"loc": "The house",
-"notes": "Dad is back from the airport around 12:15."
-},
-{
-"date": "2026-12-29",
-"start": "12:30",
-"end": "15:30",
+"end": "15:15",
 "title": "Dune: Part Three matinee",
 "who": [
-"Lucas",
-"Yu Pei",
+"Mom",
+"Thomas",
+"Joanna",
 "Samuel",
 "Hyrum",
-"Ben"
+"Ben",
+"Lucas",
+"Yu Pei"
 ],
 "cat": "movie",
 "loc": "AMC Dine-In Tech Ridge 10, 12625 N I-35, Austin, TX 78753",
-"notes": "Lucas has the tickets. Order lunch from your seat. PG-13, 2h30m."
+"notes": "Lucas has the tickets. Order lunch from your seat. PG-13, 2h30m plus trailers."
 },
 {
 "date": "2026-12-29",
@@ -1304,6 +1402,8 @@
 "who": [
 "Dad",
 "Mom",
+"Thomas",
+"Joanna",
 "Samuel",
 "Hyrum",
 "Ben",
@@ -1335,6 +1435,8 @@
 "who": [
 "Dad",
 "Mom",
+"Thomas",
+"Joanna",
 "Samuel",
 "Hyrum",
 "Ben",
@@ -1342,7 +1444,7 @@
 ],
 "cat": "games",
 "loc": "The house",
-"notes": ""
+"notes": "Last night with Thomas and Joanna."
 },
 {
 "date": "2026-12-30",
@@ -1350,6 +1452,7 @@
 "end": "08:15",
 "title": "Gym with the guys: Gold's Gym",
 "who": [
+"Thomas",
 "Samuel",
 "Hyrum",
 "Lucas",
@@ -1357,7 +1460,7 @@
 ],
 "cat": "gym",
 "loc": "Gold's Gym Austin Burnet, 7301 Burnet Rd #300A, Austin, TX 78757",
-"notes": ""
+"notes": "Leave at 6:40."
 },
 {
 "date": "2026-12-30",
@@ -1374,33 +1477,46 @@
 {
 "date": "2026-12-30",
 "start": "09:00",
-"end": "11:30",
+"end": "11:10",
 "title": "Study / work block: Milwood Library",
 "who": [
-"Lucas"
+"Lucas",
+"Thomas"
 ],
 "cat": "study",
 "loc": "Milwood Branch Library, 12500 Amherst Dr, Austin, TX 78727",
+"notes": "Home by 11:20 for the airport run."
+},
+{
+"date": "2026-12-30",
+"start": "09:30",
+"end": "11:00",
+"title": "Morning nap + packing (Thomas + Joanna's little one)",
+"who": [
+"Joanna"
+],
+"cat": "nap",
+"loc": "The house",
 "notes": ""
 },
 {
 "date": "2026-12-30",
 "start": "09:45",
-"end": "13:00",
-"title": "Spa morning + lunch: Viva Day Spa, Domain Northside",
+"end": "12:30",
+"title": "Free morning; see Thomas and Joanna off at 11:30",
 "who": [
 "Mom",
 "Yu Pei"
 ],
-"cat": "spa",
-"loc": "Viva Day Spa + Med Spa, 11601 Rock Rose Ave, Austin, TX 78758",
-"notes": "Booked for 2. Lunch at Domain Northside afterward. Ride: Uber."
+"cat": "home",
+"loc": "The house",
+"notes": ""
 },
 {
 "date": "2026-12-30",
-"start": "09:45",
-"end": "12:30",
-"title": "Thinkery with A + E",
+"start": "10:05",
+"end": "12:05",
+"title": "Maybe: Thinkery with A + E",
 "who": [
 "Dad",
 "Hyrum",
@@ -1408,7 +1524,32 @@
 ],
 "cat": "kids",
 "loc": "Thinkery, 1830 Simond Ave, Austin, TX 78723",
-"notes": "Bring the diaper bag and snacks. Ride: second car (5 seats, two car seats)."
+"notes": "Leave at 9:40; home by 12:35. Decide after Saturday's visit. If not, a playground morning instead. Bring the diaper bag and snacks. Ride: second car (5 seats, two car seats)."
+},
+{
+"date": "2026-12-30",
+"start": "11:30",
+"end": "12:45",
+"title": "Airport run: Thomas, Joanna + little one to AUS (time not final)",
+"who": [
+"Lucas"
+],
+"cat": "ride",
+"loc": "Austin-Bergstrom International Airport, 3600 Presidential Blvd, Austin, TX 78719",
+"notes": "Leave the house at 11:30. Placeholder until the flight is booked; this time fits a flight after about 2:00 pm. Put their car seat in Lucas's car; Dad has the second car at Thinkery."
+},
+{
+"date": "2026-12-30",
+"start": "11:30",
+"end": "12:15",
+"title": "Lucas drives you to the airport, AUS (time not final)",
+"who": [
+"Thomas",
+"Joanna"
+],
+"cat": "ride",
+"loc": "Austin-Bergstrom International Airport, 3600 Presidential Blvd, Austin, TX 78719",
+"notes": "Leave the house at 11:30. Placeholder until the flight is booked; this time fits a flight after about 2:00 pm. Safe travels!"
 },
 {
 "date": "2026-12-30",
@@ -1417,10 +1558,12 @@
 "title": "Lunch at home",
 "who": [
 "Dad",
+"Mom",
 "Samuel",
 "Hyrum",
 "Ben",
-"Lucas"
+"Lucas",
+"Yu Pei"
 ],
 "cat": "meal",
 "loc": "The house",
@@ -1444,8 +1587,8 @@
 },
 {
 "date": "2026-12-30",
-"start": "15:30",
-"end": "17:00",
+"start": "15:45",
+"end": "16:45",
 "title": "Grocery run for New Year's Eve dumpling night",
 "who": [
 "Dad",
@@ -1453,7 +1596,7 @@
 ],
 "cat": "errand",
 "loc": "MT Supermarket, Chinatown Center, 10901 N Lamar Blvd, Austin, TX 78753",
-"notes": "Dumpling wrappers, ground pork, napa cabbage, chives, ginger, noodles."
+"notes": "Leave at 3:30. Dumpling wrappers, ground pork, napa cabbage, chives, ginger, noodles."
 },
 {
 "date": "2026-12-30",
@@ -1507,7 +1650,7 @@
 ],
 "cat": "meal",
 "loc": "Titaya's Thai Cuisine, 5501 N Lamar Blvd #C101, Austin, TX 78751",
-"notes": "Dinner service starts at 5. Try the crab fried rice and the mango sticky rice. Ride: second car."
+"notes": "Leave at 5:35. Dinner service starts at 5. Try the crab fried rice and the mango sticky rice. Ride: second car."
 },
 {
 "date": "2026-12-30",
@@ -1524,8 +1667,8 @@
 },
 {
 "date": "2026-12-31",
-"start": "09:45",
-"end": "12:00",
+"start": "10:05",
+"end": "11:55",
 "title": "Easy creek hike: Bull Creek District Park",
 "who": [
 "Dad",
@@ -1538,7 +1681,7 @@
 ],
 "cat": "outdoors",
 "loc": "Bull Creek District Park, 6701 Lakewood Dr, Austin, TX 78731",
-"notes": "Flat creekside trail; wear shoes that can get wet. Bring the kite. Home for lunch and E's nap."
+"notes": "Leave at 9:45 in two cars. Flat creekside trail; wear shoes that can get wet. Bring the kite. Home for lunch and E's nap."
 },
 {
 "date": "2026-12-31",
@@ -1669,11 +1812,11 @@
 ],
 "cat": "study",
 "loc": "Epoch Coffee (open 24/7), 221 W North Loop Blvd, Austin, TX 78751",
-"notes": "Libraries are closed on New Year's Day."
+"notes": "Leave at 8:05. Libraries are closed on New Year's Day."
 },
 {
 "date": "2027-01-01",
-"start": "10:30",
+"start": "11:00",
 "end": "11:45",
 "title": "Franklin Barbecue pickup (preorder)",
 "who": [
@@ -1682,12 +1825,12 @@
 ],
 "cat": "errand",
 "loc": "Franklin Barbecue, 900 E 11th St, Austin, TX 78702",
-"notes": "Pickup window 11:00-11:30 at the trailer behind the restaurant. Bring Lucas's order confirmation. Ride: second car."
+"notes": "Leave the house at 10:30; home by about 12:15. Arrive between 11:00 and 11:30, at the seafoam green Preorder Trailer behind the restaurant. The order is under Lucas, check #18. They slice the meat when you arrive, so expect a wait. 3 parking spots are reserved for preorders. Pickles, onions, sauce and bread are included; plates, napkins and forks are not. Ride: second car."
 },
 {
 "date": "2027-01-01",
-"start": "12:00",
-"end": "13:00",
+"start": "12:20",
+"end": "13:05",
 "title": "New Year's lunch: Franklin Barbecue feast",
 "who": [
 "Dad",
@@ -1704,8 +1847,8 @@
 },
 {
 "date": "2027-01-01",
-"start": "13:00",
-"end": "15:30",
+"start": "13:05",
+"end": "15:25",
 "title": "Afternoon nap (E); free time for everyone else",
 "who": [
 "Dad",
@@ -1735,7 +1878,7 @@
 ],
 "cat": "outdoors",
 "loc": "Zilker Park, 2100 Barton Springs Rd, Austin, TX 78746",
-"notes": "Austin's classic kite lawn. Sunset is around 5:40."
+"notes": "Leave at 3:30 in two cars. Austin's classic kite lawn. Sunset is around 5:40."
 },
 {
 "date": "2027-01-01",
@@ -1752,7 +1895,7 @@
 "Yu Pei"
 ],
 "cat": "lights",
-"loc": "Zilker Holiday Tree, Zilker Park",
+"loc": "Zilker Holiday Tree, 2100 Barton Springs Rd, Austin, TX 78746",
 "notes": "Lights come on at dusk. Kids love spinning under the tree."
 },
 {
@@ -1793,71 +1936,37 @@
 },
 {
 "date": "2027-01-02",
-"start": "09:00",
-"end": "10:30",
-"title": "Home Depot Kids Workshop with A + Ben",
-"who": [
-"Lucas"
-],
-"cat": "lucas",
-"loc": "The Home Depot",
-"notes": "Free. Arrive by 9.",
-"own": true
-},
-{
-"date": "2027-01-02",
-"start": "09:00",
-"end": "10:30",
-"title": "Home Depot Kids Workshop: Claw Machine Bank",
-"who": [
-"Ben"
-],
-"cat": "kids",
-"loc": "The Home Depot",
-"notes": "Free. Goes with Lucas and A."
-},
-{
-"date": "2027-01-02",
 "start": "09:30",
-"end": "12:00",
-"title": "Free morning: pack, rest, last-minute shopping",
+"end": "11:00",
+"title": "Explore Austin's parks: Pease Park",
 "who": [
 "Dad",
 "Mom",
+"Samuel",
+"Hyrum",
+"Ben",
+"Lucas",
 "Yu Pei"
 ],
-"cat": "home",
-"loc": "The house",
-"notes": ""
+"cat": "outdoors",
+"loc": "Pease Park (Kingsbury Commons), 1100 Kingsbury St, Austin, TX 78703",
+"notes": "Leave at 9:05 in two cars; home by 11:25. Free. Playground and treehouse for the little ones, trails along Shoal Creek for everyone else. If the small lot is full, park free in the ACC Rio Grande garage, 816 W 12th St."
 },
 {
 "date": "2027-01-02",
-"start": "09:30",
-"end": "11:45",
-"title": "Free morning: pack, rest, last-minute shopping",
-"who": [
-"Samuel",
-"Hyrum"
-],
-"cat": "home",
-"loc": "The house",
-"notes": ""
-},
-{
-"date": "2027-01-02",
-"start": "11:00",
-"end": "12:15",
+"start": "11:40",
+"end": "12:25",
 "title": "Study / work block: Milwood Library",
 "who": [
 "Lucas"
 ],
 "cat": "study",
 "loc": "Milwood Branch Library, 12500 Amherst Dr, Austin, TX 78727",
-"notes": "Drop Ben and A at the house first."
+"notes": "Drop everyone at the house first."
 },
 {
 "date": "2027-01-02",
-"start": "11:45",
+"start": "11:50",
 "end": "12:45",
 "title": "Pick up Paprika (Saturday al pastor) + Chicha boba",
 "who": [
@@ -1865,8 +1974,8 @@
 "Hyrum"
 ],
 "cat": "errand",
-"loc": "Paprika, 6539 N Lamar Blvd; Chicha San Chen, 6501 Airport Blvd #100",
-"notes": "About 25 tacos, plus boba. Ride: second car."
+"loc": "Paprika, 6539 N Lamar Blvd, Austin, TX 78752",
+"notes": "Leave at 11:30 in the second car. About 25 tacos, plus boba. Second stop: Chicha San Chen, 6501 Airport Blvd #100, Austin, TX 78752. Home by 12:45."
 },
 {
 "date": "2027-01-02",
@@ -1920,7 +2029,7 @@
 ],
 "cat": "meal",
 "loc": "Old Alley Hot Pot, 11900 Metric Blvd Ste F, Austin, TX 78758",
-"notes": "Go early with the kids. Order the tomato or chicken broth alongside the spicy one, and seat the toddlers away from the burners."
+"notes": "Leave at 4:30 in two cars. Go early with the kids. Order the tomato or chicken broth alongside the spicy one, and seat the toddlers away from the burners."
 },
 {
 "date": "2027-01-02",
@@ -1942,8 +2051,8 @@
 },
 {
 "date": "2027-01-03",
-"start": "08:00",
-"end": "10:45",
+"start": "06:45",
+"end": "07:55",
 "title": "Breakfast, pack, tidy up",
 "who": [
 "Dad",
@@ -1956,13 +2065,13 @@
 ],
 "cat": "home",
 "loc": "The house",
-"notes": "Run the dishwasher (one pod), take out the trash, strip the beds, lock up."
+"notes": "Pack the night before, sandwiches for lunch included. Run the dishwasher (one pod), take out the trash, strip the beds, lock up."
 },
 {
 "date": "2027-01-03",
-"start": "10:45",
-"end": "11:00",
-"title": "Check out and head home",
+"start": "07:55",
+"end": "08:10",
+"title": "Check out",
 "who": [
 "Dad",
 "Mom",
@@ -1974,7 +2083,43 @@
 ],
 "cat": "home",
 "loc": "The house",
-"notes": "Checkout is before 11 am. Safe travels!"
+"notes": "Everything in the cars; you don't come back to the house."
+},
+{
+"date": "2027-01-03",
+"start": "08:50",
+"end": "11:00",
+"title": "Church: Lake Travis Ward",
+"who": [
+"Dad",
+"Mom",
+"Samuel",
+"Hyrum",
+"Ben",
+"Lucas",
+"Yu Pei"
+],
+"cat": "church",
+"loc": "The Church of Jesus Christ of Latter-day Saints, 12001 Bee Caves Rd, Bee Cave, TX 78738",
+"notes": "Leave at 8:10 with bags packed (about 40 minutes). Starts 9:00, two hours, sacrament meeting first. Ward scouting: Lake Travis side. Times can change in January, so Lucas is confirming."
+},
+{
+"date": "2027-01-03",
+"start": "11:40",
+"end": "12:45",
+"title": "Bullock Texas State History Museum (free day), on the way home",
+"who": [
+"Dad",
+"Mom",
+"Samuel",
+"Hyrum",
+"Ben",
+"Lucas",
+"Yu Pei"
+],
+"cat": "history",
+"loc": "Bullock Museum, 1800 N Congress Ave, Austin, TX 78701",
+"notes": "Exhibits are free all day on the first Sunday of the month. Eat your packed sandwiches first. Park on the street, where meters are free on Sundays; or use the museum garage for $15. Lucas leaves by 12:45 to be home before teaching at 3. Lock bags out of sight in the cars. Safe travels!"
 },
 {
 "date": "2027-01-03",
