@@ -96,7 +96,7 @@
 ],
 "cat": "outing",
 "loc": "1207 Barton Springs Rd, Austin, TX 78704",
-"notes": "Lucas drives. Leave the house at 1:40; back around 4:30."
+"notes": "Lucas drives. Leave the house at 1:40. You two pick up dinner on the way back."
 },
 {
 "date": "2026-12-23",
@@ -108,13 +108,13 @@
 ],
 "cat": "lucas",
 "loc": "1207 Barton Springs Rd, Austin, TX 78704",
-"notes": "",
+"notes": "Leave at 4:00 sharp for the Din Ho pickup.",
 "own": true
 },
 {
 "date": "2026-12-23",
 "start": "15:00",
-"end": "15:55",
+"end": "16:45",
 "title": "Drive in, arrive and settle in (text the group your ETA)",
 "who": [
 "Dad",
@@ -125,21 +125,40 @@
 ],
 "cat": "home",
 "loc": "The house",
-"notes": "Come whenever you get in. Lucas will text you how to get into the house."
+"notes": "Aim to be here by 4:45; dinner is at 5:00. Lucas will text you how to get into the house."
 },
 {
 "date": "2026-12-23",
-"start": "16:15",
-"end": "17:15",
-"title": "Costco run (the big stock-up)",
+"start": "16:25",
+"end": "16:55",
+"title": "Pick up Din Ho takeout",
+"who": [
+"Lucas",
+"Thomas"
+],
+"cat": "errand",
+"loc": "Din Ho Chinese BBQ, 8557 Research Blvd #116, Austin, TX 78758",
+"notes": "Straight from putt-putt. The order is under Lucas for 4:30. Home by 4:55."
+},
+{
+"date": "2026-12-23",
+"start": "17:00",
+"end": "17:25",
+"title": "Dinner at home: Din Ho Beijing duck + BBQ",
 "who": [
 "Dad",
 "Mom",
-"Samuel"
+"Thomas",
+"Joanna",
+"Samuel",
+"Hyrum",
+"Ben",
+"Lucas",
+"Yu Pei"
 ],
-"cat": "errand",
-"loc": "Costco, 10401 Research Blvd, Austin, TX 78759",
-"notes": "Leave the house at 4:00. Go once you've arrived; shift it if the drive runs late. The shopping list is on this page. Costco is closed Dec 25 and Jan 1."
+"cat": "meal",
+"loc": "The house",
+"notes": "Lucas's class starts at 5:30, so eat right at 5:00."
 },
 {
 "date": "2026-12-23",
@@ -156,23 +175,17 @@
 },
 {
 "date": "2026-12-23",
-"start": "18:45",
-"end": "19:45",
-"title": "Dinner at home: Costco rotisserie chicken",
+"start": "18:05",
+"end": "19:15",
+"title": "Costco run (the big stock-up)",
 "who": [
 "Dad",
 "Mom",
-"Thomas",
-"Joanna",
-"Samuel",
-"Hyrum",
-"Ben",
-"Lucas",
-"Yu Pei"
+"Samuel"
 ],
-"cat": "meal",
-"loc": "The house",
-"notes": ""
+"cat": "errand",
+"loc": "Costco, 10401 Research Blvd, Austin, TX 78759",
+"notes": "Leave at 5:50, after dinner; home by 7:30. The shopping list is on this page. Also get an easy backup for Christmas Eve dinner, like rotisserie chicken or a ready-to-bake lasagna. Costco is closed Dec 25 and Jan 1."
 },
 {
 "date": "2026-12-23",
@@ -270,22 +283,22 @@
 },
 {
 "date": "2026-12-24",
-"start": "12:20",
-"end": "13:15",
-"title": "Pick up lunch: Paprika tacos + Chicha San Chen boba",
+"start": "12:25",
+"end": "12:40",
+"title": "Pick up boba: Chicha San Chen",
 "who": [
 "Samuel",
 "Hyrum"
 ],
 "cat": "errand",
-"loc": "Paprika, 6539 N Lamar Blvd, Austin, TX 78752",
-"notes": "Uber straight from the park at 12:10. About 30 tacos (suadero, carnitas, quesitacos), and boba for everyone. Paprika sells out, so don't wait. Second stop: Chicha San Chen, 6501 Airport Blvd #100, Austin, TX 78752. Home by 1:15."
+"loc": "Chicha San Chen, 6501 Airport Blvd #100, Austin, TX 78752",
+"notes": "Uber straight from the park at 12:10. Lucas orders ahead for 12:25. Uber home by 1:05."
 },
 {
 "date": "2026-12-24",
-"start": "13:20",
+"start": "13:10",
 "end": "14:00",
-"title": "Lunch at home: Paprika + boba",
+"title": "Lunch at home: leftovers + boba",
 "who": [
 "Dad",
 "Mom",
@@ -299,7 +312,7 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": ""
+"notes": "Din Ho leftovers and Costco food."
 },
 {
 "date": "2026-12-24",
@@ -323,9 +336,22 @@
 },
 {
 "date": "2026-12-24",
-"start": "16:45",
-"end": "18:25",
-"title": "Christmas Eve dinner: Bamboo House (Peking duck)",
+"start": "16:20",
+"end": "16:35",
+"title": "Pick up Kitchen 234 (Nigerian)",
+"who": [
+"Samuel",
+"Hyrum"
+],
+"cat": "errand",
+"loc": "Kitchen 234, 510 E Anderson Ln, Austin, TX 78752",
+"notes": "Leave at 4:00 in the second car. Lucas orders ahead for 4:15. Check the order before leaving. Home by 4:55."
+},
+{
+"date": "2026-12-24",
+"start": "17:00",
+"end": "18:10",
+"title": "Christmas Eve dinner at home: Nigerian feast",
 "who": [
 "Dad",
 "Mom",
@@ -338,13 +364,13 @@
 "Yu Pei"
 ],
 "cat": "meal",
-"loc": "Bamboo House, 7010 Easy Wind Dr #100, Austin, TX 78752",
-"notes": "Leave the house at 4:20. The Peking duck is dine-in only and limited, so be on time. Arcade games for the kids while you wait. Ride: two cars plus an Uber for Samuel and Hyrum."
+"loc": "The house",
+"notes": "Jollof rice, fried rice, chicken, fish, plantain and puff puff. Jollof can be spicy, so start the little ones on fried rice, chicken and plantain. Leave for the lights at 6:15."
 },
 {
 "date": "2026-12-24",
-"start": "18:45",
-"end": "19:30",
+"start": "18:40",
+"end": "19:25",
 "title": "Holiday lights walk: 37th Street",
 "who": [
 "Dad",
@@ -359,7 +385,7 @@
 ],
 "cat": "lights",
 "loc": "W 37th St (Guadalupe to Speedway), Austin, TX 78705",
-"notes": "Free neighborhood light display, about 10 minutes from Bamboo House."
+"notes": "Free neighborhood light display. Leave the house at 6:15 in two cars plus an Uber for Samuel and Hyrum."
 },
 {
 "date": "2026-12-24",
@@ -612,7 +638,7 @@
 {
 "date": "2026-12-26",
 "start": "10:15",
-"end": "13:30",
+"end": "13:00",
 "title": "Slow morning at the house",
 "who": [
 "Mom",
@@ -626,7 +652,7 @@
 "date": "2026-12-26",
 "start": "10:30",
 "end": "12:30",
-"title": "The Domain + Domain Northside: post-Christmas shopping and lunch",
+"title": "The Domain + Domain Northside: post-Christmas shopping",
 "who": [
 "Dad",
 "Samuel",
@@ -635,7 +661,7 @@
 ],
 "cat": "outing",
 "loc": "Domain Northside, Rock Rose Ave, Austin, TX 78758",
-"notes": "Leave at 10:15 in the second car, once it's back from Thinkery."
+"notes": "Leave at 10:15 in the second car, once it's back from Thinkery. At 12:30 pick up Thomas at Houndstooth and head home for lunch."
 },
 {
 "date": "2026-12-26",
@@ -652,22 +678,6 @@
 },
 {
 "date": "2026-12-26",
-"start": "12:45",
-"end": "13:25",
-"title": "Pick up Paprika (Saturday al pastor) + Chicha boba",
-"who": [
-"Dad",
-"Thomas",
-"Samuel",
-"Hyrum",
-"Ben"
-],
-"cat": "errand",
-"loc": "Paprika, 6539 N Lamar Blvd, Austin, TX 78752",
-"notes": "Leave Domain Northside at 12:30 in the second car, all five of you. Save some for Lucas; he finishes teaching at 2. Second stop: Chicha San Chen, 6501 Airport Blvd #100, Austin, TX 78752. Home by 1:25."
-},
-{
-"date": "2026-12-26",
 "start": "13:00",
 "end": "14:00",
 "title": "Tutoring",
@@ -681,18 +691,22 @@
 },
 {
 "date": "2026-12-26",
-"start": "13:30",
-"end": "14:00",
+"start": "13:00",
+"end": "13:45",
 "title": "Lunch at home",
 "who": [
+"Dad",
 "Mom",
 "Thomas",
 "Joanna",
+"Samuel",
+"Hyrum",
+"Ben",
 "Yu Pei"
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": ""
+"notes": "Christmas leftovers. Save a plate for Lucas; he finishes teaching at 2."
 },
 {
 "date": "2026-12-26",
@@ -735,7 +749,7 @@
 "Yu Pei"
 ],
 "cat": "meal",
-"loc": "Loro, 11601 Domain Dr #200, Austin, TX 78758",
+"loc": "Loro, 11601 Domain Dr #150, Austin, TX 78758",
 "notes": "No reservations: order at the counter. Finish by 4:50, then walk to the spa."
 },
 {
@@ -762,8 +776,8 @@
 "Hyrum"
 ],
 "cat": "errand",
-"loc": "Loro, 11601 Domain Dr #200, Austin, TX 78758",
-"notes": "Leave at 5:10 in Lucas's car. Lucas orders ahead for 5:30. Home by 5:50."
+"loc": "Loro, 11601 Domain Dr #150, Austin, TX 78758",
+"notes": "Leave at 5:10 in Lucas's car. Already ordered for 5:30, under Lucas. Restaurant: (512) 212-9555. Home by 5:50."
 },
 {
 "date": "2026-12-26",
@@ -1123,13 +1137,26 @@
 ],
 "cat": "history",
 "loc": "Texas State Capitol, 1100 Congress Ave, Austin, TX 78701",
-"notes": "Leave the house at 9:15. The tour takes about 40 minutes, then look around the grounds. Free, no booking needed. Security line is at the north entrance. Ride: two cars (10 people). Head home at 11:15."
+"notes": "Leave the house at 9:15. The tour takes about 40 minutes, then look around the grounds. Free, no booking needed. Security line is at the north entrance. Ride: two cars (10 people). Head home at 11:15; the second car stops for tacos on the way."
+},
+{
+"date": "2026-12-28",
+"start": "11:35",
+"end": "11:42",
+"title": "Pick up tacos: La Montaña",
+"who": [
+"Samuel",
+"Hyrum"
+],
+"cat": "errand",
+"loc": "La Montaña Tacos, 11212 N IH-35, Austin, TX 78753",
+"notes": "On the way home from the Capitol, so ride in the second car. Lucas orders ahead for 11:35. Home by 12:00."
 },
 {
 "date": "2026-12-28",
 "start": "12:00",
 "end": "12:45",
-"title": "Lunch at home",
+"title": "Lunch at home: La Montaña tacos",
 "who": [
 "Dad",
 "Mom",
@@ -1587,8 +1614,8 @@
 },
 {
 "date": "2026-12-30",
-"start": "15:45",
-"end": "16:45",
+"start": "15:15",
+"end": "16:05",
 "title": "Grocery run for New Year's Eve dumpling night",
 "who": [
 "Dad",
@@ -1596,7 +1623,7 @@
 ],
 "cat": "errand",
 "loc": "MT Supermarket, Chinatown Center, 10901 N Lamar Blvd, Austin, TX 78753",
-"notes": "Leave at 3:30. Dumpling wrappers, ground pork, napa cabbage, chives, ginger, noodles."
+"notes": "Leave at 3:00; home by 4:25, before the Thai dinner. Dumpling wrappers, ground pork, napa cabbage, chives, ginger, noodles."
 },
 {
 "date": "2026-12-30",
@@ -1610,6 +1637,22 @@
 "cat": "meal",
 "loc": "The house",
 "notes": ""
+},
+{
+"date": "2026-12-30",
+"start": "17:00",
+"end": "18:45",
+"title": "Kid-free dinner: Titaya's Thai",
+"who": [
+"Dad",
+"Mom",
+"Samuel",
+"Hyrum",
+"Ben"
+],
+"cat": "meal",
+"loc": "Titaya's Thai Cuisine, 5501 N Lamar Blvd #C101, Austin, TX 78751",
+"notes": "Leave at 4:35. Walk-in only, no reservations: be there when dinner opens at 5. Try the crab fried rice and the mango sticky rice. Ride: second car."
 },
 {
 "date": "2026-12-30",
@@ -1635,22 +1678,6 @@
 "loc": "",
 "notes": "Online, from the car.",
 "own": true
-},
-{
-"date": "2026-12-30",
-"start": "18:00",
-"end": "19:45",
-"title": "Kid-free dinner: Titaya's Thai",
-"who": [
-"Dad",
-"Mom",
-"Samuel",
-"Hyrum",
-"Ben"
-],
-"cat": "meal",
-"loc": "Titaya's Thai Cuisine, 5501 N Lamar Blvd #C101, Austin, TX 78751",
-"notes": "Leave at 5:35. Dinner service starts at 5. Try the crab fried rice and the mango sticky rice. Ride: second car."
 },
 {
 "date": "2026-12-30",
@@ -1966,19 +1993,6 @@
 },
 {
 "date": "2027-01-02",
-"start": "11:50",
-"end": "12:45",
-"title": "Pick up Paprika (Saturday al pastor) + Chicha boba",
-"who": [
-"Samuel",
-"Hyrum"
-],
-"cat": "errand",
-"loc": "Paprika, 6539 N Lamar Blvd, Austin, TX 78752",
-"notes": "Leave at 11:30 in the second car. About 25 tacos, plus boba. Second stop: Chicha San Chen, 6501 Airport Blvd #100, Austin, TX 78752. Home by 12:45."
-},
-{
-"date": "2027-01-02",
 "start": "12:45",
 "end": "13:30",
 "title": "Lunch at home",
@@ -1993,7 +2007,7 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": ""
+"notes": "Use up the leftovers."
 },
 {
 "date": "2027-01-02",
@@ -2015,8 +2029,8 @@
 },
 {
 "date": "2027-01-02",
-"start": "16:45",
-"end": "18:45",
+"start": "16:15",
+"end": "18:00",
 "title": "Farewell dinner: Old Alley Hot Pot",
 "who": [
 "Dad",
@@ -2029,11 +2043,11 @@
 ],
 "cat": "meal",
 "loc": "Old Alley Hot Pot, 11900 Metric Blvd Ste F, Austin, TX 78758",
-"notes": "Leave at 4:30 in two cars. Go early with the kids. Order the tomato or chicken broth alongside the spicy one, and seat the toddlers away from the burners."
+"notes": "Leave at 4:00 in two cars. No reservations, so come early to beat the wait. Order the tomato or chicken broth alongside the spicy one, and seat the toddlers away from the burners."
 },
 {
 "date": "2027-01-02",
-"start": "19:30",
+"start": "19:00",
 "end": "22:00",
 "title": "Last board game night + pack",
 "who": [

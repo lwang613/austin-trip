@@ -1,19 +1,13 @@
 [
 {"group":"Now","items":[
- {"id":"bamboo","t":"Bamboo House, Christmas Eve","when":"Thu Dec 24, 4:45 pm, 12 people","get":"Closed Tuesdays. Call tonight before 8:30, or Wed from 11 am. Ask if they're open Christmas Eve, can seat 12, and can hold 2 Peking ducks.","after":"If they won't hold a table, send two people at 4:15 to get in line. If they're closed, swap: Old Alley on Dec 24, Bamboo House on Sat Jan 2.","links":[["Call (682) 428-7846","tel:+16824287846"]]},
+ {"id":"kitchen234","t":"Kitchen 234, Christmas Eve dinner","when":"Thu Dec 24, 4:15 pm pickup, for 12","get":"Christmas Joy Package ($260, choose plantain) plus a quarter pan of fried chicken ($45). About $330 with tax.","after":"Call Tue Dec 22 at 10 am to reserve it. Online, Thursday times only open up the day before, so if they want it ordered there, do it Wed Dec 23.","links":[["Call (832) 970-0631","tel:+18329700631"],["Order online","https://app.kitchen234.com/"]]},
+ {"id":"lamontana","t":"La Montaña tacos, one lunch","when":"Mon Dec 28, 11:35 am pickup, for 12","get":"30 tacos: mostly al pastor, some asada. About $100. Samuel and Hyrum pick up on the way home from the Capitol.","links":[["Order online","https://la-montana-tacos-2-austin-2.cloveronline.com/menu/all"],["Call (737) 203-5570","tel:+17372035570"]]},
  {"id":"flights","t":"Thomas and Joanna book their flight home","when":"Wed Dec 30","get":"After about 2:00 pm fits best. Then update the airport run."},
  {"id":"text","t":"Text everyone","get":"House address, how to get in, Wi-Fi, and their own link to this page.","copy":true},
  {"id":"forward","t":"Forward the tickets","get":"Thinkery email to Yu Pei, Joanna and Thomas. Franklin confirmation to Samuel and Hyrum."}
 ]},
-{"group":"Book by Sat Dec 26","items":[
- {"id":"titaya","t":"Titaya's Thai","when":"Wed Dec 30, 6:00 pm, 5 people","get":"Dad, Mom, Samuel, Hyrum, Ben. Ask if they take a reservation for 5.","after":"If not, have them arrive at 5:30.","links":[["Call (512) 458-1792","tel:+15124581792"]]},
- {"id":"alley","t":"Old Alley Hot Pot, farewell dinner","when":"Sat Jan 2, 4:45 pm, 9 people","get":"Ask for one big table and a high chair.","after":"They open at 4:30 on weekdays, so call after that.","links":[["Call (512) 582-0088","tel:+15125820088"]]}
-]},
-{"group":"Order food on the day","items":[
- {"id":"p24","t":"Paprika + Chicha lunch","when":"Thu Dec 24, about 12:20","get":"30 tacos and boba for everyone. Samuel and Hyrum pick up. Check that both are open Christmas Eve."},
- {"id":"p26","t":"Paprika + Chicha lunch","when":"Sat Dec 26, about 12:45","get":"25 tacos (al pastor day) and boba. The Domain group and Thomas pick up."},
- {"id":"loro","t":"Loro takeout for the guys and kids","when":"Sat Dec 26, order about 4:45 for a 5:30 pickup","get":"Dinner for Dad, Thomas, Samuel, Hyrum, Ben, you + the kids. Samuel and Hyrum pick it up in your car.","after":"The ladies eat there at about 4:00; no reservation needed.","links":[["Order (choose The Domain)","https://takeout.loroeats.com/"]]},
- {"id":"p2","t":"Paprika + Chicha lunch","when":"Sat Jan 2, about 11:45","get":"25 tacos (al pastor day) and boba. Samuel and Hyrum pick up."}
+{"group":"Order on the day","items":[
+ {"id":"boba","t":"Chicha San Chen boba","when":"Order the morning of Thu Dec 24, for 12:25 pm pickup","get":"9 drinks. Same-day orders only. Samuel and Hyrum pick up after the kite park. They normally open at noon; check that they're open Christmas Eve.","links":[["Order online","https://pos.chowbus.com/online-ordering/store/ChiCha-San-Chen-Austin/21701"],["Call (512) 695-6868","tel:+15126956868"]]}
 ]},
 {"group":"Decide later","items":[
  {"id":"thinkery2","t":"Decide on Thinkery for Wednesday","when":"Wed Dec 30, 10:00 am","get":"If Saturday was fun: Dad, Hyrum, Ben + your 2, $19.95 each. The $9 session only runs on Fridays and Saturdays.","links":[["Tickets","https://thinkeryaustin.org/visit-us"]]},
