@@ -22,7 +22,11 @@
 ],
 "cat": "home",
 "loc": "The house",
-"notes": "Take your kids' two car seats out here. The airport run needs the back seat for Joanna, Thomas and the baby's seat."
+"notes": "Take your kids' two car seats out here. The airport run needs the back seat for Joanna, Thomas and the baby's seat.",
+"jobs": {
+"Lucas": "Drive. Take both car seats out of your car for the airport run.",
+"Yu Pei": "Unload, set up the kids' beds, and get E down for the 1:30 nap."
+}
 },
 {
 "date": "2026-12-23",
@@ -34,7 +38,10 @@
 ],
 "cat": "ride",
 "loc": "Austin-Bergstrom International Airport, 3600 Presidential Blvd, Austin, TX 78719",
-"notes": "Leave at 11:40. They land at 12:25. Joanna and the baby go to the house; Thomas stays with you."
+"notes": "Leave at 11:40. They land at 12:25. Joanna and the baby go to the house; Thomas stays with you.",
+"jobs": {
+"Lucas": "Drive."
+}
 },
 {
 "date": "2026-12-23",
@@ -47,7 +54,11 @@
 ],
 "cat": "ride",
 "loc": "Austin-Bergstrom International Airport, 3600 Presidential Blvd, Austin, TX 78719",
-"notes": "Bring the baby's car seat for Lucas's car. Text Lucas when you have your bags."
+"notes": "Bring the baby's car seat for Lucas's car. Text Lucas when you have your bags.",
+"jobs": {
+"Thomas": "Install the baby's car seat in Lucas's car.",
+"Joanna": "Text Lucas when you have the bags."
+}
 },
 {
 "date": "2026-12-23",
@@ -59,7 +70,10 @@
 ],
 "cat": "ride",
 "loc": "The house",
-"notes": "Grab lunch on the way. Leave for putt-putt with Thomas by 1:40."
+"notes": "Grab lunch on the way. Leave for putt-putt with Thomas by 1:40.",
+"jobs": {
+"Lucas": "Drive. Stop for a quick lunch on the way."
+}
 },
 {
 "date": "2026-12-23",
@@ -72,7 +86,11 @@
 ],
 "cat": "ride",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Thomas": "Carry the bags in, then go to putt-putt with Lucas.",
+"Joanna": "Take the baby in and set up the crib."
+}
 },
 {
 "date": "2026-12-23",
@@ -84,7 +102,10 @@
 ],
 "cat": "nap",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Joanna": "Put the baby down for the nap."
+}
 },
 {
 "date": "2026-12-23",
@@ -96,7 +117,10 @@
 ],
 "cat": "outing",
 "loc": "1207 Barton Springs Rd, Austin, TX 78704",
-"notes": "Lucas drives. Leave the house at 1:40. You two pick up dinner on the way back."
+"notes": "Lucas drives. Leave the house at 1:40. You two pick up dinner on the way back.",
+"jobs": {
+"Thomas": "Help carry the Din Ho order at 4:30."
+}
 },
 {
 "date": "2026-12-23",
@@ -109,7 +133,10 @@
 "cat": "lucas",
 "loc": "1207 Barton Springs Rd, Austin, TX 78704",
 "notes": "Leave at 4:00 sharp for the Din Ho pickup.",
-"own": true
+"own": true,
+"jobs": {
+"Lucas": "Drive."
+}
 },
 {
 "date": "2026-12-23",
@@ -125,7 +152,14 @@
 ],
 "cat": "home",
 "loc": "The house",
-"notes": "Aim to be here by 4:45; dinner is at 5:00. Lucas will text you how to get into the house."
+"notes": "Aim to be here by 4:45; dinner is at 5:00. Lucas will text you how to get into the house.",
+"jobs": {
+"Dad": "Drive.",
+"Mom": "Text the group your ETA.",
+"Samuel": "Unload the car with Hyrum.",
+"Hyrum": "Unload the car with Samuel.",
+"Ben": "Set the table for 5:00."
+}
 },
 {
 "date": "2026-12-23",
@@ -138,7 +172,11 @@
 ],
 "cat": "errand",
 "loc": "Din Ho Chinese BBQ, 8557 Research Blvd #116, Austin, TX 78758",
-"notes": "Straight from putt-putt. The order is under Lucas for 4:30. Home by 4:55."
+"notes": "Straight from putt-putt. The order is under Lucas for 4:30. Home by 4:55.",
+"jobs": {
+"Lucas": "Drive and pick up the order (it's under your name).",
+"Thomas": "Check the order against the receipt and carry."
+}
 },
 {
 "date": "2026-12-23",
@@ -158,7 +196,14 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": "Lucas's class starts at 5:30, so eat right at 5:00."
+"notes": "Lucas's class starts at 5:30, so eat right at 5:00.",
+"jobs": {
+"Thomas": "Dishes with Joanna.",
+"Joanna": "Pack the leftovers for tomorrow's lunch; dishes with Thomas.",
+"Hyrum": "Clear the table.",
+"Ben": "Clear the table.",
+"Yu Pei": "Feed A and E, then bath and bedtime by 7:30."
+}
 },
 {
 "date": "2026-12-23",
@@ -185,7 +230,12 @@
 ],
 "cat": "errand",
 "loc": "Costco, 10401 Research Blvd, Austin, TX 78759",
-"notes": "Leave at 5:50, after dinner; home by 7:30. The shopping list is on this page. Dad and Samuel are cooking Christmas dinner, so pick out everything for it now. Also get an easy backup for Christmas Eve dinner, like rotisserie chicken or a ready-to-bake lasagna. Costco is closed Dec 25 and Jan 1."
+"notes": "Leave at 5:50, after dinner; home by 7:30. The full shopping list is on the trip page. Dad and Samuel are cooking Christmas dinner, so pick out everything for it now. Also get an easy backup for Christmas Eve dinner, like rotisserie chicken or a ready-to-bake lasagna. Costco is closed Dec 25 and Jan 1.",
+"jobs": {
+"Dad": "Drive and pay. Choose the main dish for Christmas dinner with Samuel.",
+"Mom": "Get the everyday food: rotisserie chickens; bread, deli meat, cheese, peanut butter; eggs, milk, yogurt; fruit; cucumbers, tomatoes, salad kits; chicken thighs, rice, frozen broccoli, frozen dumplings; juice, sparkling water; kids' snacks; diapers and wipes; paper plates, cups, napkins; zip bags, foil.",
+"Samuel": "Get everything for the Christmas dinner dishes you're cooking. Load and unload the car."
+}
 },
 {
 "date": "2026-12-23",
@@ -205,7 +255,12 @@
 ],
 "cat": "games",
 "loc": "The house",
-"notes": "Kids in bed by 7:30. Quiet hours start at 10 pm."
+"notes": "Kids in bed by 7:30. Quiet hours start at 10 pm.",
+"jobs": {
+"Samuel": "Pick the first game.",
+"Lucas": "Put the kids' two car seats back in your car.",
+"Thomas": "Put the baby's seat in the second car."
+}
 },
 {
 "date": "2026-12-24",
@@ -221,12 +276,18 @@
 ],
 "cat": "gym",
 "loc": "Gold's Gym Austin Burnet, 7301 Burnet Rd #300A, Austin, TX 78757",
-"notes": "Leave at 6:40 in both cars. Afterward Lucas and Thomas go study, and the others drive the second car home. Guests may need passes. Ben stays with an adult and needs a parent's waiver."
+"notes": "Leave at 6:40 in both cars. Afterward Lucas and Thomas go study, and the others drive the second car home. Guests may need passes. Ben stays with an adult and needs a parent's waiver.",
+"jobs": {
+"Lucas": "Drive Thomas in your car, then go on to study.",
+"Samuel": "Drive Hyrum and Ben there and home in the second car.",
+"Ben": "Bring your signed waiver. Stay with Samuel or Hyrum.",
+"Hyrum": "Keep an eye on Ben."
+}
 },
 {
 "date": "2026-12-24",
 "start": "08:35",
-"end": "10:25",
+"end": "10:15",
 "title": "Study / work block: Houndstooth Rock Rose (library closed)",
 "who": [
 "Lucas",
@@ -247,7 +308,11 @@
 ],
 "cat": "kids",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Mom": "Make breakfast.",
+"Yu Pei": "Feed and dress A and E."
+}
 },
 {
 "date": "2026-12-24",
@@ -259,7 +324,22 @@
 ],
 "cat": "nap",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Joanna": "Put the baby down."
+}
+},
+{
+"date": "2026-12-24",
+"start": "10:15",
+"end": "10:25",
+"title": "Order the Chicha San Chen boba",
+"who": [
+"Lucas"
+],
+"cat": "errand",
+"loc": "",
+"notes": "Same-day orders only. Schedule pickup for 12:25: https://pos.chowbus.com/online-ordering/store/ChiCha-San-Chen-Austin/21701 or call (512) 695-6868. The 8 drinks: 3 Sparkling Orange with Konjac (comes as is); 1 Taro Milk Tea: green tea base, light sugar, less ice (taro balls included); 1 Fruit Gathering: light sugar, less ice, coconut jelly; 1 Fruit Gathering: light sugar, less ice, golden tea jelly; 1 High Mountain Pouchong with Orange: light sugar, less ice, konjac; 1 High Mountain Pouchong with Passion Fruit: light sugar, less ice, coconut jelly. About $64 with tax. Text Samuel and Hyrum the order number."
 },
 {
 "date": "2026-12-24",
@@ -279,7 +359,16 @@
 ],
 "cat": "outdoors",
 "loc": "Mueller Lake Park, 4550 Mueller Blvd, Austin, TX 78723",
-"notes": "Leave the house at 10:45. Bring the kite. Big lawn plus a playground by the lake. Ride: two cars, plus an Uber for Samuel and Hyrum."
+"notes": "Leave the house at 10:45. Bring the kite. Big lawn plus a playground by the lake. Ride: two cars, plus an Uber for Samuel and Hyrum.",
+"jobs": {
+"Lucas": "Drive Yu Pei, A, E and Ben.",
+"Dad": "Drive Mom, Thomas, Joanna and the baby.",
+"Samuel": "Take the Uber with Hyrum.",
+"Hyrum": "Bring the kite.",
+"Yu Pei": "Pack snacks and the diaper bag.",
+"Joanna": "Pack the baby's bag.",
+"Ben": "Help A on the playground."
+}
 },
 {
 "date": "2026-12-24",
@@ -292,7 +381,11 @@
 ],
 "cat": "errand",
 "loc": "Chicha San Chen, 6501 Airport Blvd #100, Austin, TX 78752",
-"notes": "Uber straight from the park at 12:10. Lucas orders ahead for 12:25. Uber home by 1:05."
+"notes": "Uber straight from the park at 12:10. Lucas orders ahead for 12:25. Uber home by 1:05. The 8 drinks: 3 Sparkling Orange with Konjac (comes as is); 1 Taro Milk Tea: green tea base, light sugar, less ice (taro balls included); 1 Fruit Gathering: light sugar, less ice, coconut jelly; 1 Fruit Gathering: light sugar, less ice, golden tea jelly; 1 High Mountain Pouchong with Orange: light sugar, less ice, konjac; 1 High Mountain Pouchong with Passion Fruit: light sugar, less ice, coconut jelly.",
+"jobs": {
+"Samuel": "Book the Ubers. Check all 8 drinks against the list.",
+"Hyrum": "Carry the drinks; ask for carriers and 8 straws."
+}
 },
 {
 "date": "2026-12-24",
@@ -312,7 +405,15 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": "Din Ho leftovers and Costco food."
+"notes": "Din Ho leftovers and Costco food.",
+"jobs": {
+"Mom": "Heat the leftovers.",
+"Yu Pei": "Feed A and E.",
+"Ben": "Set the table.",
+"Hyrum": "Dishes.",
+"Thomas": "Dishes.",
+"Joanna": "Keep the jellies and taro balls away from the little ones (choking risk)."
+}
 },
 {
 "date": "2026-12-24",
@@ -332,7 +433,12 @@
 ],
 "cat": "home",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Yu Pei": "Put E down.",
+"Joanna": "Put the baby down.",
+"Lucas": "Quiet play with A."
+}
 },
 {
 "date": "2026-12-24",
@@ -345,7 +451,11 @@
 ],
 "cat": "errand",
 "loc": "Kitchen 234, 510 E Anderson Ln, Austin, TX 78752",
-"notes": "Leave at 4:00 in the second car. Lucas orders ahead for 4:15. Check the order before leaving. Home by 4:55."
+"notes": "Leave at 4:00 in the second car. Lucas orders ahead for 4:15. Check the order before leaving. Home by 4:55.",
+"jobs": {
+"Samuel": "Drive the second car.",
+"Hyrum": "Check the order (it's under Lucas) and carry."
+}
 },
 {
 "date": "2026-12-24",
@@ -365,7 +475,15 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": "Jollof rice, fried rice, chicken, fish, plantain and puff puff. Jollof can be spicy, so start the little ones on fried rice, chicken and plantain. Leave for the lights at 6:15."
+"notes": "Jollof rice, fried rice, chicken, fish, plantain and puff puff. Jollof can be spicy, so start the little ones on fried rice, chicken and plantain. Leave for the lights at 6:15.",
+"jobs": {
+"Mom": "Set out the food.",
+"Ben": "Set the table.",
+"Lucas": "Feed A and E with Yu Pei.",
+"Yu Pei": "Feed A and E with Lucas.",
+"Dad": "Dishes.",
+"Thomas": "Put the leftovers away."
+}
 },
 {
 "date": "2026-12-24",
@@ -385,7 +503,13 @@
 ],
 "cat": "lights",
 "loc": "W 37th St (Guadalupe to Speedway), Austin, TX 78705",
-"notes": "Free neighborhood light display. Leave the house at 6:15 in two cars plus an Uber for Samuel and Hyrum."
+"notes": "Free neighborhood light display. Leave the house at 6:15 in two cars plus an Uber for Samuel and Hyrum.",
+"jobs": {
+"Lucas": "Drive Yu Pei, A, E and Ben.",
+"Dad": "Drive Mom, Thomas, Joanna and the baby.",
+"Samuel": "Book the Ubers both ways for you and Hyrum.",
+"Yu Pei": "Get A and E into coats and pajamas."
+}
 },
 {
 "date": "2026-12-24",
@@ -405,7 +529,12 @@
 ],
 "cat": "games",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Mom": "Run the wrapping table.",
+"Yu Pei": "Put A and E to bed first.",
+"Joanna": "Put the baby to bed first."
+}
 },
 {
 "date": "2026-12-25",
@@ -425,7 +554,13 @@
 ],
 "cat": "home",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Mom": "Make breakfast.",
+"Dad": "Help with breakfast.",
+"Ben": "Hand out the gifts.",
+"Hyrum": "Collect the wrapping paper and take out the trash."
+}
 },
 {
 "date": "2026-12-25",
@@ -438,7 +573,10 @@
 ],
 "cat": "study",
 "loc": "Epoch Coffee (open 24/7), 221 W North Loop Blvd, Austin, TX 78751",
-"notes": "Leave at 9:00. About 20 minutes away. Libraries are closed today."
+"notes": "Leave at 9:00. About 20 minutes away. Libraries are closed today.",
+"jobs": {
+"Lucas": "Drive."
+}
 },
 {
 "date": "2026-12-25",
@@ -450,7 +588,10 @@
 ],
 "cat": "nap",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Joanna": "Put the baby down."
+}
 },
 {
 "date": "2026-12-25",
@@ -470,7 +611,12 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Yu Pei": "Make lunch from the Costco food.",
+"Joanna": "Help with lunch.",
+"Lucas": "Dishes."
+}
 },
 {
 "date": "2026-12-25",
@@ -486,7 +632,12 @@
 ],
 "cat": "home",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Yu Pei": "Put E down.",
+"Joanna": "Put the baby down.",
+"Hyrum": "Quiet play with A."
+}
 },
 {
 "date": "2026-12-25",
@@ -503,7 +654,12 @@
 ],
 "cat": "outdoors",
 "loc": "Walnut Creek Metropolitan Park, 12138 N Lamar Blvd, Austin, TX 78753",
-"notes": "Leave at 3:15 in two cars. Dad, Mom and Samuel stay home to cook."
+"notes": "Leave at 3:15 in two cars. Dad, Mom and Samuel stay home to cook.",
+"jobs": {
+"Lucas": "Drive Yu Pei, A and E.",
+"Thomas": "Drive Joanna, the baby, Hyrum and Ben in the second car.",
+"Hyrum": "Bring the kite."
+}
 },
 {
 "date": "2026-12-25",
@@ -517,7 +673,12 @@
 ],
 "cat": "cook",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Dad": "Cook the main dish.",
+"Samuel": "Cook with Dad.",
+"Mom": "Make the sides."
+}
 },
 {
 "date": "2026-12-25",
@@ -537,7 +698,13 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Ben": "Set the table.",
+"Thomas": "Dishes with Lucas (the cooks are off).",
+"Lucas": "Dishes with Thomas (the cooks are off).",
+"Hyrum": "Pack the leftovers for tomorrow's lunch."
+}
 },
 {
 "date": "2026-12-25",
@@ -557,7 +724,12 @@
 ],
 "cat": "games",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Lucas": "Move A and E's car seats into the second car, next to the baby's, for Thinkery.",
+"Yu Pei": "Put A and E to bed.",
+"Joanna": "Put the baby to bed."
+}
 },
 {
 "date": "2026-12-26",
@@ -569,7 +741,10 @@
 ],
 "cat": "study",
 "loc": "Houndstooth Coffee, 11501 Rock Rose Ave #118, Austin, TX 78758",
-"notes": "Leave at 7:45. Lucas teaches from the car at 10, 12 and 1."
+"notes": "Leave at 7:45. Lucas teaches from the car at 10, 12 and 1.",
+"jobs": {
+"Lucas": "Drive. Text the Thinkery QR tickets to Yu Pei, Joanna and Thomas before you leave."
+}
 },
 {
 "date": "2026-12-26",
@@ -583,7 +758,12 @@
 ],
 "cat": "kids",
 "loc": "Thinkery, 1830 Simond Ave, Austin, TX 78723",
-"notes": "Leave at 7:30. Doors open at 8 for this session, which ends at 10. Lucas sends you the QR tickets. Snacks are allowed in the snack area only. Parking: McBee or Simond garage, free for 3 hours with a Metropolis account (set it up beforehand). Ride: Joanna and Yu Pei drive the three kids in the second car; Thomas takes an Uber."
+"notes": "Leave at 7:30. Doors open at 8 for this session, which ends at 10. Lucas sends you the QR tickets. Snacks are allowed in the snack area only. Parking: McBee or Simond garage, free for 3 hours with a Metropolis account (set it up beforehand). Ride: Joanna and Yu Pei drive the three kids in the second car; Thomas takes an Uber.",
+"jobs": {
+"Yu Pei": "Drive the second car with Joanna and the three kids. Bring snacks and the diaper bag.",
+"Joanna": "Set up the free parking account beforehand. Ride with the kids.",
+"Thomas": "Take an Uber there. Help with the three kids inside."
+}
 },
 {
 "date": "2026-12-26",
@@ -596,7 +776,11 @@
 ],
 "cat": "ride",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Yu Pei": "Drive.",
+"Joanna": "Take the baby straight in for the nap."
+}
 },
 {
 "date": "2026-12-26",
@@ -633,7 +817,10 @@
 ],
 "cat": "nap",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Joanna": "Put the baby down."
+}
 },
 {
 "date": "2026-12-26",
@@ -646,7 +833,11 @@
 ],
 "cat": "home",
 "loc": "The house",
-"notes": "Lunch for A and E around noon. Your Domain trip is this afternoon, with Joanna."
+"notes": "Lunch for A and E around noon. Your Domain trip is this afternoon, with Joanna.",
+"jobs": {
+"Mom": "Make lunch for A and E around noon.",
+"Yu Pei": "Watch A and E."
+}
 },
 {
 "date": "2026-12-26",
@@ -661,7 +852,13 @@
 ],
 "cat": "outing",
 "loc": "Domain Northside, Rock Rose Ave, Austin, TX 78758",
-"notes": "Leave at 10:15 in the second car, once it's back from Thinkery. At 12:30 pick up Thomas at Houndstooth and head home for lunch."
+"notes": "Leave at 10:15 in the second car, once it's back from Thinkery. At 12:30 pick up Thomas at Houndstooth and head home for lunch.",
+"jobs": {
+"Dad": "Take all three car seats out, then drive the second car. Pick up Thomas at 12:30.",
+"Samuel": "Help Dad take the car seats out.",
+"Hyrum": "Stay with Ben.",
+"Ben": "Stay with Dad, Samuel or Hyrum."
+}
 },
 {
 "date": "2026-12-26",
@@ -706,7 +903,13 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": "Christmas leftovers. Save a plate for Lucas; he finishes teaching at 2."
+"notes": "Christmas leftovers. Save a plate for Lucas; he finishes teaching at 2.",
+"jobs": {
+"Mom": "Heat the Christmas leftovers and save a plate for Lucas.",
+"Ben": "Set the table.",
+"Samuel": "Dishes.",
+"Hyrum": "Dishes."
+}
 },
 {
 "date": "2026-12-26",
@@ -722,7 +925,14 @@
 ],
 "cat": "kids",
 "loc": "The house",
-"notes": "Naps 2:00-3:45 for E and Thomas & Joanna's little one. The ladies are out until about 7:45."
+"notes": "Naps 2:00-3:45 for E and Thomas & Joanna's little one. The ladies are out until about 7:45.",
+"jobs": {
+"Thomas": "In charge of your little one: nap, then snack.",
+"Dad": "Put E down for the nap.",
+"Samuel": "Play with A during naps. Leave at 5:10 for Loro.",
+"Hyrum": "Play with A during naps. Leave at 5:10 for Loro.",
+"Ben": "Play with A during naps."
+}
 },
 {
 "date": "2026-12-26",
@@ -736,7 +946,12 @@
 ],
 "cat": "outing",
 "loc": "Domain Northside, Rock Rose Ave, Austin, TX 78758",
-"notes": "Put the little ones down for naps, then leave at 2:15 in the second car."
+"notes": "Put the little ones down for naps, then leave at 2:15 in the second car.",
+"jobs": {
+"Mom": "Drive the second car.",
+"Joanna": "Put the baby down before you leave.",
+"Yu Pei": "Put E down before you leave."
+}
 },
 {
 "date": "2026-12-26",
@@ -750,7 +965,10 @@
 ],
 "cat": "meal",
 "loc": "Loro, 11601 Domain Dr #150, Austin, TX 78758",
-"notes": "No reservations: order at the counter. Finish by 4:50, then walk to the spa."
+"notes": "No reservations: order at the counter. Finish by 4:50, then walk to the spa.",
+"jobs": {
+"Mom": "Watch the time: finish by 4:50."
+}
 },
 {
 "date": "2026-12-26",
@@ -764,7 +982,10 @@
 ],
 "cat": "spa",
 "loc": "Viva Day Spa + Med Spa, 11601 Rock Rose Ave, Austin, TX 78758",
-"notes": "Be there by 5:05 to fill out forms. Appointments start at 5:30 and finish about 7:15, then drive home."
+"notes": "Be there by 5:05 to fill out forms. Appointments start at 5:30 and finish about 7:15, then drive home.",
+"jobs": {
+"Mom": "Drive home."
+}
 },
 {
 "date": "2026-12-26",
@@ -777,7 +998,11 @@
 ],
 "cat": "errand",
 "loc": "Loro, 11601 Domain Dr #150, Austin, TX 78758",
-"notes": "Leave at 5:10 in Lucas's car. Already ordered for 5:30, under Lucas. Restaurant: (512) 212-9555. Home by 5:50."
+"notes": "Leave at 5:10 in Lucas's car. Already ordered for 5:30, under Lucas. Restaurant: (512) 212-9555. Home by 5:50.",
+"jobs": {
+"Samuel": "Drive Lucas's car.",
+"Hyrum": "Check the order (it's under Lucas) and carry."
+}
 },
 {
 "date": "2026-12-26",
@@ -794,7 +1019,15 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Lucas": "Feed A and E.",
+"Thomas": "Feed the baby.",
+"Ben": "Set the table.",
+"Dad": "Dishes.",
+"Samuel": "Clean up.",
+"Hyrum": "Clean up."
+}
 },
 {
 "date": "2026-12-26",
@@ -808,7 +1041,12 @@
 ],
 "cat": "kids",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Lucas": "Bath and bed for A and E.",
+"Thomas": "Bath and bed for the baby.",
+"Dad": "Help wherever needed."
+}
 },
 {
 "date": "2026-12-26",
@@ -828,7 +1066,10 @@
 ],
 "cat": "games",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Lucas": "Put the car seats back for church: A and E's in your car, the baby's in the second car."
+}
 },
 {
 "date": "2026-12-27",
@@ -848,7 +1089,13 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Mom": "Make breakfast.",
+"Yu Pei": "Dress A and E for church.",
+"Samuel": "Dishes.",
+"Hyrum": "Dishes."
+}
 },
 {
 "date": "2026-12-27",
@@ -860,7 +1107,10 @@
 ],
 "cat": "nap",
 "loc": "The house",
-"notes": "Earlier than usual because of church."
+"notes": "Earlier than usual because of church.",
+"jobs": {
+"Joanna": "Put the baby down early; be ready to leave at 9:35."
+}
 },
 {
 "date": "2026-12-27",
@@ -880,7 +1130,14 @@
 ],
 "cat": "church",
 "loc": "The Church of Jesus Christ of Latter-day Saints, 12001 Bee Caves Rd, Bee Cave, TX 78738",
-"notes": "Leave the house at 9:35 (about 40 minutes). Starts 10:30, two hours, sacrament meeting first. Ward scouting: Eanes / Westlake side. Ride: two cars plus an Uber for Samuel and Hyrum. Book the ride home early."
+"notes": "Leave the house at 9:35 (about 40 minutes). Starts 10:30, two hours, sacrament meeting first. Ward scouting: Eanes / Westlake side. Ride: two cars plus an Uber for Samuel and Hyrum. Book the ride home early.",
+"jobs": {
+"Lucas": "Drive Yu Pei, A, E and Ben.",
+"Dad": "Drive Mom, Thomas, Joanna and the baby.",
+"Samuel": "Book the Uber there and the one home, early.",
+"Hyrum": "Take the Uber with Samuel.",
+"Yu Pei": "Bring quiet toys and snacks."
+}
 },
 {
 "date": "2026-12-27",
@@ -900,7 +1157,13 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": "Make it from the Costco run."
+"notes": "Make it from the Costco run.",
+"jobs": {
+"Joanna": "Make lunch from the Costco food.",
+"Yu Pei": "Help with lunch.",
+"Ben": "Set the table.",
+"Hyrum": "Dishes."
+}
 },
 {
 "date": "2026-12-27",
@@ -918,7 +1181,12 @@
 ],
 "cat": "home",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Yu Pei": "Put E down.",
+"Joanna": "Put the baby down.",
+"Samuel": "Quiet play with A."
+}
 },
 {
 "date": "2026-12-27",
@@ -930,7 +1198,10 @@
 ],
 "cat": "study",
 "loc": "Domain Northside, Rock Rose Ave, Austin, TX 78758",
-"notes": "Free tables outside, so nothing to buy. Lucas teaches from the car at 3."
+"notes": "Free tables outside, so nothing to buy. Lucas teaches from the car at 3.",
+"jobs": {
+"Lucas": "Drive your own car; you stay out to teach."
+}
 },
 {
 "date": "2026-12-27",
@@ -942,7 +1213,10 @@
 ],
 "cat": "study",
 "loc": "Domain Northside, Rock Rose Ave, Austin, TX 78758",
-"notes": "Free tables outside, so nothing to buy. If it's cold, use the car. Take the second car, since Lucas stays out to teach."
+"notes": "Free tables outside, so nothing to buy. If it's cold, use the car. Take the second car, since Lucas stays out to teach.",
+"jobs": {
+"Thomas": "Drive the second car and bring it home by 4:30."
+}
 },
 {
 "date": "2026-12-27",
@@ -971,7 +1245,14 @@
 ],
 "cat": "outdoors",
 "loc": "The house",
-"notes": "With the little ones after their naps. Bring the kite."
+"notes": "With the little ones after their naps. Bring the kite.",
+"jobs": {
+"Joanna": "Push the baby's stroller.",
+"Yu Pei": "Take A and E.",
+"Hyrum": "Bring the kite.",
+"Samuel": "Help with A and E.",
+"Ben": "Help with A and E."
+}
 },
 {
 "date": "2026-12-27",
@@ -984,7 +1265,11 @@
 ],
 "cat": "cook",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Dad": "Cook.",
+"Mom": "Cook."
+}
 },
 {
 "date": "2026-12-27",
@@ -1016,7 +1301,13 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Mom": "Save a plate for Lucas.",
+"Ben": "Set the table.",
+"Samuel": "Dishes.",
+"Hyrum": "Dishes."
+}
 },
 {
 "date": "2026-12-27",
@@ -1043,7 +1334,10 @@
 ],
 "cat": "games",
 "loc": "The house",
-"notes": "Keep it quiet during the little ones' bedtime."
+"notes": "Keep it quiet during the little ones' bedtime.",
+"jobs": {
+"Samuel": "Keep it quiet during bedtime."
+}
 },
 {
 "date": "2026-12-27",
@@ -1057,7 +1351,12 @@
 ],
 "cat": "kids",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Yu Pei": "Bath and bed for A and E.",
+"Joanna": "Bath for the baby.",
+"Thomas": "Put the baby to bed, then help Yu Pei."
+}
 },
 {
 "date": "2026-12-27",
@@ -1106,7 +1405,12 @@
 ],
 "cat": "gym",
 "loc": "Gold's Gym Austin Burnet, 7301 Burnet Rd #300A, Austin, TX 78757",
-"notes": "Leave at 6:40."
+"notes": "Leave at 6:40.",
+"jobs": {
+"Lucas": "Drive Thomas in your car.",
+"Samuel": "Drive Hyrum and Ben in the second car.",
+"Ben": "Stay with Samuel or Hyrum."
+}
 },
 {
 "date": "2026-12-28",
@@ -1118,7 +1422,10 @@
 ],
 "cat": "nap",
 "loc": "The house",
-"notes": "Naps happen only at the house, so Thomas covers this morning while the others are downtown."
+"notes": "Naps happen only at the house, so Thomas covers this morning while the others are downtown.",
+"jobs": {
+"Thomas": "In charge of the baby: nap 9:30 to 11, then get the table ready for tacos."
+}
 },
 {
 "date": "2026-12-28",
@@ -1137,7 +1444,13 @@
 ],
 "cat": "history",
 "loc": "Texas State Capitol, 1100 Congress Ave, Austin, TX 78701",
-"notes": "Leave the house at 9:15. The tour takes about 40 minutes, then look around the grounds. Free, no booking needed. Security line is at the north entrance. Ride: two cars (10 people). Head home at 11:15; the second car stops for tacos on the way."
+"notes": "Leave the house at 9:15. The tour takes about 40 minutes, then look around the grounds. Free, no booking needed. Security line is at the north entrance. Ride: two cars (10 people). Head home at 11:15; the second car stops for tacos on the way.",
+"jobs": {
+"Lucas": "Drive Yu Pei, A, E and Joanna.",
+"Dad": "Take the baby's seat out, then drive Mom, Samuel, Hyrum and Ben.",
+"Yu Pei": "Bring the stroller and snacks.",
+"Joanna": "Help with A and E."
+}
 },
 {
 "date": "2026-12-28",
@@ -1150,7 +1463,11 @@
 ],
 "cat": "errand",
 "loc": "La Montaña Tacos, 11212 N IH-35, Austin, TX 78753",
-"notes": "On the way home from the Capitol, so ride in the second car. Lucas orders ahead for 11:35. Home by 12:00."
+"notes": "On the way home from the Capitol, so ride in the second car. Lucas orders ahead for 11:35. Home by 12:00.",
+"jobs": {
+"Samuel": "Go in and pick up the order (it's under Lucas).",
+"Hyrum": "Check the count (30 tacos) and carry."
+}
 },
 {
 "date": "2026-12-28",
@@ -1170,7 +1487,11 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Mom": "Set out the food.",
+"Joanna": "Clean up after the guys leave."
+}
 },
 {
 "date": "2026-12-28",
@@ -1184,7 +1505,12 @@
 ],
 "cat": "kids",
 "loc": "The house",
-"notes": "The guys are at laser tag until about 3:15."
+"notes": "The guys are at laser tag until about 3:15.",
+"jobs": {
+"Yu Pei": "Put E down; quiet play with A.",
+"Joanna": "Put the baby down.",
+"Mom": "Help with A and start dinner prep."
+}
 },
 {
 "date": "2026-12-28",
@@ -1201,7 +1527,12 @@
 ],
 "cat": "outing",
 "loc": "Pinballz Lake Creek, 13729 Research Blvd, Austin, TX 78750",
-"notes": "Leave at 12:50 in both cars. Wear closed-toe shoes. Ben's parent signs any waiver. Go-karts are there too, but Ben can't race with the adults (14+). Afterward Lucas and Thomas go to the library; Dad drives the others home."
+"notes": "Leave at 12:50 in both cars. Wear closed-toe shoes. Ben's parent signs any waiver. Go-karts are there too, but Ben can't race with the adults (14+). Afterward Lucas and Thomas go to the library; Dad drives the others home. Games are $8 each and last 6 minutes: plan on 3 each, with arcade time in between.",
+"jobs": {
+"Lucas": "Drive Thomas. Buy the games at the front desk (3 each for 6 people, about $144). Go on to the library afterward.",
+"Dad": "Drive Samuel, Hyrum and Ben there and home.",
+"Ben": "Bring the signed waiver and wear closed-toe shoes."
+}
 },
 {
 "date": "2026-12-28",
@@ -1214,7 +1545,10 @@
 ],
 "cat": "study",
 "loc": "Milwood Branch Library, 12500 Amherst Dr, Austin, TX 78727",
-"notes": "Open until 8. Straight from laser tag."
+"notes": "Open until 8. Straight from laser tag.",
+"jobs": {
+"Lucas": "Drive."
+}
 },
 {
 "date": "2026-12-28",
@@ -1247,7 +1581,15 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Mom": "Cook with Dad.",
+"Dad": "Cook with Mom.",
+"Ben": "Set the table.",
+"Samuel": "Dishes.",
+"Hyrum": "Dishes.",
+"Yu Pei": "Feed A and E."
+}
 },
 {
 "date": "2026-12-28",
@@ -1267,7 +1609,11 @@
 ],
 "cat": "games",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Yu Pei": "Put A and E to bed first.",
+"Joanna": "Put the baby to bed first."
+}
 },
 {
 "date": "2026-12-29",
@@ -1287,7 +1633,12 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Dad": "Make a quick breakfast.",
+"Yu Pei": "Dress A and E.",
+"Joanna": "Dress the baby."
+}
 },
 {
 "date": "2026-12-29",
@@ -1307,7 +1658,15 @@
 ],
 "cat": "outdoors",
 "loc": "Mount Bonnell, 3800 Mount Bonnell Rd, Austin, TX 78731",
-"notes": "Leave at 7:25 (about 25 minutes). Carry the toddlers on the stairs. Ride: two cars plus an Uber for Samuel and Hyrum."
+"notes": "Leave at 7:25 (about 25 minutes). Carry the toddlers on the stairs. Ride: two cars plus an Uber for Samuel and Hyrum.",
+"jobs": {
+"Lucas": "Drive Yu Pei, A, E and Ben. Carry E on the stairs.",
+"Dad": "Put the baby's seat back in, then drive Mom, Thomas, Joanna and the baby.",
+"Samuel": "Book the Uber. Help A on the stairs.",
+"Hyrum": "Take the Uber with Samuel.",
+"Thomas": "Carry the baby on the stairs.",
+"Yu Pei": "Bring water and snacks."
+}
 },
 {
 "date": "2026-12-29",
@@ -1327,7 +1686,12 @@
 ],
 "cat": "outdoors",
 "loc": "Mayfield Park, 3505 W 35th St, Austin, TX 78703",
-"notes": "Free; open 5 am-10 pm. Don't feed the peacocks. Head home at 9:20."
+"notes": "Free; open 5 am-10 pm. Don't feed the peacocks. Head home at 9:20.",
+"jobs": {
+"Samuel": "Book the Uber home for you and Hyrum.",
+"Yu Pei": "Keep A and E back from the peacocks.",
+"Ben": "Hold A's hand near the ponds."
+}
 },
 {
 "date": "2026-12-29",
@@ -1344,7 +1708,11 @@
 ],
 "cat": "home",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Dad": "Rest up; you have the kids at 11:40.",
+"Yu Pei": "Leave Dad the kids' lunch, diapers and nap instructions."
+}
 },
 {
 "date": "2026-12-29",
@@ -1356,7 +1724,10 @@
 ],
 "cat": "nap",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Joanna": "Put the baby down. Leave Dad the baby's lunch, bottle and nap instructions."
+}
 },
 {
 "date": "2026-12-29",
@@ -1369,7 +1740,10 @@
 ],
 "cat": "study",
 "loc": "Milwood Branch Library, 12500 Amherst Dr, Austin, TX 78727",
-"notes": "Drop everyone at the house first. Be home by 11:30 for the movie."
+"notes": "Drop everyone at the house first. Be home by 11:30 for the movie.",
+"jobs": {
+"Lucas": "Drive."
+}
 },
 {
 "date": "2026-12-29",
@@ -1388,7 +1762,11 @@
 ],
 "cat": "ride",
 "loc": "AMC Dine-In Tech Ridge 10, 12625 N I-35, Austin, TX 78753",
-"notes": "Two cars. Bring a snack only; you order lunch at your seat."
+"notes": "Two cars. Bring a snack only; you order lunch at your seat.",
+"jobs": {
+"Lucas": "Drive Yu Pei, Thomas and Joanna. Bring the tickets.",
+"Mom": "Drive Samuel, Hyrum and Ben in the second car."
+}
 },
 {
 "date": "2026-12-29",
@@ -1400,7 +1778,10 @@
 ],
 "cat": "kids",
 "loc": "The house",
-"notes": "Naps 1:30-3:30 for E and Thomas & Joanna's little one. Everyone else is at the movie. Thanks, Dad!"
+"notes": "Naps 1:30-3:30 for E and Thomas & Joanna's little one. Everyone else is at the movie. Thanks, Dad!",
+"jobs": {
+"Dad": "In charge of all three: lunch at noon, E and the baby down at 1:30, quiet play with A."
+}
 },
 {
 "date": "2026-12-29",
@@ -1419,7 +1800,10 @@
 ],
 "cat": "movie",
 "loc": "AMC Dine-In Tech Ridge 10, 12625 N I-35, Austin, TX 78753",
-"notes": "Lucas has the tickets. Order lunch from your seat. PG-13, 2h30m plus trailers."
+"notes": "Lucas has the tickets. Order lunch from your seat. PG-13, 2h30m plus trailers.",
+"jobs": {
+"Lucas": "Scan everyone in."
+}
 },
 {
 "date": "2026-12-29",
@@ -1439,7 +1823,14 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Mom": "Cook.",
+"Joanna": "Help cook (Dad is off after the kids).",
+"Ben": "Set the table.",
+"Thomas": "Dishes.",
+"Samuel": "Dishes."
+}
 },
 {
 "date": "2026-12-29",
@@ -1471,7 +1862,12 @@
 ],
 "cat": "games",
 "loc": "The house",
-"notes": "Last night with Thomas and Joanna."
+"notes": "Last night with Thomas and Joanna.",
+"jobs": {
+"Yu Pei": "Put A and E to bed first.",
+"Joanna": "Put the baby to bed, then pack.",
+"Thomas": "Help Joanna pack."
+}
 },
 {
 "date": "2026-12-30",
@@ -1487,19 +1883,12 @@
 ],
 "cat": "gym",
 "loc": "Gold's Gym Austin Burnet, 7301 Burnet Rd #300A, Austin, TX 78757",
-"notes": "Leave at 6:40."
-},
-{
-"date": "2026-12-30",
-"start": "09:00",
-"end": "12:30",
-"title": "Free morning (or join Lucas at the library)",
-"who": [
-"Samuel"
-],
-"cat": "home",
-"loc": "The house",
-"notes": ""
+"notes": "Leave at 6:40.",
+"jobs": {
+"Lucas": "Drive Thomas in your car.",
+"Samuel": "Drive Hyrum and Ben home in the second car by 9:00; Dad needs it at 9:35.",
+"Ben": "Stay with Samuel or Hyrum."
+}
 },
 {
 "date": "2026-12-30",
@@ -1512,7 +1901,10 @@
 ],
 "cat": "study",
 "loc": "Milwood Branch Library, 12500 Amherst Dr, Austin, TX 78727",
-"notes": "Home by 11:20 for the airport run."
+"notes": "Home by 11:20 for the airport run.",
+"jobs": {
+"Lucas": "Drive. Move A and E's car seats to the second car before you go."
+}
 },
 {
 "date": "2026-12-30",
@@ -1524,7 +1916,10 @@
 ],
 "cat": "nap",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Joanna": "Put the baby down, then finish packing."
+}
 },
 {
 "date": "2026-12-30",
@@ -1532,26 +1927,50 @@
 "end": "12:30",
 "title": "Free morning; see Thomas and Joanna off at 11:30",
 "who": [
-"Mom",
 "Yu Pei"
 ],
 "cat": "home",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Yu Pei": "Pack snacks, diapers and spare clothes for the kids before 9:35 (the dig is sandy). Set out lunch for 12:45."
+}
 },
 {
 "date": "2026-12-30",
-"start": "10:05",
-"end": "12:05",
-"title": "Maybe: Thinkery with A + E",
+"start": "10:00",
+"end": "12:00",
+"title": "Dino dig + live animals: Austin Nature & Science Center, with A + E",
 "who": [
 "Dad",
+"Mom"
+],
+"cat": "kids",
+"loc": "Austin Nature & Science Center, 2389 Stratford Dr, Austin, TX 78746",
+"notes": "Leave at 9:35; home by 12:30. Free, no tickets. Dig for fossils in the Dino Pit, see the animals, walk the pond trails. Free parking across the street, under the MoPac bridge. If it rains: Inflatable Wonderland at Lakeline Mall (opens at 10, ages 1 to 11) for A and E. Ride: second car (5 seats, two car seats).",
+"jobs": {
+"Dad": "Drive the second car. In charge of A.",
+"Mom": "In charge of E."
+}
+},
+{
+"date": "2026-12-30",
+"start": "10:25",
+"end": "11:50",
+"title": "Sandbox VR: Seekers of the Shard: Dragonfire",
+"who": [
+"Samuel",
 "Hyrum",
 "Ben"
 ],
-"cat": "kids",
-"loc": "Thinkery, 1830 Simond Ave, Austin, TX 78723",
-"notes": "Leave at 9:40; home by 12:35. Decide after Saturday's visit. If not, a playground morning instead. Bring the diaper bag and snacks. Ride: second car (5 seats, two car seats)."
+"cat": "outing",
+"loc": "Sandbox VR, 3100 Esperanza Crossing #100, Austin, TX 78758",
+"notes": "Leave at 10:05 by Uber; home by 12:15. Your game is at 10:40, so get there early to check in and gear up. It's on the corner of Rock Rose, next to Orangetheory. Wear light clothes you can move in. Phone: (940) 441-8280.",
+"jobs": {
+"Samuel": "Book the Ubers. Have the booking confirmation ready. Ask for Family Friendly Mode.",
+"Hyrum": "Stay with Ben.",
+"Ben": "Ask a parent to sign your waiver before Wednesday if there is one."
+}
 },
 {
 "date": "2026-12-30",
@@ -1563,7 +1982,10 @@
 ],
 "cat": "ride",
 "loc": "Austin-Bergstrom International Airport, 3600 Presidential Blvd, Austin, TX 78719",
-"notes": "Leave the house at 11:30. Placeholder until the flight is booked; this time fits a flight after about 2:00 pm. Put their car seat in Lucas's car; Dad has the second car at Thinkery."
+"notes": "Leave the house at 11:30. Placeholder until the flight is booked; this time fits a flight after about 2:00 pm. Put their car seat in Lucas's car; Dad has the second car at the nature center.",
+"jobs": {
+"Lucas": "Drive. Put the baby's seat in your car."
+}
 },
 {
 "date": "2026-12-30",
@@ -1576,7 +1998,11 @@
 ],
 "cat": "ride",
 "loc": "Austin-Bergstrom International Airport, 3600 Presidential Blvd, Austin, TX 78719",
-"notes": "Leave the house at 11:30. Placeholder until the flight is booked; this time fits a flight after about 2:00 pm. Safe travels!"
+"notes": "Leave the house at 11:30. Placeholder until the flight is booked; this time fits a flight after about 2:00 pm. Safe travels!",
+"jobs": {
+"Thomas": "Load the bags. Take the baby's seat with you.",
+"Joanna": "Check the rooms for anything left behind."
+}
 },
 {
 "date": "2026-12-30",
@@ -1594,7 +2020,12 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Mom": "Help set out lunch.",
+"Samuel": "Dishes.",
+"Yu Pei": "Feed A and E."
+}
 },
 {
 "date": "2026-12-30",
@@ -1610,7 +2041,12 @@
 ],
 "cat": "home",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Yu Pei": "Put E down.",
+"Lucas": "Quiet play with A. Move the car seats back to your car.",
+"Samuel": "Help Lucas with the car seats."
+}
 },
 {
 "date": "2026-12-30",
@@ -1623,7 +2059,11 @@
 ],
 "cat": "errand",
 "loc": "MT Supermarket, Chinatown Center, 10901 N Lamar Blvd, Austin, TX 78753",
-"notes": "Leave at 3:00; home by 4:25, before the Thai dinner. Dumpling wrappers, ground pork, napa cabbage, chives, ginger, noodles."
+"notes": "Leave at 3:00; home by 4:25, before the Thai dinner. Dumpling wrappers, ground pork, napa cabbage, chives, ginger, noodles.",
+"jobs": {
+"Dad": "Drive.",
+"Mom": "Buy everything for dumpling night."
+}
 },
 {
 "date": "2026-12-30",
@@ -1636,7 +2076,11 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Lucas": "Feed A and E with Yu Pei.",
+"Yu Pei": "Heat dinner."
+}
 },
 {
 "date": "2026-12-30",
@@ -1652,7 +2096,12 @@
 ],
 "cat": "meal",
 "loc": "Titaya's Thai Cuisine, 5501 N Lamar Blvd #C101, Austin, TX 78751",
-"notes": "Leave at 4:35. Walk-in only, no reservations: be there when dinner opens at 5. Try the crab fried rice and the mango sticky rice. Ride: second car."
+"notes": "Leave at 4:35. Walk-in only, no reservations: be there when dinner opens at 5. Try the crab fried rice and the mango sticky rice. Ride: second car.",
+"jobs": {
+"Dad": "Drive.",
+"Mom": "Put your name in at 5:00.",
+"Samuel": "Bring a mango sticky rice home for Lucas and Yu Pei."
+}
 },
 {
 "date": "2026-12-30",
@@ -1664,7 +2113,10 @@
 ],
 "cat": "kids",
 "loc": "The house",
-"notes": "Lucas is teaching from the car until about 9."
+"notes": "Lucas is teaching from the car until about 9.",
+"jobs": {
+"Yu Pei": "In charge of A and E: bath, then bed."
+}
 },
 {
 "date": "2026-12-30",
@@ -1708,7 +2160,14 @@
 ],
 "cat": "outdoors",
 "loc": "Bull Creek District Park, 6701 Lakewood Dr, Austin, TX 78731",
-"notes": "Leave at 9:45 in two cars. Flat creekside trail; wear shoes that can get wet. Bring the kite. Home for lunch and E's nap."
+"notes": "Leave at 9:45 in two cars. Flat creekside trail; wear shoes that can get wet. Bring the kite. Home for lunch and E's nap.",
+"jobs": {
+"Lucas": "Drive Yu Pei, A and E.",
+"Dad": "Drive Mom, Samuel, Hyrum and Ben.",
+"Hyrum": "Bring the kite.",
+"Yu Pei": "Pack spare clothes and towels for the kids.",
+"Samuel": "Hold A's hand at the water."
+}
 },
 {
 "date": "2026-12-31",
@@ -1726,7 +2185,12 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Yu Pei": "Make lunch.",
+"Ben": "Set the table.",
+"Hyrum": "Dishes."
+}
 },
 {
 "date": "2026-12-31",
@@ -1743,7 +2207,14 @@
 ],
 "cat": "home",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Yu Pei": "Put E down.",
+"Mom": "Start the dumpling filling.",
+"Hyrum": "Quiet play with A.",
+"Ben": "Blow up the balloons with Samuel.",
+"Samuel": "Set up the balloon drop with Ben."
+}
 },
 {
 "date": "2026-12-31",
@@ -1773,7 +2244,16 @@
 ],
 "cat": "cook",
 "loc": "The house",
-"notes": "Dad and Mom lead."
+"notes": "Dad and Mom lead.",
+"jobs": {
+"Mom": "Lead: filling and folding.",
+"Dad": "Lead: boiling and pan-frying.",
+"Samuel": "Fold.",
+"Hyrum": "Fold.",
+"Ben": "Fold.",
+"Lucas": "Help A and E make theirs.",
+"Yu Pei": "Cook the long noodles."
+}
 },
 {
 "date": "2026-12-31",
@@ -1791,7 +2271,12 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Ben": "Set the table.",
+"Lucas": "Dishes.",
+"Hyrum": "Dishes."
+}
 },
 {
 "date": "2026-12-31",
@@ -1809,7 +2294,13 @@
 ],
 "cat": "home",
 "loc": "The house",
-"notes": "An early countdown for the little ones before bedtime."
+"notes": "An early countdown for the little ones before bedtime.",
+"jobs": {
+"Samuel": "Release the balloons.",
+"Ben": "Lead the countdown.",
+"Lucas": "Take photos, then bedtime with Yu Pei.",
+"Yu Pei": "Bedtime for A and E right after."
+}
 },
 {
 "date": "2026-12-31",
@@ -1827,7 +2318,12 @@
 ],
 "cat": "games",
 "loc": "The house",
-"notes": "Quiet hours start at 10 pm, so stay indoors."
+"notes": "Quiet hours start at 10 pm, so stay indoors.",
+"jobs": {
+"Hyrum": "Pick the games.",
+"Ben": "Clean up the balloons.",
+"Mom": "Put out snacks and sparkling juice."
+}
 },
 {
 "date": "2027-01-01",
@@ -1852,7 +2348,11 @@
 ],
 "cat": "errand",
 "loc": "Franklin Barbecue, 900 E 11th St, Austin, TX 78702",
-"notes": "Leave the house at 10:30; home by about 12:15. Arrive between 11:00 and 11:30, at the seafoam green Preorder Trailer behind the restaurant. The order is under Lucas, check #18. They slice the meat when you arrive, so expect a wait. 3 parking spots are reserved for preorders. Pickles, onions, sauce and bread are included; plates, napkins and forks are not. Ride: second car."
+"notes": "Leave the house at 10:30; home by about 12:15. Arrive between 11:00 and 11:30, at the seafoam green Preorder Trailer behind the restaurant. The order is under Lucas, check #18. They slice the meat when you arrive, so expect a wait. 3 parking spots are reserved for preorders. Pickles, onions, sauce and bread are included; plates, napkins and forks are not. Ride: second car.",
+"jobs": {
+"Samuel": "Drive the second car. Have the confirmation ready (order under Lucas, check #18).",
+"Hyrum": "Check the order against the confirmation and carry."
+}
 },
 {
 "date": "2027-01-01",
@@ -1870,7 +2370,14 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Dad": "Set out the food.",
+"Mom": "Make a salad or a side.",
+"Ben": "Set out plates, napkins and forks.",
+"Lucas": "Dishes.",
+"Yu Pei": "Feed A and E."
+}
 },
 {
 "date": "2027-01-01",
@@ -1887,7 +2394,11 @@
 ],
 "cat": "home",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Yu Pei": "Put E down.",
+"Samuel": "Quiet play with A."
+}
 },
 {
 "date": "2027-01-01",
@@ -1905,7 +2416,14 @@
 ],
 "cat": "outdoors",
 "loc": "Zilker Park, 2100 Barton Springs Rd, Austin, TX 78746",
-"notes": "Leave at 3:30 in two cars. Austin's classic kite lawn. Sunset is around 5:40."
+"notes": "Leave at 3:30 in two cars. Austin's classic kite lawn. Sunset is around 5:40.",
+"jobs": {
+"Lucas": "Drive Yu Pei, A and E.",
+"Dad": "Drive Mom, Samuel, Hyrum and Ben.",
+"Hyrum": "Bring the kite.",
+"Yu Pei": "Pack coats and snacks.",
+"Ben": "Help A fly the kite."
+}
 },
 {
 "date": "2027-01-01",
@@ -1923,7 +2441,12 @@
 ],
 "cat": "lights",
 "loc": "Zilker Holiday Tree, 2100 Barton Springs Rd, Austin, TX 78746",
-"notes": "Lights come on at dusk. Kids love spinning under the tree."
+"notes": "Lights come on at dusk. Kids love spinning under the tree.",
+"jobs": {
+"Lucas": "Stay with A.",
+"Yu Pei": "Stay with E.",
+"Samuel": "Take the family photo."
+}
 },
 {
 "date": "2027-01-01",
@@ -1941,7 +2464,13 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Mom": "Heat the Franklin leftovers.",
+"Yu Pei": "Feed A and E, then bedtime.",
+"Hyrum": "Dishes.",
+"Samuel": "Dishes."
+}
 },
 {
 "date": "2027-01-01",
@@ -1977,7 +2506,14 @@
 ],
 "cat": "outdoors",
 "loc": "Pease Park (Kingsbury Commons), 1100 Kingsbury St, Austin, TX 78703",
-"notes": "Leave at 9:05 in two cars; home by 11:25. Free. Playground and treehouse for the little ones, trails along Shoal Creek for everyone else. If the small lot is full, park free in the ACC Rio Grande garage, 816 W 12th St."
+"notes": "Leave at 9:05 in two cars; home by 11:25. Free. Playground and treehouse for the little ones, trails along Shoal Creek for everyone else. If the small lot is full, park free in the ACC Rio Grande garage, 816 W 12th St.",
+"jobs": {
+"Lucas": "Drive Yu Pei, A and E.",
+"Dad": "Drive Mom, Samuel, Hyrum and Ben.",
+"Yu Pei": "Pack snacks and the diaper bag.",
+"Hyrum": "Help A in the treehouse.",
+"Ben": "Help E on the playground."
+}
 },
 {
 "date": "2027-01-02",
@@ -2007,7 +2543,12 @@
 ],
 "cat": "meal",
 "loc": "The house",
-"notes": "Use up the leftovers."
+"notes": "Use up the leftovers.",
+"jobs": {
+"Mom": "Set out the leftovers.",
+"Ben": "Set the table.",
+"Samuel": "Dishes."
+}
 },
 {
 "date": "2027-01-02",
@@ -2025,7 +2566,16 @@
 ],
 "cat": "home",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Yu Pei": "Put E down, then pack for the kids.",
+"Lucas": "Pack, with A.",
+"Mom": "Pack up the kitchen food.",
+"Dad": "Pack.",
+"Samuel": "Pack, then gather the board games you're not playing tonight.",
+"Hyrum": "Pack.",
+"Ben": "Pack."
+}
 },
 {
 "date": "2027-01-02",
@@ -2043,7 +2593,13 @@
 ],
 "cat": "meal",
 "loc": "Old Alley Hot Pot, 11900 Metric Blvd Ste F, Austin, TX 78758",
-"notes": "Leave at 4:00 in two cars. No reservations, so come early to beat the wait. Order the tomato or chicken broth alongside the spicy one, and seat the toddlers away from the burners."
+"notes": "Leave at 4:00 in two cars. No reservations, so come early to beat the wait. Order the tomato or chicken broth alongside the spicy one, and seat the toddlers away from the burners.",
+"jobs": {
+"Lucas": "Drive Yu Pei, A and E.",
+"Dad": "Drive Mom, Samuel, Hyrum and Ben.",
+"Samuel": "Put the group's name in as soon as you arrive (9 people).",
+"Yu Pei": "Seat A and E away from the burners."
+}
 },
 {
 "date": "2027-01-02",
@@ -2061,7 +2617,14 @@
 ],
 "cat": "games",
 "loc": "The house",
-"notes": ""
+"notes": "",
+"jobs": {
+"Mom": "Make the sandwiches for tomorrow's lunch.",
+"Yu Pei": "Put A and E to bed.",
+"Dad": "Load what you can into the second car.",
+"Lucas": "Load what you can into your car.",
+"Hyrum": "Pack up the games at the end."
+}
 },
 {
 "date": "2027-01-03",
@@ -2079,7 +2642,16 @@
 ],
 "cat": "home",
 "loc": "The house",
-"notes": "Pack the night before, sandwiches for lunch included. Run the dishwasher (one pod), take out the trash, strip the beds, lock up."
+"notes": "Pack the night before, sandwiches for lunch included. Run the dishwasher (one pod), take out the trash, strip the beds, lock up.",
+"jobs": {
+"Mom": "Make breakfast; pack the sandwiches.",
+"Samuel": "Strip the beds.",
+"Hyrum": "Strip the beds.",
+"Ben": "Take out the trash.",
+"Dad": "Run the dishwasher.",
+"Yu Pei": "Dress A and E for church.",
+"Lucas": "Load the cars."
+}
 },
 {
 "date": "2027-01-03",
@@ -2097,7 +2669,12 @@
 ],
 "cat": "home",
 "loc": "The house",
-"notes": "Everything in the cars; you don't come back to the house."
+"notes": "Everything in the cars; you don't come back to the house.",
+"jobs": {
+"Lucas": "Final walk-through and lock up.",
+"Dad": "Check the fridge.",
+"Mom": "Check the bedrooms and bathrooms."
+}
 },
 {
 "date": "2027-01-03",
@@ -2115,7 +2692,12 @@
 ],
 "cat": "church",
 "loc": "The Church of Jesus Christ of Latter-day Saints, 12001 Bee Caves Rd, Bee Cave, TX 78738",
-"notes": "Leave at 8:10 with bags packed (about 40 minutes). Starts 9:00, two hours, sacrament meeting first. Ward scouting: Lake Travis side. Times can change in January, so Lucas is confirming."
+"notes": "Leave at 8:10 with bags packed (about 40 minutes). Starts 9:00, two hours, sacrament meeting first. Ward scouting: Lake Travis side. Times can change in January, so Lucas is confirming.",
+"jobs": {
+"Lucas": "Drive Yu Pei, A and E.",
+"Dad": "Drive Mom, Samuel, Hyrum and Ben.",
+"Yu Pei": "Bring quiet toys and snacks."
+}
 },
 {
 "date": "2027-01-03",
@@ -2133,7 +2715,12 @@
 ],
 "cat": "history",
 "loc": "Bullock Museum, 1800 N Congress Ave, Austin, TX 78701",
-"notes": "Exhibits are free all day on the first Sunday of the month. Eat your packed sandwiches first. Park on the street, where meters are free on Sundays; or use the museum garage for $15. Lucas leaves by 12:45 to be home before teaching at 3. Lock bags out of sight in the cars. Safe travels!"
+"notes": "Exhibits are free all day on the first Sunday of the month. Eat your packed sandwiches first. Park on the street, where meters are free on Sundays; or use the museum garage for $15. Lucas leaves by 12:45 to be home before teaching at 3. Lock bags out of sight in the cars. Safe travels!",
+"jobs": {
+"Lucas": "Drive your car. Leave by 12:45 to be home before teaching at 3.",
+"Dad": "Drive the second car, then home.",
+"Mom": "Hand out the sandwiches before you go in."
+}
 },
 {
 "date": "2027-01-03",

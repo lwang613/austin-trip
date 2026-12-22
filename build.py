@@ -46,6 +46,10 @@ def load():
     for e in events:
         for k in ("title", "notes"):
             e[k] = e[k].replace("{A}", CFG["A"]).replace("{E}", CFG["E"])
+        for p, job in e.get("jobs", {}).items():
+            if p not in e["who"]:
+                sys.exit(f'{e["date"]} {e["title"]}: {p} has a job but is not in "who"')
+            e["jobs"][p] = job.replace("{A}", CFG["A"]).replace("{E}", CFG["E"])
         if e.pop("house", False):
             e["loc"] = CFG["house"]
     return events
@@ -87,7 +91,13 @@ def ics(person, events):
             continue
         s, t = times(e)
         others = [p for p in e["who"] if p != person]
-        desc = "\n\n".join(x for x in (e["notes"], "With: " + ", ".join(others) if others else "") if x)
+        jobs = e.get("jobs", {})
+        rest = [f"- {p}: {jobs[p]}" for p in others if p in jobs]
+        desc = "\n\n".join(x for x in (
+            "YOUR JOB: " + jobs[person] if person in jobs else "",
+            e["notes"],
+            "Everyone else's jobs:\n" + "\n".join(rest) if rest else "",
+            "With: " + ", ".join(others) if others else "") if x)
         uid = hashlib.md5(f'{person}{e["date"]}{e["start"]}{e["title"]}'.encode()).hexdigest()
         L += ["BEGIN:VEVENT", f"UID:{uid}@austin-trip", f"DTSTAMP:{STAMP}",
               f"DTSTART;TZID=America/Chicago:{s:%Y%m%dT%H%M%S}", f"DTEND;TZID=America/Chicago:{t:%Y%m%dT%H%M%S}",

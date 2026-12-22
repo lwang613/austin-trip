@@ -120,7 +120,7 @@ footer{color:var(--mute);font-size:15px;padding-block:26px 48px}footer p{max-wid
 <script>
 {
 const C={church:"#4b4a8f",study:"#2e6f8e",gym:"#b83227",meal:"#b9550f",outdoors:"#267a47",lights:"#8a6500",history:"#1f4fbf",kids:"#b83268",nap:"#775ca3",games:"#6047b0",spa:"#0f7776",movie:"#2b3a47",ride:"#0a62c7",errand:"#7a5f32",home:"#5f6c78",cook:"#a4481f",outing:"#2f6a78",lucas:"#65727e"};
-const N={"2026-12-23":"Arrival day","2026-12-24":"Christmas Eve","2026-12-25":"Christmas Day","2026-12-26":"Thinkery, Domain + spa","2026-12-27":"Church + rest day","2026-12-28":"Capitol + laser tag","2026-12-29":"Mount Bonnell + Dune","2026-12-30":"Thinkery + Thai dinner","2026-12-31":"New Year's Eve","2027-01-01":"Franklin + kites","2027-01-02":"Pease Park + hot pot","2027-01-03":"Church + Bullock"};
+const N={"2026-12-23":"Arrival day","2026-12-24":"Christmas Eve","2026-12-25":"Christmas Day","2026-12-26":"Thinkery, Domain + spa","2026-12-27":"Church + rest day","2026-12-28":"Capitol + laser tag","2026-12-29":"Mount Bonnell + Dune","2026-12-30":"Sandbox VR + Thai dinner","2026-12-31":"New Year's Eve","2027-01-01":"Franklin + kites","2027-01-02":"Pease Park + hot pot","2027-01-03":"Church + Bullock"};
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";"),slug=s=>s.toLowerCase().replace(/ /g,"-");
 const min=t=>t.slice(0,2)*60+ +t.slice(3),span=e=>{const s=min(e.start),t=min(e.end);return[s,t<=s?t+1440:t]};
 const hr=h=>h%24==0?"12am":h==12?"noon":h%12+(h<12?"am":"pm"),fmt=t=>{const m=min(t),h=m/60|0;return(h%12||12)+(m%60?":"+t.slice(3):"")+(h<12?"am":"pm")};
@@ -152,7 +152,7 @@ function week(){
  +ds.map(d=>`<div class="col" style="height:${H}px">${D.events.map((e,i)=>{if(e.date!=d||!e.who.includes(sel))return"";const[s,t]=span(e),h=(Math.min(t,1440)-s)/60*PX;return`<button class="ev ${e.cat=="lucas"?"lucas":""} ${h<40?"s":""}" data-i="${i}" title="${esc(fmt(e.start)+" "+e.title)}" style="top:${(s/60-H0)*PX}px;height:${Math.max(h,20)}px;left:2px;right:2px;background:${C[e.cat]}">${h<40?"":`<b>${fmt(e.start)}</b>`}<span>${esc(name(e.title))}</span></button>`}).join("")}</div>`).join("");
 }
 $("wsel").onclick=e=>{if(e.target.dataset.w){wk=+e.target.dataset.w;week()}};
-$("days").onclick=$("cal").onclick=ev=>{const b=ev.target.closest("[data-i]");if(!b)return;const e=D.events[b.dataset.i];$("dt").textContent=e.title;$("db").innerHTML=`<p><b>${esc(day(e.date))}, ${fmt(e.start)}–${fmt(e.end)}</b></p>${e.loc?`<p>${map(e.loc)}</p>`:""}${e.notes?`<p>${esc(e.notes)}</p>`:""}<p class="m">${esc(all(e))}</p><button class="b" autofocus onclick="this.closest('dialog').close()">Close</button>`;$("dlg").showModal()};
+$("days").onclick=$("cal").onclick=ev=>{const b=ev.target.closest("[data-i]");if(!b)return;const e=D.events[b.dataset.i];$("dt").textContent=e.title;$("db").innerHTML=`<p><b>${esc(day(e.date))}, ${fmt(e.start)}–${fmt(e.end)}</b></p>${e.loc?`<p>${map(e.loc)}</p>`:""}${sel&&e.jobs?.[sel]?`<p><b>Your job:</b> ${esc(e.jobs[sel])}</p>`:""}${e.notes?`<p>${esc(e.notes)}</p>`:""}${Object.entries(e.jobs||{}).filter(([p])=>p!=sel).map(([p,j])=>`<p class="m"><b>${esc(p)}:</b> ${esc(j)}</p>`).join("")}<p class="m">${esc(all(e))}</p><button class="b" autofocus onclick="this.closest('dialog').close()">Close</button>`;$("dlg").showModal()};
 $("dlg").onclick=e=>{if(e.target==$("dlg"))$("dlg").close()};
 
 function days(){
@@ -160,7 +160,7 @@ function days(){
  const pc=v=>(v-360)/10.8,ax=Array.from({length:19},(_,i)=>i+6).map(h=>`<span style="left:${(h-6)/18*100}%">${hr(h)}</span>`).join("");
  $("days").innerHTML=D.days.map(d=>{
   const E=D.events.map((e,i)=>({...e,i})).filter(e=>e.date==d);
-  const list=E.filter(e=>!sel||e.who.includes(sel)).map(e=>`<li><time>${fmt(e.start)}–${fmt(e.end)}</time><div><div class="t"><i style="background:${C[e.cat]}"></i>${esc(e.title)}</div>${e.loc&&e.loc!="The house"?`<div class="m">${map(e.loc)}</div>`:""}${e.notes?`<div class="m">${esc(e.notes)}</div>`:""}${sel?"":`<div class="m">${esc(all(e))}</div>`}</div></li>`).join("");
+  const list=E.filter(e=>!sel||e.who.includes(sel)).map(e=>`<li><time>${fmt(e.start)}–${fmt(e.end)}</time><div><div class="t"><i style="background:${C[e.cat]}"></i>${esc(e.title)}</div>${e.loc&&e.loc!="The house"?`<div class="m">${map(e.loc)}</div>`:""}${sel&&e.jobs?.[sel]?`<div><b>Your job:</b> ${esc(e.jobs[sel])}</div>`:""}${e.notes?`<div class="m">${esc(e.notes)}</div>`:""}${sel?"":`<div class="m">${esc(all(e))}</div>`}</div></li>`).join("");
   const ag=`<ul class="ag">${list||'<li><time></time><div class="m">You\'re home by now.</div></li>'}</ul>`;
   return`<section class="day" id="d${d}"><div class="wrap"><h2>${esc(day(d,{weekday:"long",month:"short",day:"numeric"}))}<span>${esc(N[d])}</span></h2>`+(sel?ag:`<div class="gantt"><div class="g"><div></div><div class="ax">${ax}</div>${D.people.map(p=>`<div class="nm">${esc(p)}</div><div class="lane">${E.filter(e=>e.who.includes(p)).map(e=>{const[s,t]=span(e);return`<button class="ev ${e.cat=="lucas"?"lucas":""}" data-i="${e.i}" style="left:${pc(s)}%;width:${pc(Math.min(t,1440))-pc(s)}%;background:${C[e.cat]}" title="${esc(fmt(e.start)+" "+e.title)}">${esc(name(e.title))}</button>`}).join("")}</div>`).join("")}</div></div><details><summary>Times, places and notes</summary>${ag}</details>`)+`</div></section>`}).join("");
 }

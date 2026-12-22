@@ -25,326 +25,390 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:26707982561767de071b436114003154@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261223T111500
 DTEND;TZID=America/Chicago:20261223T114000
 SUMMARY:Arrive at the house\, drop off Yu Pei + kids
 LOCATION:The house
-DESCRIPTION:Take your kids' two car seats out here. The airport run needs
-  the back seat for Joanna\, Thomas and the baby's seat.\n\nWith: Lucas
+DESCRIPTION:YOUR JOB: Unload\, set up the kids' beds\, and get E down for
+  the 1:30 nap.\n\nTake your kids' two car seats out here. The airport run
+  needs the back seat for Joanna\, Thomas and the baby's seat.\n\nEveryone
+  else's jobs:\n- Lucas: Drive. Take both car seats out of your car for th
+ e airport run.\n\nWith: Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:bf0079aea75ffb05cb0c82e54a86a9b5@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261223T170000
 DTEND;TZID=America/Chicago:20261223T172500
 SUMMARY:Dinner at home: Din Ho Beijing duck + BBQ
 LOCATION:The house
-DESCRIPTION:Lucas's class starts at 5:30\, so eat right at 5:00.\n\nWith:
-  Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Feed A and E\, then bath and bedtime by 7:30.\n\nLu
+ cas's class starts at 5:30\, so eat right at 5:00.\n\nEveryone else's job
+ s:\n- Thomas: Dishes with Joanna.\n- Joanna: Pack the leftovers for tomor
+ row's lunch\; dishes with Thomas.\n- Hyrum: Clear the table.\n- Ben: Clea
+ r the table.\n\nWith: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\
+ , Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:61029049827f4dc19487781a83ef4339@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261223T200000
 DTEND;TZID=America/Chicago:20261223T220000
 SUMMARY:Board game night
 LOCATION:The house
-DESCRIPTION:Kids in bed by 7:30. Quiet hours start at 10 pm.\n\nWith: Dad
- \, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:Kids in bed by 7:30. Quiet hours start at 10 pm.\n\nEveryone 
+ else's jobs:\n- Thomas: Put the baby's seat in the second car.\n- Samuel:
+  Pick the first game.\n- Lucas: Put the kids' two car seats back in your 
+ car.\n\nWith: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:0bc2dfdcd5a7034aedd644baa6de73e0@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261224T084500
 DTEND;TZID=America/Chicago:20261224T104000
 SUMMARY:Kid duty + breakfast
 LOCATION:The house
-DESCRIPTION:With: Mom
+DESCRIPTION:YOUR JOB: Feed and dress A and E.\n\nEveryone else's jobs:\n-
+  Mom: Make breakfast.\n\nWith: Mom
 END:VEVENT
 BEGIN:VEVENT
 UID:efec8d77ef68b4e3fc535c26053f1941@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261224T111000
 DTEND;TZID=America/Chicago:20261224T121000
 SUMMARY:Kite flying + playground: Mueller Lake Park
 LOCATION:Mueller Lake Park\, 4550 Mueller Blvd\, Austin\, TX 78723
-DESCRIPTION:Leave the house at 10:45. Bring the kite. Big lawn plus a pla
- yground by the lake. Ride: two cars\, plus an Uber for Samuel and Hyrum.\
- n\nWith: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Pack snacks and the diaper bag.\n\nLeave the house 
+ at 10:45. Bring the kite. Big lawn plus a playground by the lake. Ride: t
+ wo cars\, plus an Uber for Samuel and Hyrum.\n\nEveryone else's jobs:\n- 
+ Dad: Drive Mom\, Thomas\, Joanna and the baby.\n- Joanna: Pack the baby's
+  bag.\n- Samuel: Take the Uber with Hyrum.\n- Hyrum: Bring the kite.\n- B
+ en: Help A on the playground.\n- Lucas: Drive Yu Pei\, A\, E and Ben.\n\n
+ With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:38d2308ce99f8d10255a310772145a50@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261224T131000
 DTEND;TZID=America/Chicago:20261224T140000
 SUMMARY:Lunch at home: leftovers + boba
 LOCATION:The house
-DESCRIPTION:Din Ho leftovers and Costco food.\n\nWith: Dad\, Mom\, Thomas
- \, Joanna\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Feed A and E.\n\nDin Ho leftovers and Costco food.\
+ n\nEveryone else's jobs:\n- Mom: Heat the leftovers.\n- Thomas: Dishes.\n
+ - Joanna: Keep the jellies and taro balls away from the little ones (chok
+ ing risk).\n- Hyrum: Dishes.\n- Ben: Set the table.\n\nWith: Dad\, Mom\, 
+ Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:991db793d5195a64b0b2511f9415be6c@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261224T140000
 DTEND;TZID=America/Chicago:20261224T160000
 SUMMARY:Afternoon naps (E + Thomas & Joanna's little one)\; free time for
   everyone else
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lu
- cas
+DESCRIPTION:YOUR JOB: Put E down.\n\nEveryone else's jobs:\n- Joanna: Put
+  the baby down.\n- Lucas: Quiet play with A.\n\nWith: Dad\, Mom\, Thomas\
+ , Joanna\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:23b1960dc2b8440cb55c18a2d7a58207@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261224T170000
 DTEND;TZID=America/Chicago:20261224T181000
 SUMMARY:Christmas Eve dinner at home: Nigerian feast
 LOCATION:The house
-DESCRIPTION:Jollof rice\, fried rice\, chicken\, fish\, plantain and puff
-  puff. Jollof can be spicy\, so start the little ones on fried rice\, chi
- cken and plantain. Leave for the lights at 6:15.\n\nWith: Dad\, Mom\, Tho
- mas\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Feed A and E with Lucas.\n\nJollof rice\, fried ric
+ e\, chicken\, fish\, plantain and puff puff. Jollof can be spicy\, so sta
+ rt the little ones on fried rice\, chicken and plantain. Leave for the li
+ ghts at 6:15.\n\nEveryone else's jobs:\n- Dad: Dishes.\n- Mom: Set out th
+ e food.\n- Thomas: Put the leftovers away.\n- Ben: Set the table.\n- Luca
+ s: Feed A and E with Yu Pei.\n\nWith: Dad\, Mom\, Thomas\, Joanna\, Samue
+ l\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:c91bde97dc254a43ebc179d915b59422@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261224T184000
 DTEND;TZID=America/Chicago:20261224T192500
 SUMMARY:Holiday lights walk: 37th Street
 LOCATION:W 37th St (Guadalupe to Speedway)\, Austin\, TX 78705
-DESCRIPTION:Free neighborhood light display. Leave the house at 6:15 in t
- wo cars plus an Uber for Samuel and Hyrum.\n\nWith: Dad\, Mom\, Thomas\, 
+DESCRIPTION:YOUR JOB: Get A and E into coats and pajamas.\n\nFree neighbo
+ rhood light display. Leave the house at 6:15 in two cars plus an Uber for
+  Samuel and Hyrum.\n\nEveryone else's jobs:\n- Dad: Drive Mom\, Thomas\, 
+ Joanna and the baby.\n- Samuel: Book the Ubers both ways for you and Hyru
+ m.\n- Lucas: Drive Yu Pei\, A\, E and Ben.\n\nWith: Dad\, Mom\, Thomas\, 
  Joanna\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:a3e8014c22bda28ea021738d7328022b@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261224T200000
 DTEND;TZID=America/Chicago:20261224T220000
 SUMMARY:Christmas Eve game night + gift wrapping
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lu
- cas
+DESCRIPTION:YOUR JOB: Put A and E to bed first.\n\nEveryone else's jobs:\
+ n- Mom: Run the wrapping table.\n- Joanna: Put the baby to bed first.\n\n
+ With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:998012ddda64aad631f2a0a2d0b3ef76@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261225T073000
 DTEND;TZID=America/Chicago:20261225T085500
 SUMMARY:Christmas morning: gifts + breakfast
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lu
- cas
+DESCRIPTION:Everyone else's jobs:\n- Dad: Help with breakfast.\n- Mom: Ma
+ ke breakfast.\n- Hyrum: Collect the wrapping paper and take out the trash
+ .\n- Ben: Hand out the gifts.\n\nWith: Dad\, Mom\, Thomas\, Joanna\, Samu
+ el\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:4f91cddea93fd575355dd33acdbb698a@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261225T121500
 DTEND;TZID=America/Chicago:20261225T130000
 SUMMARY:Light lunch at home
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lu
- cas
+DESCRIPTION:YOUR JOB: Make lunch from the Costco food.\n\nEveryone else's
+  jobs:\n- Joanna: Help with lunch.\n- Lucas: Dishes.\n\nWith: Dad\, Mom\,
+  Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:8dcdfe5109d131b44a3c0f7981347bac@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261225T131500
 DTEND;TZID=America/Chicago:20261225T151000
 SUMMARY:Afternoon naps (E + Thomas & Joanna's little one)\; free time for
   everyone else
 LOCATION:The house
-DESCRIPTION:With: Thomas\, Joanna\, Ben\, Hyrum
+DESCRIPTION:YOUR JOB: Put E down.\n\nEveryone else's jobs:\n- Joanna: Put
+  the baby down.\n- Hyrum: Quiet play with A.\n\nWith: Thomas\, Joanna\, B
+ en\, Hyrum
 END:VEVENT
 BEGIN:VEVENT
 UID:dfab16fd302cd2d42f6237e8ce9054fc@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261225T153000
 DTEND;TZID=America/Chicago:20261225T164500
 SUMMARY:Christmas walk + kite: Walnut Creek Metropolitan Park
 LOCATION:Walnut Creek Metropolitan Park\, 12138 N Lamar Blvd\, Austin\, T
  X 78753
 DESCRIPTION:Leave at 3:15 in two cars. Dad\, Mom and Samuel stay home to 
- cook.\n\nWith: Thomas\, Joanna\, Hyrum\, Ben\, Lucas
+ cook.\n\nEveryone else's jobs:\n- Thomas: Drive Joanna\, the baby\, Hyrum
+  and Ben in the second car.\n- Hyrum: Bring the kite.\n- Lucas: Drive Yu 
+ Pei\, A and E.\n\nWith: Thomas\, Joanna\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:2e59aa45a9ce67b7fbf4b7f5e9c98897@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261225T173000
 DTEND;TZID=America/Chicago:20261225T190000
 SUMMARY:Christmas dinner at home
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lu
- cas
+DESCRIPTION:Everyone else's jobs:\n- Thomas: Dishes with Lucas (the cooks
+  are off).\n- Hyrum: Pack the leftovers for tomorrow's lunch.\n- Ben: Set
+  the table.\n- Lucas: Dishes with Thomas (the cooks are off).\n\nWith: Da
+ d\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:35012fe5f4050e45fac11719b8fb8d4f@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261225T193000
 DTEND;TZID=America/Chicago:20261225T220000
 SUMMARY:Christmas movie + board games
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lu
- cas
+DESCRIPTION:YOUR JOB: Put A and E to bed.\n\nEveryone else's jobs:\n- Joa
+ nna: Put the baby to bed.\n- Lucas: Move A and E's car seats into the sec
+ ond car\, next to the baby's\, for Thinkery.\n\nWith: Dad\, Mom\, Thomas\
+ , Joanna\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:1d46a688e69b13fc568df7caa17357f0@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261226T080000
 DTEND;TZID=America/Chicago:20261226T094000
 SUMMARY:Thinkery children's museum: Baby Bloomers (3 little ones)
 LOCATION:Thinkery\, 1830 Simond Ave\, Austin\, TX 78723
-DESCRIPTION:Leave at 7:30. Doors open at 8 for this session\, which ends 
- at 10. Lucas sends you the QR tickets. Snacks are allowed in the snack ar
- ea only. Parking: McBee or Simond garage\, free for 3 hours with a Metrop
- olis account (set it up beforehand). Ride: Joanna and Yu Pei drive the th
- ree kids in the second car\; Thomas takes an Uber.\n\nWith: Thomas\, Joan
- na
+DESCRIPTION:YOUR JOB: Drive the second car with Joanna and the three kids
+ . Bring snacks and the diaper bag.\n\nLeave at 7:30. Doors open at 8 for 
+ this session\, which ends at 10. Lucas sends you the QR tickets. Snacks a
+ re allowed in the snack area only. Parking: McBee or Simond garage\, free
+  for 3 hours with a Metropolis account (set it up beforehand). Ride: Joan
+ na and Yu Pei drive the three kids in the second car\; Thomas takes an Ub
+ er.\n\nEveryone else's jobs:\n- Thomas: Take an Uber there. Help with the
+  three kids inside.\n- Joanna: Set up the free parking account beforehand
+ . Ride with the kids.\n\nWith: Thomas\, Joanna
 END:VEVENT
 BEGIN:VEVENT
 UID:b251098a4519737ba8fcc8d39f4ed07d@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261226T094000
 DTEND;TZID=America/Chicago:20261226T101000
 SUMMARY:Drive the kids home from Thinkery
 LOCATION:The house
-DESCRIPTION:With: Joanna
+DESCRIPTION:YOUR JOB: Drive.\n\nEveryone else's jobs:\n- Joanna: Take the
+  baby straight in for the nap.\n\nWith: Joanna
 END:VEVENT
 BEGIN:VEVENT
 UID:20096772e8e691b3a8bf6f9e3648df19@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261226T101500
 DTEND;TZID=America/Chicago:20261226T130000
 SUMMARY:Slow morning at the house
 LOCATION:The house
-DESCRIPTION:Lunch for A and E around noon. Your Domain trip is this after
- noon\, with Joanna.\n\nWith: Mom
+DESCRIPTION:YOUR JOB: Watch A and E.\n\nLunch for A and E around noon. Yo
+ ur Domain trip is this afternoon\, with Joanna.\n\nEveryone else's jobs:\
+ n- Mom: Make lunch for A and E around noon.\n\nWith: Mom
 END:VEVENT
 BEGIN:VEVENT
 UID:af75b7e8e179e6bb8ab038a5ca4c7de7@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261226T130000
 DTEND;TZID=America/Chicago:20261226T134500
 SUMMARY:Lunch at home
 LOCATION:The house
 DESCRIPTION:Christmas leftovers. Save a plate for Lucas\; he finishes tea
- ching at 2.\n\nWith: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben
+ ching at 2.\n\nEveryone else's jobs:\n- Mom: Heat the Christmas leftovers
+  and save a plate for Lucas.\n- Samuel: Dishes.\n- Hyrum: Dishes.\n- Ben:
+  Set the table.\n\nWith: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, B
+ en
 END:VEVENT
 BEGIN:VEVENT
 UID:2b01523c222d9eb2094d73a72a43855f@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261226T143000
 DTEND;TZID=America/Chicago:20261226T155500
 SUMMARY:Ladies' afternoon: shopping at Domain Northside
 LOCATION:Domain Northside\, Rock Rose Ave\, Austin\, TX 78758
-DESCRIPTION:Put the little ones down for naps\, then leave at 2:15 in the
-  second car.\n\nWith: Mom\, Joanna
+DESCRIPTION:YOUR JOB: Put E down before you leave.\n\nPut the little ones
+  down for naps\, then leave at 2:15 in the second car.\n\nEveryone else's
+  jobs:\n- Mom: Drive the second car.\n- Joanna: Put the baby down before 
+ you leave.\n\nWith: Mom\, Joanna
 END:VEVENT
 BEGIN:VEVENT
 UID:39ac37b405cc3510fce6e18b2c34cb52@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261226T160000
 DTEND;TZID=America/Chicago:20261226T165000
 SUMMARY:Early dinner: Loro
 LOCATION:Loro\, 11601 Domain Dr #150\, Austin\, TX 78758
 DESCRIPTION:No reservations: order at the counter. Finish by 4:50\, then 
- walk to the spa.\n\nWith: Mom\, Joanna
+ walk to the spa.\n\nEveryone else's jobs:\n- Mom: Watch the time: finish 
+ by 4:50.\n\nWith: Mom\, Joanna
 END:VEVENT
 BEGIN:VEVENT
 UID:637821d81204e946e6607051585758b7@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261226T170500
 DTEND;TZID=America/Chicago:20261226T194500
 SUMMARY:Spa evening: Viva Day Spa\, Domain Northside
 LOCATION:Viva Day Spa + Med Spa\, 11601 Rock Rose Ave\, Austin\, TX 78758
 DESCRIPTION:Be there by 5:05 to fill out forms. Appointments start at 5:3
- 0 and finish about 7:15\, then drive home.\n\nWith: Mom\, Joanna
+ 0 and finish about 7:15\, then drive home.\n\nEveryone else's jobs:\n- Mo
+ m: Drive home.\n\nWith: Mom\, Joanna
 END:VEVENT
 BEGIN:VEVENT
 UID:19e8d8df38631ca58f1c9c7cef4e2145@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261226T201500
 DTEND;TZID=America/Chicago:20261226T220000
 SUMMARY:Board games
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lu
- cas
+DESCRIPTION:Everyone else's jobs:\n- Lucas: Put the car seats back for ch
+ urch: A and E's in your car\, the baby's in the second car.\n\nWith: Dad\
+ , Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:74e24d4f4bcbf43dadbb3d717edc0a17@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261227T073000
 DTEND;TZID=America/Chicago:20261227T082000
 SUMMARY:Breakfast at home
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lu
- cas
+DESCRIPTION:YOUR JOB: Dress A and E for church.\n\nEveryone else's jobs:\
+ n- Mom: Make breakfast.\n- Samuel: Dishes.\n- Hyrum: Dishes.\n\nWith: Dad
+ \, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:94551fe6444a54b93f435aa7ea0f3325@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261227T101500
 DTEND;TZID=America/Chicago:20261227T123000
 SUMMARY:Church: Barton Creek Ward
 LOCATION:The Church of Jesus Christ of Latter-day Saints\, 12001 Bee Cave
  s Rd\, Bee Cave\, TX 78738
-DESCRIPTION:Leave the house at 9:35 (about 40 minutes). Starts 10:30\, tw
- o hours\, sacrament meeting first. Ward scouting: Eanes / Westlake side. 
- Ride: two cars plus an Uber for Samuel and Hyrum. Book the ride home earl
- y.\n\nWith: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Bring quiet toys and snacks.\n\nLeave the house at 
+ 9:35 (about 40 minutes). Starts 10:30\, two hours\, sacrament meeting fir
+ st. Ward scouting: Eanes / Westlake side. Ride: two cars plus an Uber for
+  Samuel and Hyrum. Book the ride home early.\n\nEveryone else's jobs:\n- 
+ Dad: Drive Mom\, Thomas\, Joanna and the baby.\n- Samuel: Book the Uber t
+ here and the one home\, early.\n- Hyrum: Take the Uber with Samuel.\n- Lu
+ cas: Drive Yu Pei\, A\, E and Ben.\n\nWith: Dad\, Mom\, Thomas\, Joanna\,
+  Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:b902e9a52490baedba7f9933a1dad28b@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261227T131500
 DTEND;TZID=America/Chicago:20261227T134500
 SUMMARY:Lunch at home
 LOCATION:The house
-DESCRIPTION:Make it from the Costco run.\n\nWith: Dad\, Mom\, Thomas\, Jo
- anna\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Help with lunch.\n\nMake it from the Costco run.\n\
+ nEveryone else's jobs:\n- Joanna: Make lunch from the Costco food.\n- Hyr
+ um: Dishes.\n- Ben: Set the table.\n\nWith: Dad\, Mom\, Thomas\, Joanna\,
+  Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:b69d0953ecc4f9653cc246c6ca380e3b@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261227T134500
 DTEND;TZID=America/Chicago:20261227T154500
 SUMMARY:Afternoon naps (E + Thomas & Joanna's little one)\; free time for
   everyone else
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Joanna\, Samuel\, Hyrum\, Ben
+DESCRIPTION:YOUR JOB: Put E down.\n\nEveryone else's jobs:\n- Joanna: Put
+  the baby down.\n- Samuel: Quiet play with A.\n\nWith: Dad\, Mom\, Joanna
+ \, Samuel\, Hyrum\, Ben
 END:VEVENT
 BEGIN:VEVENT
 UID:dcced9a1ffa80d34b5c583c7dfca20b9@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261227T155500
 DTEND;TZID=America/Chicago:20261227T171000
 SUMMARY:Free walk from the house
 LOCATION:The house
-DESCRIPTION:With the little ones after their naps. Bring the kite.\n\nWit
- h: Joanna\, Samuel\, Hyrum\, Ben
+DESCRIPTION:YOUR JOB: Take A and E.\n\nWith the little ones after their n
+ aps. Bring the kite.\n\nEveryone else's jobs:\n- Joanna: Push the baby's 
+ stroller.\n- Samuel: Help with A and E.\n- Hyrum: Bring the kite.\n- Ben:
+  Help with A and E.\n\nWith: Joanna\, Samuel\, Hyrum\, Ben
 END:VEVENT
 BEGIN:VEVENT
 UID:f2e68d3e96a0e3a2c0f724eb838b9b3b@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261227T173000
 DTEND;TZID=America/Chicago:20261227T181000
 SUMMARY:Dinner at home (save a plate for Lucas)
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben
+DESCRIPTION:Everyone else's jobs:\n- Mom: Save a plate for Lucas.\n- Samu
+ el: Dishes.\n- Hyrum: Dishes.\n- Ben: Set the table.\n\nWith: Dad\, Mom\,
+  Thomas\, Joanna\, Samuel\, Hyrum\, Ben
 END:VEVENT
 BEGIN:VEVENT
 UID:885a19c5e6cee1675959644c2f11f0bc@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261227T181500
 DTEND;TZID=America/Chicago:20261227T200000
 SUMMARY:Kid duty: bath + bedtime
 LOCATION:The house
-DESCRIPTION:With: Thomas\, Joanna
+DESCRIPTION:YOUR JOB: Bath and bed for A and E.\n\nEveryone else's jobs:\
+ n- Thomas: Put the baby to bed\, then help Yu Pei.\n- Joanna: Bath for th
+ e baby.\n\nWith: Thomas\, Joanna
 END:VEVENT
 BEGIN:VEVENT
 UID:4ae709fc120d53b5b31d20a1cf547f12@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261227T201500
 DTEND;TZID=America/Chicago:20261227T220000
 SUMMARY:Board games (everyone)
@@ -354,302 +418,362 @@ DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lu
 END:VEVENT
 BEGIN:VEVENT
 UID:44debb8d541eb9b2bf24c03537a1e33d@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261228T094500
 DTEND;TZID=America/Chicago:20261228T111500
 SUMMARY:Texas Capitol: free guided tour + grounds
 LOCATION:Texas State Capitol\, 1100 Congress Ave\, Austin\, TX 78701
-DESCRIPTION:Leave the house at 9:15. The tour takes about 40 minutes\, th
- en look around the grounds. Free\, no booking needed. Security line is at
-  the north entrance. Ride: two cars (10 people). Head home at 11:15\; the
-  second car stops for tacos on the way.\n\nWith: Dad\, Mom\, Joanna\, Sam
- uel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Bring the stroller and snacks.\n\nLeave the house a
+ t 9:15. The tour takes about 40 minutes\, then look around the grounds. F
+ ree\, no booking needed. Security line is at the north entrance. Ride: tw
+ o cars (10 people). Head home at 11:15\; the second car stops for tacos o
+ n the way.\n\nEveryone else's jobs:\n- Dad: Take the baby's seat out\, th
+ en drive Mom\, Samuel\, Hyrum and Ben.\n- Joanna: Help with A and E.\n- L
+ ucas: Drive Yu Pei\, A\, E and Joanna.\n\nWith: Dad\, Mom\, Joanna\, Samu
+ el\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:514cbc75a020d989cf7f995be7423601@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261228T120000
 DTEND;TZID=America/Chicago:20261228T124500
 SUMMARY:Lunch at home: La Montaña tacos
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lu
- cas
+DESCRIPTION:Everyone else's jobs:\n- Mom: Set out the food.\n- Joanna: Cl
+ ean up after the guys leave.\n\nWith: Dad\, Mom\, Thomas\, Joanna\, Samue
+ l\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:0051cb4eeed71ec99a24010278679534@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261228T130000
 DTEND;TZID=America/Chicago:20261228T153000
 SUMMARY:Kid duty: naps (E + Thomas & Joanna's little one)
 LOCATION:The house
-DESCRIPTION:The guys are at laser tag until about 3:15.\n\nWith: Mom\, Jo
- anna
+DESCRIPTION:YOUR JOB: Put E down\; quiet play with A.\n\nThe guys are at 
+ laser tag until about 3:15.\n\nEveryone else's jobs:\n- Mom: Help with A 
+ and start dinner prep.\n- Joanna: Put the baby down.\n\nWith: Mom\, Joann
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:d5badce17ca2a1039d4aa2a5039b9647@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261228T184500
 DTEND;TZID=America/Chicago:20261228T193000
 SUMMARY:Dinner at home
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lu
- cas
+DESCRIPTION:YOUR JOB: Feed A and E.\n\nEveryone else's jobs:\n- Dad: Cook
+  with Mom.\n- Mom: Cook with Dad.\n- Samuel: Dishes.\n- Hyrum: Dishes.\n-
+  Ben: Set the table.\n\nWith: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyru
+ m\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:4a4c406dd43698f5aace1147a67e5da6@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261228T200000
 DTEND;TZID=America/Chicago:20261228T220000
 SUMMARY:Board games
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lu
- cas
+DESCRIPTION:YOUR JOB: Put A and E to bed first.\n\nEveryone else's jobs:\
+ n- Joanna: Put the baby to bed first.\n\nWith: Dad\, Mom\, Thomas\, Joann
+ a\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:98016f4d060951caa2e1524ba8d67c35@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261229T064500
 DTEND;TZID=America/Chicago:20261229T072000
 SUMMARY:Early breakfast at home
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lu
- cas
+DESCRIPTION:YOUR JOB: Dress A and E.\n\nEveryone else's jobs:\n- Dad: Mak
+ e a quick breakfast.\n- Joanna: Dress the baby.\n\nWith: Dad\, Mom\, Thom
+ as\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:e88d4ed772b1185823965173cd644c3f@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261229T075000
 DTEND;TZID=America/Chicago:20261229T084500
 SUMMARY:Early hike: Mount Bonnell (about 100 stone steps\, lake view)
 LOCATION:Mount Bonnell\, 3800 Mount Bonnell Rd\, Austin\, TX 78731
-DESCRIPTION:Leave at 7:25 (about 25 minutes). Carry the toddlers on the s
- tairs. Ride: two cars plus an Uber for Samuel and Hyrum.\n\nWith: Dad\, M
- om\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Bring water and snacks.\n\nLeave at 7:25 (about 25 
+ minutes). Carry the toddlers on the stairs. Ride: two cars plus an Uber f
+ or Samuel and Hyrum.\n\nEveryone else's jobs:\n- Dad: Put the baby's seat
+  back in\, then drive Mom\, Thomas\, Joanna and the baby.\n- Thomas: Carr
+ y the baby on the stairs.\n- Samuel: Book the Uber. Help A on the stairs.
+ \n- Hyrum: Take the Uber with Samuel.\n- Lucas: Drive Yu Pei\, A\, E and 
+ Ben. Carry E on the stairs.\n\nWith: Dad\, Mom\, Thomas\, Joanna\, Samuel
+ \, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:a85be701181ac2476a98947b4346c2a0@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261229T085500
 DTEND;TZID=America/Chicago:20261229T092000
 SUMMARY:Peacocks + garden trails: Mayfield Park
 LOCATION:Mayfield Park\, 3505 W 35th St\, Austin\, TX 78703
-DESCRIPTION:Free\; open 5 am-10 pm. Don't feed the peacocks. Head home at
-  9:20.\n\nWith: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Luca
- s
+DESCRIPTION:YOUR JOB: Keep A and E back from the peacocks.\n\nFree\; open
+  5 am-10 pm. Don't feed the peacocks. Head home at 9:20.\n\nEveryone else
+ 's jobs:\n- Samuel: Book the Uber home for you and Hyrum.\n- Ben: Hold A'
+ s hand near the ponds.\n\nWith: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hy
+ rum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:3a295c78438b1e58e14be930c73178e4@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261229T094500
 DTEND;TZID=America/Chicago:20261229T113000
 SUMMARY:Slow morning at the house
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben
+DESCRIPTION:YOUR JOB: Leave Dad the kids' lunch\, diapers and nap instruc
+ tions.\n\nEveryone else's jobs:\n- Dad: Rest up\; you have the kids at 11
+ :40.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben
 END:VEVENT
 BEGIN:VEVENT
 UID:20159b298861a1c60d65272fe926a331@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261229T114000
 DTEND;TZID=America/Chicago:20261229T121000
 SUMMARY:Drive to the movie
 LOCATION:AMC Dine-In Tech Ridge 10\, 12625 N I-35\, Austin\, TX 78753
 DESCRIPTION:Two cars. Bring a snack only\; you order lunch at your seat.\
- n\nWith: Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas
+ n\nEveryone else's jobs:\n- Mom: Drive Samuel\, Hyrum and Ben in the seco
+ nd car.\n- Lucas: Drive Yu Pei\, Thomas and Joanna. Bring the tickets.\n\
+ nWith: Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:262a1d9736d7deb4f2a84760f10dee7e@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261229T121500
 DTEND;TZID=America/Chicago:20261229T151500
 SUMMARY:Dune: Part Three matinee
 LOCATION:AMC Dine-In Tech Ridge 10\, 12625 N I-35\, Austin\, TX 78753
 DESCRIPTION:Lucas has the tickets. Order lunch from your seat. PG-13\, 2h
- 30m plus trailers.\n\nWith: Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\
- , Lucas
+ 30m plus trailers.\n\nEveryone else's jobs:\n- Lucas: Scan everyone in.\n
+ \nWith: Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:42d214d3a072f4c452ed0e99d9cf2e12@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261229T173000
 DTEND;TZID=America/Chicago:20261229T183000
 SUMMARY:Dinner at home (early\, before Lucas's lecture)
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lu
- cas
+DESCRIPTION:Everyone else's jobs:\n- Mom: Cook.\n- Thomas: Dishes.\n- Joa
+ nna: Help cook (Dad is off after the kids).\n- Samuel: Dishes.\n- Ben: Se
+ t the table.\n\nWith: Dad\, Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\
+ , Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:e6b98cc178d8209e4db86c1b19fdd66c@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261229T193000
 DTEND;TZID=America/Chicago:20261229T213000
 SUMMARY:Board games
 LOCATION:The house
-DESCRIPTION:Last night with Thomas and Joanna.\n\nWith: Dad\, Mom\, Thoma
- s\, Joanna\, Samuel\, Hyrum\, Ben
+DESCRIPTION:YOUR JOB: Put A and E to bed first.\n\nLast night with Thomas
+  and Joanna.\n\nEveryone else's jobs:\n- Thomas: Help Joanna pack.\n- Joa
+ nna: Put the baby to bed\, then pack.\n\nWith: Dad\, Mom\, Thomas\, Joann
+ a\, Samuel\, Hyrum\, Ben
 END:VEVENT
 BEGIN:VEVENT
 UID:f45aee3daf249dc7e1ee93af6cbb5cb6@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261230T094500
 DTEND;TZID=America/Chicago:20261230T123000
 SUMMARY:Free morning\; see Thomas and Joanna off at 11:30
 LOCATION:The house
-DESCRIPTION:With: Mom
+DESCRIPTION:YOUR JOB: Pack snacks\, diapers and spare clothes for the kid
+ s before 9:35 (the dig is sandy). Set out lunch for 12:45.
 END:VEVENT
 BEGIN:VEVENT
 UID:a74fe23d61e60d3e51f0e28c338d0b7b@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261230T124500
 DTEND;TZID=America/Chicago:20261230T133000
 SUMMARY:Lunch at home
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Feed A and E.\n\nEveryone else's jobs:\n- Mom: Help
+  set out lunch.\n- Samuel: Dishes.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, 
+ Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:b205a5339d944f30797380d184a3fd6a@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261230T133000
 DTEND;TZID=America/Chicago:20261230T153000
 SUMMARY:Afternoon nap (E)\; free time for everyone else
 LOCATION:The house
-DESCRIPTION:With: Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Put E down.\n\nEveryone else's jobs:\n- Samuel: Hel
+ p Lucas with the car seats.\n- Lucas: Quiet play with A. Move the car sea
+ ts back to your car.\n\nWith: Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:8e1c3eb2f8dd5cd701d415b8a687ba97@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261230T170000
 DTEND;TZID=America/Chicago:20261230T173000
 SUMMARY:Early dinner at home
 LOCATION:The house
-DESCRIPTION:With: Lucas
+DESCRIPTION:YOUR JOB: Heat dinner.\n\nEveryone else's jobs:\n- Lucas: Fee
+ d A and E with Yu Pei.\n\nWith: Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:981136375fded920ffe14c5a94f12e12@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261230T173000
 DTEND;TZID=America/Chicago:20261230T200000
 SUMMARY:Kid duty: dinner\, bath + bedtime (A + E)
 LOCATION:The house
-DESCRIPTION:Lucas is teaching from the car until about 9.
+DESCRIPTION:YOUR JOB: In charge of A and E: bath\, then bed.\n\nLucas is 
+ teaching from the car until about 9.
 END:VEVENT
 BEGIN:VEVENT
 UID:b67775f73536766df7a658108819f79b@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261231T100500
 DTEND;TZID=America/Chicago:20261231T115500
 SUMMARY:Easy creek hike: Bull Creek District Park
 LOCATION:Bull Creek District Park\, 6701 Lakewood Dr\, Austin\, TX 78731
-DESCRIPTION:Leave at 9:45 in two cars. Flat creekside trail\; wear shoes 
- that can get wet. Bring the kite. Home for lunch and E's nap.\n\nWith: Da
- d\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Pack spare clothes and towels for the kids.\n\nLeav
+ e at 9:45 in two cars. Flat creekside trail\; wear shoes that can get wet
+ . Bring the kite. Home for lunch and E's nap.\n\nEveryone else's jobs:\n-
+  Dad: Drive Mom\, Samuel\, Hyrum and Ben.\n- Samuel: Hold A's hand at the
+  water.\n- Hyrum: Bring the kite.\n- Lucas: Drive Yu Pei\, A and E.\n\nWi
+ th: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:9bd7b5bf52b17a5e3818d694d04854f9@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261231T123000
 DTEND;TZID=America/Chicago:20261231T131500
 SUMMARY:Lunch at home
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Make lunch.\n\nEveryone else's jobs:\n- Hyrum: Dish
+ es.\n- Ben: Set the table.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lu
+ cas
 END:VEVENT
 BEGIN:VEVENT
 UID:561162d3cca4ee92d2623b798ef2c828@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261231T133000
 DTEND;TZID=America/Chicago:20261231T153000
 SUMMARY:Afternoon nap (E)\; free time for everyone else
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben
+DESCRIPTION:YOUR JOB: Put E down.\n\nEveryone else's jobs:\n- Mom: Start 
+ the dumpling filling.\n- Samuel: Set up the balloon drop with Ben.\n- Hyr
+ um: Quiet play with A.\n- Ben: Blow up the balloons with Samuel.\n\nWith:
+  Dad\, Mom\, Samuel\, Hyrum\, Ben
 END:VEVENT
 BEGIN:VEVENT
 UID:32f00783a488065babaebf612927e114@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261231T160000
 DTEND;TZID=America/Chicago:20261231T173000
 SUMMARY:Dumpling-making party (everyone folds)
 LOCATION:The house
-DESCRIPTION:Dad and Mom lead.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\,
-  Lucas
+DESCRIPTION:YOUR JOB: Cook the long noodles.\n\nDad and Mom lead.\n\nEver
+ yone else's jobs:\n- Dad: Lead: boiling and pan-frying.\n- Mom: Lead: fil
+ ling and folding.\n- Samuel: Fold.\n- Hyrum: Fold.\n- Ben: Fold.\n- Lucas
+ : Help A and E make theirs.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, L
+ ucas
 END:VEVENT
 BEGIN:VEVENT
 UID:d3798f3751aeee005bfdaf0ae5469892@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261231T173000
 DTEND;TZID=America/Chicago:20261231T183000
 SUMMARY:New Year's Eve dinner: dumplings + long noodles
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:Everyone else's jobs:\n- Hyrum: Dishes.\n- Ben: Set the table
+ .\n- Lucas: Dishes.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:7c9e90b01d166e27bc0472bd3c076229@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261231T184500
 DTEND;TZID=America/Chicago:20261231T191500
 SUMMARY:Kids' New Year countdown + balloon drop
 LOCATION:The house
-DESCRIPTION:An early countdown for the little ones before bedtime.\n\nWit
- h: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Bedtime for A and E right after.\n\nAn early countd
+ own for the little ones before bedtime.\n\nEveryone else's jobs:\n- Samue
+ l: Release the balloons.\n- Ben: Lead the countdown.\n- Lucas: Take photo
+ s\, then bedtime with Yu Pei.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\,
+  Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:2153d3010ae74eecda3954f5b7f913f9@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20261231T200000
 DTEND;TZID=America/Chicago:20270101T001500
 SUMMARY:Board game marathon + midnight countdown
 LOCATION:The house
-DESCRIPTION:Quiet hours start at 10 pm\, so stay indoors.\n\nWith: Dad\, 
- Mom\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:Quiet hours start at 10 pm\, so stay indoors.\n\nEveryone els
+ e's jobs:\n- Mom: Put out snacks and sparkling juice.\n- Hyrum: Pick the 
+ games.\n- Ben: Clean up the balloons.\n\nWith: Dad\, Mom\, Samuel\, Hyrum
+ \, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:a0735a79242a908738eea8a541c0b5d5@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20270101T122000
 DTEND;TZID=America/Chicago:20270101T130500
 SUMMARY:New Year's lunch: Franklin Barbecue feast
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Feed A and E.\n\nEveryone else's jobs:\n- Dad: Set 
+ out the food.\n- Mom: Make a salad or a side.\n- Ben: Set out plates\, na
+ pkins and forks.\n- Lucas: Dishes.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, 
+ Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:ab89aba874f593d1563e641e440d2a40@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20270101T130500
 DTEND;TZID=America/Chicago:20270101T152500
 SUMMARY:Afternoon nap (E)\; free time for everyone else
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben
+DESCRIPTION:YOUR JOB: Put E down.\n\nEveryone else's jobs:\n- Samuel: Qui
+ et play with A.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben
 END:VEVENT
 BEGIN:VEVENT
 UID:00eff3ed01e6cb521c4c4878ba3d7224@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20270101T160000
 DTEND;TZID=America/Chicago:20270101T174500
 SUMMARY:Kite flying: Zilker Park
 LOCATION:Zilker Park\, 2100 Barton Springs Rd\, Austin\, TX 78746
-DESCRIPTION:Leave at 3:30 in two cars. Austin's classic kite lawn. Sunset
-  is around 5:40.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Pack coats and snacks.\n\nLeave at 3:30 in two cars
+ . Austin's classic kite lawn. Sunset is around 5:40.\n\nEveryone else's j
+ obs:\n- Dad: Drive Mom\, Samuel\, Hyrum and Ben.\n- Hyrum: Bring the kite
+ .\n- Ben: Help A fly the kite.\n- Lucas: Drive Yu Pei\, A and E.\n\nWith:
+  Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:a91e0cf1b08f0d50bb92d2d8fc2cbb62@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20270101T174500
 DTEND;TZID=America/Chicago:20270101T183000
 SUMMARY:Zilker Holiday Tree lights (last night lit)
 LOCATION:Zilker Holiday Tree\, 2100 Barton Springs Rd\, Austin\, TX 78746
-DESCRIPTION:Lights come on at dusk. Kids love spinning under the tree.\n\
- nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Stay with E.\n\nLights come on at dusk. Kids love s
+ pinning under the tree.\n\nEveryone else's jobs:\n- Samuel: Take the fami
+ ly photo.\n- Lucas: Stay with A.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Be
+ n\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:5c802f0ed3fb1146a36b27e6c167e261@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20270101T191500
 DTEND;TZID=America/Chicago:20270101T200000
 SUMMARY:Dinner at home: Franklin leftovers
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Feed A and E\, then bedtime.\n\nEveryone else's job
+ s:\n- Mom: Heat the Franklin leftovers.\n- Samuel: Dishes.\n- Hyrum: Dish
+ es.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:f4aab125a2845e99275f96b0c5ed236f@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20270101T200000
 DTEND;TZID=America/Chicago:20270101T220000
 SUMMARY:Board games
@@ -658,94 +782,116 @@ DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:54e01b556e76570cc580f4364ff99368@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20270102T093000
 DTEND;TZID=America/Chicago:20270102T110000
 SUMMARY:Explore Austin's parks: Pease Park
 LOCATION:Pease Park (Kingsbury Commons)\, 1100 Kingsbury St\, Austin\, TX
   78703
-DESCRIPTION:Leave at 9:05 in two cars\; home by 11:25. Free. Playground a
- nd treehouse for the little ones\, trails along Shoal Creek for everyone 
- else. If the small lot is full\, park free in the ACC Rio Grande garage\,
-  816 W 12th St.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Pack snacks and the diaper bag.\n\nLeave at 9:05 in
+  two cars\; home by 11:25. Free. Playground and treehouse for the little 
+ ones\, trails along Shoal Creek for everyone else. If the small lot is fu
+ ll\, park free in the ACC Rio Grande garage\, 816 W 12th St.\n\nEveryone 
+ else's jobs:\n- Dad: Drive Mom\, Samuel\, Hyrum and Ben.\n- Hyrum: Help A
+  in the treehouse.\n- Ben: Help E on the playground.\n- Lucas: Drive Yu P
+ ei\, A and E.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:39392e0677c377397adcda4dc55b1d2d@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20270102T124500
 DTEND;TZID=America/Chicago:20270102T133000
 SUMMARY:Lunch at home
 LOCATION:The house
-DESCRIPTION:Use up the leftovers.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, B
- en\, Lucas
+DESCRIPTION:Use up the leftovers.\n\nEveryone else's jobs:\n- Mom: Set ou
+ t the leftovers.\n- Samuel: Dishes.\n- Ben: Set the table.\n\nWith: Dad\,
+  Mom\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:7cfef99282a9217f2f57fc5d57727058@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20270102T133000
 DTEND;TZID=America/Chicago:20270102T154500
 SUMMARY:Afternoon naps + packing
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Put E down\, then pack for the kids.\n\nEveryone el
+ se's jobs:\n- Dad: Pack.\n- Mom: Pack up the kitchen food.\n- Samuel: Pac
+ k\, then gather the board games you're not playing tonight.\n- Hyrum: Pac
+ k.\n- Ben: Pack.\n- Lucas: Pack\, with A.\n\nWith: Dad\, Mom\, Samuel\, H
+ yrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:95f9a7bfe7620c817929c25d66edf05a@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20270102T161500
 DTEND;TZID=America/Chicago:20270102T180000
 SUMMARY:Farewell dinner: Old Alley Hot Pot
 LOCATION:Old Alley Hot Pot\, 11900 Metric Blvd Ste F\, Austin\, TX 78758
-DESCRIPTION:Leave at 4:00 in two cars. No reservations\, so come early to
-  beat the wait. Order the tomato or chicken broth alongside the spicy one
- \, and seat the toddlers away from the burners.\n\nWith: Dad\, Mom\, Samu
- el\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Seat A and E away from the burners.\n\nLeave at 4:0
+ 0 in two cars. No reservations\, so come early to beat the wait. Order th
+ e tomato or chicken broth alongside the spicy one\, and seat the toddlers
+  away from the burners.\n\nEveryone else's jobs:\n- Dad: Drive Mom\, Samu
+ el\, Hyrum and Ben.\n- Samuel: Put the group's name in as soon as you arr
+ ive (9 people).\n- Lucas: Drive Yu Pei\, A and E.\n\nWith: Dad\, Mom\, Sa
+ muel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:874b70fb81e2a22efe14f4ad53d96817@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20270102T190000
 DTEND;TZID=America/Chicago:20270102T220000
 SUMMARY:Last board game night + pack
 LOCATION:The house
-DESCRIPTION:With: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Put A and E to bed.\n\nEveryone else's jobs:\n- Dad
+ : Load what you can into the second car.\n- Mom: Make the sandwiches for 
+ tomorrow's lunch.\n- Hyrum: Pack up the games at the end.\n- Lucas: Load 
+ what you can into your car.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, L
+ ucas
 END:VEVENT
 BEGIN:VEVENT
 UID:5b0435b312351124a0ad5597a145f380@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20270103T064500
 DTEND;TZID=America/Chicago:20270103T075500
 SUMMARY:Breakfast\, pack\, tidy up
 LOCATION:The house
-DESCRIPTION:Pack the night before\, sandwiches for lunch included. Run th
- e dishwasher (one pod)\, take out the trash\, strip the beds\, lock up.\n
- \nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Dress A and E for church.\n\nPack the night before\
+ , sandwiches for lunch included. Run the dishwasher (one pod)\, take out 
+ the trash\, strip the beds\, lock up.\n\nEveryone else's jobs:\n- Dad: Ru
+ n the dishwasher.\n- Mom: Make breakfast\; pack the sandwiches.\n- Samuel
+ : Strip the beds.\n- Hyrum: Strip the beds.\n- Ben: Take out the trash.\n
+ - Lucas: Load the cars.\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:fbcb508eafbf36aea38c132792a816b8@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20270103T075500
 DTEND;TZID=America/Chicago:20270103T081000
 SUMMARY:Check out
 LOCATION:The house
 DESCRIPTION:Everything in the cars\; you don't come back to the house.\n\
- nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
+ nEveryone else's jobs:\n- Dad: Check the fridge.\n- Mom: Check the bedroo
+ ms and bathrooms.\n- Lucas: Final walk-through and lock up.\n\nWith: Dad\
+ , Mom\, Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:53178b0b5c6e595e1a88f9f4cd083d5e@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20270103T085000
 DTEND;TZID=America/Chicago:20270103T110000
 SUMMARY:Church: Lake Travis Ward
 LOCATION:The Church of Jesus Christ of Latter-day Saints\, 12001 Bee Cave
  s Rd\, Bee Cave\, TX 78738
-DESCRIPTION:Leave at 8:10 with bags packed (about 40 minutes). Starts 9:0
- 0\, two hours\, sacrament meeting first. Ward scouting: Lake Travis side.
-  Times can change in January\, so Lucas is confirming.\n\nWith: Dad\, Mom
- \, Samuel\, Hyrum\, Ben\, Lucas
+DESCRIPTION:YOUR JOB: Bring quiet toys and snacks.\n\nLeave at 8:10 with 
+ bags packed (about 40 minutes). Starts 9:00\, two hours\, sacrament meeti
+ ng first. Ward scouting: Lake Travis side. Times can change in January\, 
+ so Lucas is confirming.\n\nEveryone else's jobs:\n- Dad: Drive Mom\, Samu
+ el\, Hyrum and Ben.\n- Lucas: Drive Yu Pei\, A and E.\n\nWith: Dad\, Mom\
+ , Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 BEGIN:VEVENT
 UID:1a3e39f97733866fe916aacc6c733ecb@austin-trip
-DTSTAMP:20261222T022913Z
+DTSTAMP:20261222T032808Z
 DTSTART;TZID=America/Chicago:20270103T114000
 DTEND;TZID=America/Chicago:20270103T124500
 SUMMARY:Bullock Texas State History Museum (free day)\, on the way home
@@ -754,6 +900,9 @@ DESCRIPTION:Exhibits are free all day on the first Sunday of the month. E
  at your packed sandwiches first. Park on the street\, where meters are fr
  ee on Sundays\; or use the museum garage for $15. Lucas leaves by 12:45 t
  o be home before teaching at 3. Lock bags out of sight in the cars. Safe 
- travels!\n\nWith: Dad\, Mom\, Samuel\, Hyrum\, Ben\, Lucas
+ travels!\n\nEveryone else's jobs:\n- Dad: Drive the second car\, then hom
+ e.\n- Mom: Hand out the sandwiches before you go in.\n- Lucas: Drive your
+  car. Leave by 12:45 to be home before teaching at 3.\n\nWith: Dad\, Mom\
+ , Samuel\, Hyrum\, Ben\, Lucas
 END:VEVENT
 END:VCALENDAR

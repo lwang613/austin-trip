@@ -3,6 +3,7 @@
 Static site in `docs/`, served by GitHub Pages from `main`.
 
 - Schedule: edit `plan.json` (one event per line), then run `python3 build.py`. It stops on clashes and rewrites `docs/data.json` and `docs/ics/*.ics`. Never edit those by hand.
+- Who does what: `"jobs": {"Dad": "Drive."}` on an event. Each person sees theirs first in their calendar and on the page. Anyone with a job must be in `who`.
 - Lucas's checklist: edit `docs/tasks.json`. Keep each `id` the same, since ticks are saved by id in his browser.
 - Page: `docs/index.html`, no build step. Preview with `python3 -m http.server -d docs`.
 - Commit and push to publish. Subscribed calendars pick up changes on their own.
