@@ -8,7 +8,7 @@ from datetime import date, datetime, timedelta
 
 PEOPLE = ["Dad", "Mom", "Thomas", "Joanna", "Samuel", "Hyrum", "Ben", "Lucas", "Yu Pei"]
 PRIVATE = "--private" in sys.argv
-CFG = json.load(open("private.json")) if PRIVATE else {"house": "The house", "A": "A", "E": "E"}
+CFG = json.load(open("private.json")) if PRIVATE else {"house": "The house", "A": "A", "E": "E", "VR": "Check in online before you go; Lucas sends the link."}
 STAMP = datetime.utcnow().strftime("%Y%m%dT%H%M%SZ")
 
 TZ = """BEGIN:VTIMEZONE
@@ -45,11 +45,11 @@ def load():
     events = json.load(open("plan.json"))
     for e in events:
         for k in ("title", "notes"):
-            e[k] = e[k].replace("{A}", CFG["A"]).replace("{E}", CFG["E"])
+            e[k] = e[k].replace("{A}", CFG["A"]).replace("{E}", CFG["E"]).replace("{VR}", CFG["VR"])
         for p, job in e.get("jobs", {}).items():
             if p not in e["who"]:
                 sys.exit(f'{e["date"]} {e["title"]}: {p} has a job but is not in "who"')
-            e["jobs"][p] = job.replace("{A}", CFG["A"]).replace("{E}", CFG["E"])
+            e["jobs"][p] = job.replace("{A}", CFG["A"]).replace("{E}", CFG["E"]).replace("{VR}", CFG["VR"])
         if e.pop("house", False):
             e["loc"] = CFG["house"]
     return events

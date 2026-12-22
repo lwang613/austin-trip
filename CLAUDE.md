@@ -9,7 +9,7 @@ Static site in `docs/`, served by GitHub Pages from `main`.
 - Commit and push to publish. Subscribed calendars pick up changes on their own.
 
 ## This repo is public
-Never commit the house address, entry details, Wi-Fi, the kids' names, or students' names. In `plan.json` write `{A}` and `{E}` for the kids and set `"house": true` for the location. Real values live in `private.json` (git-ignored); `python3 build.py --private` writes full calendars to `private/ics`.
+Never commit the house address, entry details, booking or check-in links (use `{VR}` for the Sandbox VR one), Wi-Fi, the kids' names, or students' names. In `plan.json` write `{A}` and `{E}` for the kids and set `"house": true` for the location. Real values live in `private.json` (git-ignored); `python3 build.py --private` writes full calendars to `private/ics`.
 
 ## Rules the plan must respect
 - Two 5-seat cars. Anything bigger needs an Uber.
