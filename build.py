@@ -8,7 +8,7 @@ from datetime import date, datetime, timedelta
 
 PEOPLE = ["Dad", "Mom", "Thomas", "Joanna", "Samuel", "Hyrum", "Ben", "Lucas", "Yu Pei"]
 PRIVATE = "--private" in sys.argv
-CFG = json.load(open("private.json")) if PRIVATE else {"house": "The house", "A": "A", "E": "E", "VR": "Check in online before you go; Lucas sends the link."}
+CFG = json.load(open("private.json")) if PRIVATE else {"house": "The house", "A": "A", "E": "E", "VR": "Check in online before you go; the link is in Samuel's inbox."}
 STAMP = datetime.utcnow().strftime("%Y%m%dT%H%M%SZ")
 
 TZ = """BEGIN:VTIMEZONE

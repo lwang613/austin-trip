@@ -25,7 +25,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a8dd914927bd9fd67264b76c155d365b@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261223T150000
 DTEND;TZID=America/Chicago:20261223T164500
 SUMMARY:Drive in\, arrive and settle in (text the group your ETA)
@@ -38,7 +38,7 @@ DESCRIPTION:YOUR JOB: Drive.\n\nAim to be here by 4:45\; dinner is at 5:0
 END:VEVENT
 BEGIN:VEVENT
 UID:d75b93c6c5697ccebd1d9fe5b9b745bc@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261223T170000
 DTEND;TZID=America/Chicago:20261223T172500
 SUMMARY:Dinner at home: Din Ho Beijing duck + BBQ
@@ -51,29 +51,8 @@ DESCRIPTION:Lucas's class starts at 5:30\, so eat right at 5:00.\n\nEvery
  , Yu Pei
 END:VEVENT
 BEGIN:VEVENT
-UID:21c22a726976c8aa7711f82b46542369@austin-trip
-DTSTAMP:20261222T032808Z
-DTSTART;TZID=America/Chicago:20261223T180500
-DTEND;TZID=America/Chicago:20261223T191500
-SUMMARY:Costco run (the big stock-up)
-LOCATION:Costco\, 10401 Research Blvd\, Austin\, TX 78759
-DESCRIPTION:YOUR JOB: Drive and pay. Choose the main dish for Christmas d
- inner with Samuel.\n\nLeave at 5:50\, after dinner\; home by 7:30. The fu
- ll shopping list is on the trip page. Dad and Samuel are cooking Christma
- s dinner\, so pick out everything for it now. Also get an easy backup for
-  Christmas Eve dinner\, like rotisserie chicken or a ready-to-bake lasagn
- a. Costco is closed Dec 25 and Jan 1.\n\nEveryone else's jobs:\n- Mom: Ge
- t the everyday food: rotisserie chickens\; bread\, deli meat\, cheese\, p
- eanut butter\; eggs\, milk\, yogurt\; fruit\; cucumbers\, tomatoes\, sala
- d kits\; chicken thighs\, rice\, frozen broccoli\, frozen dumplings\; jui
- ce\, sparkling water\; kids' snacks\; diapers and wipes\; paper plates\, 
- cups\, napkins\; zip bags\, foil.\n- Samuel: Get everything for the Chris
- tmas dinner dishes you're cooking. Load and unload the car.\n\nWith: Mom\
- , Samuel
-END:VEVENT
-BEGIN:VEVENT
 UID:78d045d4897c54b1a15950a752c18e26@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261223T200000
 DTEND;TZID=America/Chicago:20261223T220000
 SUMMARY:Board game night
@@ -85,23 +64,28 @@ DESCRIPTION:Kids in bed by 7:30. Quiet hours start at 10 pm.\n\nEveryone
  ei
 END:VEVENT
 BEGIN:VEVENT
-UID:ee2aafa5fc95cd1156102b157d5ecbcd@austin-trip
-DTSTAMP:20261222T032808Z
-DTSTART;TZID=America/Chicago:20261224T111000
-DTEND;TZID=America/Chicago:20261224T121000
-SUMMARY:Kite flying + playground: Mueller Lake Park
-LOCATION:Mueller Lake Park\, 4550 Mueller Blvd\, Austin\, TX 78723
-DESCRIPTION:YOUR JOB: Drive Mom\, Thomas\, Joanna and the baby.\n\nLeave 
- the house at 10:45. Bring the kite. Big lawn plus a playground by the lak
- e. Ride: two cars\, plus an Uber for Samuel and Hyrum.\n\nEveryone else's
-  jobs:\n- Joanna: Pack the baby's bag.\n- Samuel: Take the Uber with Hyru
- m.\n- Hyrum: Bring the kite.\n- Ben: Help A on the playground.\n- Lucas: 
- Drive Yu Pei\, A\, E and Ben.\n- Yu Pei: Pack snacks and the diaper bag.\
- n\nWith: Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas\, Yu Pei
+UID:fdf3c64b65c33d2501699e4062619974@austin-trip
+DTSTAMP:20261224T152255Z
+DTSTART;TZID=America/Chicago:20261224T100000
+DTEND;TZID=America/Chicago:20261224T112000
+SUMMARY:Costco run (the big stock-up)
+LOCATION:Costco\, 10401 Research Blvd\, Austin\, TX 78759
+DESCRIPTION:YOUR JOB: Take the baby's seat out\, then drive. Pay. Choose 
+ the main dish for Christmas dinner with Samuel.\n\nThey open at 10 and cl
+ ose at 5 today. Leave at 9:45\; home by 11:40. The full shopping list is 
+ on the trip page. Get everything for Christmas dinner now: Costco is clos
+ ed Dec 25 and Jan 1.\n\nEveryone else's jobs:\n- Mom: Get the everyday fo
+ od: rotisserie chickens\; bread\, deli meat\, cheese\, peanut butter\; eg
+ gs\, milk\, yogurt\; fruit\; cucumbers\, tomatoes\, salad kits\; chicken 
+ thighs\, rice\, frozen broccoli\, frozen dumplings\; juice\, sparkling wa
+ ter\; kids' snacks\; diapers and wipes\; paper plates\, cups\, napkins\; 
+ zip bags\, foil.\n- Samuel: Get everything for the Christmas dinner dishe
+ s you're cooking.\n- Hyrum: Load and unload the car.\n- Ben: Help load an
+ d unload.\n\nWith: Mom\, Samuel\, Hyrum\, Ben
 END:VEVENT
 BEGIN:VEVENT
 UID:b46414cdceff25614dafd47f2447a63c@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261224T131000
 DTEND;TZID=America/Chicago:20261224T140000
 SUMMARY:Lunch at home: leftovers + boba
@@ -114,7 +98,7 @@ DESCRIPTION:Din Ho leftovers and Costco food.\n\nEveryone else's jobs:\n-
 END:VEVENT
 BEGIN:VEVENT
 UID:c0e08d455920cbfdac92c959387f120f@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261224T140000
 DTEND;TZID=America/Chicago:20261224T160000
 SUMMARY:Afternoon naps (E + Thomas & Joanna's little one)\; free time for
@@ -126,7 +110,7 @@ DESCRIPTION:Everyone else's jobs:\n- Joanna: Put the baby down.\n- Lucas:
 END:VEVENT
 BEGIN:VEVENT
 UID:314287bd980ee200a17f8fa83668facd@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261224T170000
 DTEND;TZID=America/Chicago:20261224T181000
 SUMMARY:Christmas Eve dinner at home: Nigerian feast
@@ -141,7 +125,7 @@ DESCRIPTION:YOUR JOB: Dishes.\n\nJollof rice\, fried rice\, chicken\, fis
 END:VEVENT
 BEGIN:VEVENT
 UID:89e6c0e36c6d1ae8ff7328160a9aeb18@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261224T184000
 DTEND;TZID=America/Chicago:20261224T192500
 SUMMARY:Holiday lights walk: 37th Street
@@ -155,7 +139,7 @@ DESCRIPTION:YOUR JOB: Drive Mom\, Thomas\, Joanna and the baby.\n\nFree n
 END:VEVENT
 BEGIN:VEVENT
 UID:dcb904174f426c3526222637aa744d23@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261224T200000
 DTEND;TZID=America/Chicago:20261224T220000
 SUMMARY:Christmas Eve game night + gift wrapping
@@ -166,7 +150,7 @@ DESCRIPTION:Everyone else's jobs:\n- Mom: Run the wrapping table.\n- Joan
 END:VEVENT
 BEGIN:VEVENT
 UID:37e65be48f91048a6fcb4520658fd9b7@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261225T073000
 DTEND;TZID=America/Chicago:20261225T085500
 SUMMARY:Christmas morning: gifts + breakfast
@@ -178,7 +162,7 @@ DESCRIPTION:YOUR JOB: Help with breakfast.\n\nEveryone else's jobs:\n- Mo
 END:VEVENT
 BEGIN:VEVENT
 UID:8dd508e401e22a379c173fa2ee713fdd@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261225T121500
 DTEND;TZID=America/Chicago:20261225T130000
 SUMMARY:Light lunch at home
@@ -189,7 +173,7 @@ DESCRIPTION:Everyone else's jobs:\n- Joanna: Help with lunch.\n- Lucas: D
 END:VEVENT
 BEGIN:VEVENT
 UID:440b2fd1eeb5ac7cce5c36addeef8afa@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261225T153000
 DTEND;TZID=America/Chicago:20261225T173000
 SUMMARY:Cook Christmas dinner
@@ -199,7 +183,7 @@ DESCRIPTION:YOUR JOB: Cook the main dish.\n\nEveryone else's jobs:\n- Mom
 END:VEVENT
 BEGIN:VEVENT
 UID:aad24bd555edd3c9ce24630a03556d5d@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261225T173000
 DTEND;TZID=America/Chicago:20261225T190000
 SUMMARY:Christmas dinner at home
@@ -211,19 +195,20 @@ DESCRIPTION:Everyone else's jobs:\n- Thomas: Dishes with Lucas (the cooks
 END:VEVENT
 BEGIN:VEVENT
 UID:3d54ef2b134c780b4b0995842e5f7695@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261225T193000
 DTEND;TZID=America/Chicago:20261225T220000
 SUMMARY:Christmas movie + board games
 LOCATION:The house
 DESCRIPTION:Everyone else's jobs:\n- Joanna: Put the baby to bed.\n- Luca
  s: Move A and E's car seats into the second car\, next to the baby's\, fo
- r Thinkery.\n- Yu Pei: Put A and E to bed.\n\nWith: Mom\, Thomas\, Joanna
- \, Samuel\, Hyrum\, Ben\, Lucas\, Yu Pei
+ r Thinkery. Forward the Thinkery tickets to Yu Pei\, Joanna and Thomas (t
+ hey arrive 24 hours ahead).\n- Yu Pei: Put A and E to bed.\n\nWith: Mom\,
+  Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
 UID:d5848e3d0cd08df189bc69becbad81af@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261226T103000
 DTEND;TZID=America/Chicago:20261226T123000
 SUMMARY:The Domain + Domain Northside: post-Christmas shopping
@@ -237,7 +222,7 @@ DESCRIPTION:YOUR JOB: Take all three car seats out\, then drive the secon
 END:VEVENT
 BEGIN:VEVENT
 UID:22bf7c09267691b704d36aefa898b371@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261226T130000
 DTEND;TZID=America/Chicago:20261226T134500
 SUMMARY:Lunch at home
@@ -250,21 +235,19 @@ DESCRIPTION:Christmas leftovers. Save a plate for Lucas\; he finishes tea
 END:VEVENT
 BEGIN:VEVENT
 UID:f9e2126e6c3fb169b26515eda1254456@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261226T140000
 DTEND;TZID=America/Chicago:20261226T163000
 SUMMARY:Kid duty: naps\, then playtime (all 3 little ones)
 LOCATION:The house
-DESCRIPTION:YOUR JOB: Put E down for the nap.\n\nNaps 2:00-3:45 for E and
-  Thomas & Joanna's little one. The ladies are out until about 7:45.\n\nEv
- eryone else's jobs:\n- Thomas: In charge of your little one: nap\, then s
- nack.\n- Samuel: Play with A during naps. Leave at 5:10 for Loro.\n- Hyru
- m: Play with A during naps. Leave at 5:10 for Loro.\n- Ben: Play with A d
- uring naps.\n\nWith: Thomas\, Samuel\, Hyrum\, Ben
+DESCRIPTION:YOUR JOB: Put E down for the nap\, then quiet play with A.\n\
+ nNaps 2:00-3:45 for E and Thomas & Joanna's little one. The ladies are ou
+ t until about 7:45.\n\nEveryone else's jobs:\n- Thomas: In charge of your
+  little one: nap\, then snack.\n\nWith: Thomas
 END:VEVENT
 BEGIN:VEVENT
 UID:6588a6acd8932aebfcee562ec117df5e@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261226T180000
 DTEND;TZID=America/Chicago:20261226T184500
 SUMMARY:Dinner at home: Loro takeout (guys + kids)
@@ -275,7 +258,7 @@ DESCRIPTION:YOUR JOB: Dishes.\n\nEveryone else's jobs:\n- Thomas: Feed th
 END:VEVENT
 BEGIN:VEVENT
 UID:a778d815ecb245bd1dd6bcd7a838c4b3@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261226T184500
 DTEND;TZID=America/Chicago:20261226T200000
 SUMMARY:Kid duty: bath + bedtime (all 3 little ones)
@@ -286,7 +269,7 @@ DESCRIPTION:YOUR JOB: Help wherever needed.\n\nEveryone else's jobs:\n- T
 END:VEVENT
 BEGIN:VEVENT
 UID:918e99c5bd1f3689b2b14950d4cc10cc@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261226T201500
 DTEND;TZID=America/Chicago:20261226T220000
 SUMMARY:Board games
@@ -297,7 +280,7 @@ DESCRIPTION:Everyone else's jobs:\n- Lucas: Put the car seats back for ch
 END:VEVENT
 BEGIN:VEVENT
 UID:a33a838cdd8bbc653264d75243a3b9fa@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261227T073000
 DTEND;TZID=America/Chicago:20261227T082000
 SUMMARY:Breakfast at home
@@ -308,7 +291,7 @@ DESCRIPTION:Everyone else's jobs:\n- Mom: Make breakfast.\n- Samuel: Dish
 END:VEVENT
 BEGIN:VEVENT
 UID:c5fb67e5d312bcbc7a88a4a922aa111f@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261227T101500
 DTEND;TZID=America/Chicago:20261227T123000
 SUMMARY:Church: Barton Creek Ward
@@ -325,7 +308,7 @@ DESCRIPTION:YOUR JOB: Drive Mom\, Thomas\, Joanna and the baby.\n\nLeave
 END:VEVENT
 BEGIN:VEVENT
 UID:a569be45c74bfc79733b4341982257c2@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261227T131500
 DTEND;TZID=America/Chicago:20261227T134500
 SUMMARY:Lunch at home
@@ -337,7 +320,7 @@ DESCRIPTION:Make it from the Costco run.\n\nEveryone else's jobs:\n- Joan
 END:VEVENT
 BEGIN:VEVENT
 UID:300a501dd2d3e00d3e8aa531013183bf@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261227T134500
 DTEND;TZID=America/Chicago:20261227T154500
 SUMMARY:Afternoon naps (E + Thomas & Joanna's little one)\; free time for
@@ -349,7 +332,7 @@ DESCRIPTION:Everyone else's jobs:\n- Joanna: Put the baby down.\n- Samuel
 END:VEVENT
 BEGIN:VEVENT
 UID:533798dac9f4e0339aa510a263bc5bf4@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261227T160000
 DTEND;TZID=America/Chicago:20261227T173000
 SUMMARY:Cook dinner
@@ -359,7 +342,7 @@ DESCRIPTION:YOUR JOB: Cook.\n\nEveryone else's jobs:\n- Mom: Cook.\n\nWit
 END:VEVENT
 BEGIN:VEVENT
 UID:cd5db8260a80bc0a873f11d390adcb87@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261227T173000
 DTEND;TZID=America/Chicago:20261227T181000
 SUMMARY:Dinner at home (save a plate for Lucas)
@@ -370,7 +353,7 @@ DESCRIPTION:Everyone else's jobs:\n- Mom: Save a plate for Lucas.\n- Samu
 END:VEVENT
 BEGIN:VEVENT
 UID:474f52062a0f62ab927b063a5d2575dd@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261227T201500
 DTEND;TZID=America/Chicago:20261227T220000
 SUMMARY:Board games (everyone)
@@ -380,7 +363,7 @@ DESCRIPTION:With: Mom\, Thomas\, Joanna\, Samuel\, Hyrum\, Ben\, Lucas\,
 END:VEVENT
 BEGIN:VEVENT
 UID:3fb949b0445d463d933172b228e98d5d@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261228T094500
 DTEND;TZID=America/Chicago:20261228T111500
 SUMMARY:Texas Capitol: free guided tour + grounds
@@ -396,7 +379,7 @@ DESCRIPTION:YOUR JOB: Take the baby's seat out\, then drive Mom\, Samuel\
 END:VEVENT
 BEGIN:VEVENT
 UID:e5ff1567c938c65043112c2971fd889c@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261228T120000
 DTEND;TZID=America/Chicago:20261228T124500
 SUMMARY:Lunch at home: La Montaña tacos
@@ -407,7 +390,7 @@ DESCRIPTION:Everyone else's jobs:\n- Mom: Set out the food.\n- Joanna: Cl
 END:VEVENT
 BEGIN:VEVENT
 UID:71e660d17040feb78d0366ebc4d57073@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261228T131000
 DTEND;TZID=America/Chicago:20261228T145000
 SUMMARY:Guys' outing: laser tag at Pinballz
@@ -424,7 +407,7 @@ DESCRIPTION:YOUR JOB: Drive Samuel\, Hyrum and Ben there and home.\n\nLea
 END:VEVENT
 BEGIN:VEVENT
 UID:f3f477f5b7bd8ca6dc5cbd18649a8b25@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261228T184500
 DTEND;TZID=America/Chicago:20261228T193000
 SUMMARY:Dinner at home
@@ -436,7 +419,7 @@ DESCRIPTION:YOUR JOB: Cook with Mom.\n\nEveryone else's jobs:\n- Mom: Coo
 END:VEVENT
 BEGIN:VEVENT
 UID:57c4907a7cfc080b2bcdd3cdb2d12f24@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261228T200000
 DTEND;TZID=America/Chicago:20261228T220000
 SUMMARY:Board games
@@ -447,7 +430,7 @@ DESCRIPTION:Everyone else's jobs:\n- Joanna: Put the baby to bed first.\n
 END:VEVENT
 BEGIN:VEVENT
 UID:d8230c34b731aed716fd971b96733dc6@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261229T064500
 DTEND;TZID=America/Chicago:20261229T072000
 SUMMARY:Early breakfast at home
@@ -458,7 +441,7 @@ DESCRIPTION:YOUR JOB: Make a quick breakfast.\n\nEveryone else's jobs:\n-
 END:VEVENT
 BEGIN:VEVENT
 UID:117d333474d110bb546b62e13f37e080@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261229T075000
 DTEND;TZID=America/Chicago:20261229T084500
 SUMMARY:Early hike: Mount Bonnell (about 100 stone steps\, lake view)
@@ -474,7 +457,7 @@ DESCRIPTION:YOUR JOB: Put the baby's seat back in\, then drive Mom\, Thom
 END:VEVENT
 BEGIN:VEVENT
 UID:4012e32e5837e4079adc3edcd6a4dfd6@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261229T085500
 DTEND;TZID=America/Chicago:20261229T092000
 SUMMARY:Peacocks + garden trails: Mayfield Park
@@ -487,7 +470,7 @@ DESCRIPTION:Free\; open 5 am-10 pm. Don't feed the peacocks. Head home at
 END:VEVENT
 BEGIN:VEVENT
 UID:e17922fc9a43756430aee4288252c123@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261229T094500
 DTEND;TZID=America/Chicago:20261229T113000
 SUMMARY:Slow morning at the house
@@ -498,7 +481,7 @@ DESCRIPTION:YOUR JOB: Rest up\; you have the kids at 11:40.\n\nEveryone e
 END:VEVENT
 BEGIN:VEVENT
 UID:39bd79e7c44b965df32b7d0c82534f36@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261229T114000
 DTEND;TZID=America/Chicago:20261229T154500
 SUMMARY:Kid duty: lunch + naps (all 3 little ones)
@@ -509,7 +492,7 @@ DESCRIPTION:YOUR JOB: In charge of all three: lunch at noon\, E and the b
 END:VEVENT
 BEGIN:VEVENT
 UID:81a9afa7edd333250d3d29c65b1c8015@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261229T173000
 DTEND;TZID=America/Chicago:20261229T183000
 SUMMARY:Dinner at home (early\, before Lucas's lecture)
@@ -521,7 +504,7 @@ DESCRIPTION:Everyone else's jobs:\n- Mom: Cook.\n- Thomas: Dishes.\n- Joa
 END:VEVENT
 BEGIN:VEVENT
 UID:9270cb514a9afe2b89dc6615144adbdd@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261229T193000
 DTEND;TZID=America/Chicago:20261229T213000
 SUMMARY:Board games
@@ -533,7 +516,7 @@ DESCRIPTION:Last night with Thomas and Joanna.\n\nEveryone else's jobs:\n
 END:VEVENT
 BEGIN:VEVENT
 UID:79e89276c3e28287202756e28541c96a@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261230T100000
 DTEND;TZID=America/Chicago:20261230T120000
 SUMMARY:Dino dig + live animals: Austin Nature & Science Center\, with A 
@@ -550,7 +533,7 @@ DESCRIPTION:YOUR JOB: Drive the second car. In charge of A.\n\nLeave at 9
 END:VEVENT
 BEGIN:VEVENT
 UID:6933242ec40d81f1279b2162bcd54331@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261230T124500
 DTEND;TZID=America/Chicago:20261230T133000
 SUMMARY:Lunch at home
@@ -561,7 +544,7 @@ DESCRIPTION:Everyone else's jobs:\n- Mom: Help set out lunch.\n- Samuel:
 END:VEVENT
 BEGIN:VEVENT
 UID:163a2d02e7f38fa62479a32d4f893b42@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261230T151500
 DTEND;TZID=America/Chicago:20261230T160500
 SUMMARY:Grocery run for New Year's Eve dumpling night
@@ -574,7 +557,7 @@ DESCRIPTION:YOUR JOB: Drive.\n\nLeave at 3:00\; home by 4:25\, before the
 END:VEVENT
 BEGIN:VEVENT
 UID:b86db91c22c37344aa0a562e16941459@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261230T170000
 DTEND;TZID=America/Chicago:20261230T184500
 SUMMARY:Kid-free dinner: Titaya's Thai
@@ -588,7 +571,7 @@ DESCRIPTION:YOUR JOB: Drive.\n\nLeave at 4:35. Walk-in only\, no reservat
 END:VEVENT
 BEGIN:VEVENT
 UID:5714dc77b68d3bc508d22fde7383d6a3@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261231T100500
 DTEND;TZID=America/Chicago:20261231T115500
 SUMMARY:Easy creek hike: Bull Creek District Park
@@ -602,7 +585,7 @@ DESCRIPTION:YOUR JOB: Drive Mom\, Samuel\, Hyrum and Ben.\n\nLeave at 9:4
 END:VEVENT
 BEGIN:VEVENT
 UID:7d36036c4c4c2a99d8dac6b6d49beeb4@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261231T123000
 DTEND;TZID=America/Chicago:20261231T131500
 SUMMARY:Lunch at home
@@ -613,7 +596,7 @@ DESCRIPTION:Everyone else's jobs:\n- Hyrum: Dishes.\n- Ben: Set the table
 END:VEVENT
 BEGIN:VEVENT
 UID:a46d0086eb6215b06571fb03a216c50d@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261231T133000
 DTEND;TZID=America/Chicago:20261231T153000
 SUMMARY:Afternoon nap (E)\; free time for everyone else
@@ -625,7 +608,7 @@ DESCRIPTION:Everyone else's jobs:\n- Mom: Start the dumpling filling.\n-
 END:VEVENT
 BEGIN:VEVENT
 UID:bc10d331d1cc7f0e2f01de9a8e167406@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261231T160000
 DTEND;TZID=America/Chicago:20261231T173000
 SUMMARY:Dumpling-making party (everyone folds)
@@ -638,7 +621,7 @@ DESCRIPTION:YOUR JOB: Lead: boiling and pan-frying.\n\nDad and Mom lead.\
 END:VEVENT
 BEGIN:VEVENT
 UID:d560db10e221b6e9878adfba92af2894@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261231T173000
 DTEND;TZID=America/Chicago:20261231T183000
 SUMMARY:New Year's Eve dinner: dumplings + long noodles
@@ -648,7 +631,7 @@ DESCRIPTION:Everyone else's jobs:\n- Hyrum: Dishes.\n- Ben: Set the table
 END:VEVENT
 BEGIN:VEVENT
 UID:ab6d2e04a9e32fa78eb1a031a87fa6d1@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261231T184500
 DTEND;TZID=America/Chicago:20261231T191500
 SUMMARY:Kids' New Year countdown + balloon drop
@@ -661,7 +644,7 @@ DESCRIPTION:An early countdown for the little ones before bedtime.\n\nEve
 END:VEVENT
 BEGIN:VEVENT
 UID:2777e98dbcbee200176ec1b86a054c62@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20261231T200000
 DTEND;TZID=America/Chicago:20270101T001500
 SUMMARY:Board game marathon + midnight countdown
@@ -673,7 +656,7 @@ DESCRIPTION:Quiet hours start at 10 pm\, so stay indoors.\n\nEveryone els
 END:VEVENT
 BEGIN:VEVENT
 UID:476818c7ff80f4bfbea7b9fc246f6b04@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20270101T122000
 DTEND;TZID=America/Chicago:20270101T130500
 SUMMARY:New Year's lunch: Franklin Barbecue feast
@@ -685,7 +668,7 @@ DESCRIPTION:YOUR JOB: Set out the food.\n\nEveryone else's jobs:\n- Mom:
 END:VEVENT
 BEGIN:VEVENT
 UID:5880c402667c766ac32ff78d3d74a32f@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20270101T130500
 DTEND;TZID=America/Chicago:20270101T152500
 SUMMARY:Afternoon nap (E)\; free time for everyone else
@@ -695,7 +678,7 @@ DESCRIPTION:Everyone else's jobs:\n- Samuel: Quiet play with A.\n- Yu Pei
 END:VEVENT
 BEGIN:VEVENT
 UID:bb7aabd9317f2957423d5bef2ed70e10@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20270101T160000
 DTEND;TZID=America/Chicago:20270101T174500
 SUMMARY:Kite flying: Zilker Park
@@ -708,7 +691,7 @@ DESCRIPTION:YOUR JOB: Drive Mom\, Samuel\, Hyrum and Ben.\n\nLeave at 3:3
 END:VEVENT
 BEGIN:VEVENT
 UID:c429a81c4da50ff887f40d51bd476ae1@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20270101T174500
 DTEND;TZID=America/Chicago:20270101T183000
 SUMMARY:Zilker Holiday Tree lights (last night lit)
@@ -720,7 +703,7 @@ DESCRIPTION:Lights come on at dusk. Kids love spinning under the tree.\n\
 END:VEVENT
 BEGIN:VEVENT
 UID:81407d3aced7e93f1e639cc30a4e999d@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20270101T191500
 DTEND;TZID=America/Chicago:20270101T200000
 SUMMARY:Dinner at home: Franklin leftovers
@@ -731,7 +714,7 @@ DESCRIPTION:Everyone else's jobs:\n- Mom: Heat the Franklin leftovers.\n-
 END:VEVENT
 BEGIN:VEVENT
 UID:4a06b4107de436db4ac240d3aee068ba@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20270101T200000
 DTEND;TZID=America/Chicago:20270101T220000
 SUMMARY:Board games
@@ -740,7 +723,7 @@ DESCRIPTION:With: Mom\, Samuel\, Hyrum\, Ben\, Lucas\, Yu Pei
 END:VEVENT
 BEGIN:VEVENT
 UID:09482452fd606aa563e5aceea75c69a3@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20270102T093000
 DTEND;TZID=America/Chicago:20270102T110000
 SUMMARY:Explore Austin's parks: Pease Park
@@ -756,7 +739,7 @@ DESCRIPTION:YOUR JOB: Drive Mom\, Samuel\, Hyrum and Ben.\n\nLeave at 9:0
 END:VEVENT
 BEGIN:VEVENT
 UID:eeb21bfba8738fe98aa25ae2df510b24@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20270102T124500
 DTEND;TZID=America/Chicago:20270102T133000
 SUMMARY:Lunch at home
@@ -767,7 +750,7 @@ DESCRIPTION:Use up the leftovers.\n\nEveryone else's jobs:\n- Mom: Set ou
 END:VEVENT
 BEGIN:VEVENT
 UID:54dc46c2ab2f33caa821704ef3ef20dd@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20270102T133000
 DTEND;TZID=America/Chicago:20270102T154500
 SUMMARY:Afternoon naps + packing
@@ -780,7 +763,7 @@ DESCRIPTION:YOUR JOB: Pack.\n\nEveryone else's jobs:\n- Mom: Pack up the
 END:VEVENT
 BEGIN:VEVENT
 UID:161a1ae764c0d3db97ccaff647374527@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20270102T161500
 DTEND;TZID=America/Chicago:20270102T180000
 SUMMARY:Farewell dinner: Old Alley Hot Pot
@@ -795,7 +778,7 @@ DESCRIPTION:YOUR JOB: Drive Mom\, Samuel\, Hyrum and Ben.\n\nLeave at 4:0
 END:VEVENT
 BEGIN:VEVENT
 UID:1fbf05e63c0ba765735e87bfc087249c@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20270102T190000
 DTEND;TZID=America/Chicago:20270102T220000
 SUMMARY:Last board game night + pack
@@ -808,7 +791,7 @@ DESCRIPTION:YOUR JOB: Load what you can into the second car.\n\nEveryone
 END:VEVENT
 BEGIN:VEVENT
 UID:b59dada40431dafcddb548f9682361a3@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20270103T064500
 DTEND;TZID=America/Chicago:20270103T075500
 SUMMARY:Breakfast\, pack\, tidy up
@@ -823,7 +806,7 @@ DESCRIPTION:YOUR JOB: Run the dishwasher.\n\nPack the night before\, sand
 END:VEVENT
 BEGIN:VEVENT
 UID:c0c46a86ef5e4d1be8370051d77e2b1d@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20270103T075500
 DTEND;TZID=America/Chicago:20270103T081000
 SUMMARY:Check out
@@ -835,7 +818,7 @@ DESCRIPTION:YOUR JOB: Check the fridge.\n\nEverything in the cars\; you d
 END:VEVENT
 BEGIN:VEVENT
 UID:c51b100f2f248d2a4dc883a93fd5ebae@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20270103T085000
 DTEND;TZID=America/Chicago:20270103T110000
 SUMMARY:Church: Lake Travis Ward
@@ -850,7 +833,7 @@ DESCRIPTION:YOUR JOB: Drive Mom\, Samuel\, Hyrum and Ben.\n\nLeave at 8:1
 END:VEVENT
 BEGIN:VEVENT
 UID:0c85aea912e0b0ec8d30eb8fef6f0a6a@austin-trip
-DTSTAMP:20261222T032808Z
+DTSTAMP:20261224T152255Z
 DTSTART;TZID=America/Chicago:20270103T114000
 DTEND;TZID=America/Chicago:20270103T124500
 SUMMARY:Bullock Texas State History Museum (free day)\, on the way home

@@ -220,25 +220,6 @@
 },
 {
 "date": "2026-12-23",
-"start": "18:05",
-"end": "19:15",
-"title": "Costco run (the big stock-up)",
-"who": [
-"Dad",
-"Mom",
-"Samuel"
-],
-"cat": "errand",
-"loc": "Costco, 10401 Research Blvd, Austin, TX 78759",
-"notes": "Leave at 5:50, after dinner; home by 7:30. The full shopping list is on the trip page. Dad and Samuel are cooking Christmas dinner, so pick out everything for it now. Also get an easy backup for Christmas Eve dinner, like rotisserie chicken or a ready-to-bake lasagna. Costco is closed Dec 25 and Jan 1.",
-"jobs": {
-"Dad": "Drive and pay. Choose the main dish for Christmas dinner with Samuel.",
-"Mom": "Get the everyday food: rotisserie chickens; bread, deli meat, cheese, peanut butter; eggs, milk, yogurt; fruit; cucumbers, tomatoes, salad kits; chicken thighs, rice, frozen broccoli, frozen dumplings; juice, sparkling water; kids' snacks; diapers and wipes; paper plates, cups, napkins; zip bags, foil.",
-"Samuel": "Get everything for the Christmas dinner dishes you're cooking. Load and unload the car."
-}
-},
-{
-"date": "2026-12-23",
 "start": "20:00",
 "end": "22:00",
 "title": "Board game night",
@@ -270,18 +251,13 @@
 "who": [
 "Thomas",
 "Samuel",
-"Hyrum",
-"Lucas",
-"Ben"
+"Lucas"
 ],
 "cat": "gym",
 "loc": "Gold's Gym Austin Burnet, 7301 Burnet Rd #300A, Austin, TX 78757",
-"notes": "Leave at 6:40 in both cars. Afterward Lucas and Thomas go study, and the others drive the second car home. Guests may need passes. Ben stays with an adult and needs a parent's waiver.",
+"notes": "Leave at 6:40.",
 "jobs": {
-"Lucas": "Drive Thomas in your car, then go on to study.",
-"Samuel": "Drive Hyrum and Ben there and home in the second car.",
-"Ben": "Bring your signed waiver. Stay with Samuel or Hyrum.",
-"Hyrum": "Keep an eye on Ben."
+"Lucas": "Drive."
 }
 },
 {
@@ -303,14 +279,12 @@
 "end": "10:40",
 "title": "Kid duty + breakfast",
 "who": [
-"Mom",
 "Yu Pei"
 ],
 "cat": "kids",
 "loc": "The house",
 "notes": "",
 "jobs": {
-"Mom": "Make breakfast.",
 "Yu Pei": "Feed and dress A and E."
 }
 },
@@ -331,6 +305,29 @@
 },
 {
 "date": "2026-12-24",
+"start": "10:00",
+"end": "11:20",
+"title": "Costco run (the big stock-up)",
+"who": [
+"Dad",
+"Mom",
+"Samuel",
+"Hyrum",
+"Ben"
+],
+"cat": "errand",
+"loc": "Costco, 10401 Research Blvd, Austin, TX 78759",
+"notes": "They open at 10 and close at 5 today. Leave at 9:45; home by 11:40. The full shopping list is on the trip page. Get everything for Christmas dinner now: Costco is closed Dec 25 and Jan 1.",
+"jobs": {
+"Dad": "Take the baby's seat out, then drive. Pay. Choose the main dish for Christmas dinner with Samuel.",
+"Mom": "Get the everyday food: rotisserie chickens; bread, deli meat, cheese, peanut butter; eggs, milk, yogurt; fruit; cucumbers, tomatoes, salad kits; chicken thighs, rice, frozen broccoli, frozen dumplings; juice, sparkling water; kids' snacks; diapers and wipes; paper plates, cups, napkins; zip bags, foil.",
+"Hyrum": "Load and unload the car.",
+"Ben": "Help load and unload.",
+"Samuel": "Get everything for the Christmas dinner dishes you're cooking."
+}
+},
+{
+"date": "2026-12-24",
 "start": "10:15",
 "end": "10:25",
 "title": "Order the Chicha San Chen boba",
@@ -343,35 +340,6 @@
 },
 {
 "date": "2026-12-24",
-"start": "11:10",
-"end": "12:10",
-"title": "Kite flying + playground: Mueller Lake Park",
-"who": [
-"Dad",
-"Mom",
-"Thomas",
-"Joanna",
-"Samuel",
-"Hyrum",
-"Ben",
-"Lucas",
-"Yu Pei"
-],
-"cat": "outdoors",
-"loc": "Mueller Lake Park, 4550 Mueller Blvd, Austin, TX 78723",
-"notes": "Leave the house at 10:45. Bring the kite. Big lawn plus a playground by the lake. Ride: two cars, plus an Uber for Samuel and Hyrum.",
-"jobs": {
-"Lucas": "Drive Yu Pei, A, E and Ben.",
-"Dad": "Drive Mom, Thomas, Joanna and the baby.",
-"Samuel": "Take the Uber with Hyrum.",
-"Hyrum": "Bring the kite.",
-"Yu Pei": "Pack snacks and the diaper bag.",
-"Joanna": "Pack the baby's bag.",
-"Ben": "Help A on the playground."
-}
-},
-{
-"date": "2026-12-24",
 "start": "12:25",
 "end": "12:40",
 "title": "Pick up boba: Chicha San Chen",
@@ -381,7 +349,7 @@
 ],
 "cat": "errand",
 "loc": "Chicha San Chen, 6501 Airport Blvd #100, Austin, TX 78752",
-"notes": "Uber straight from the park at 12:10. Lucas orders ahead for 12:25. Uber home by 1:05. The 8 drinks: 3 Sparkling Orange with Konjac (comes as is); 1 Taro Milk Tea: green tea base, light sugar, less ice (taro balls included); 1 Fruit Gathering: light sugar, less ice, coconut jelly; 1 Fruit Gathering: light sugar, less ice, golden tea jelly; 1 High Mountain Pouchong with Orange: light sugar, less ice, konjac; 1 High Mountain Pouchong with Passion Fruit: light sugar, less ice, coconut jelly.",
+"notes": "Uber from the house at 12:05. Lucas orders ahead for 12:25. Uber home by 1:05. The 8 drinks: 3 Sparkling Orange with Konjac (comes as is); 1 Taro Milk Tea: green tea base, light sugar, less ice (taro balls included); 1 Fruit Gathering: light sugar, less ice, coconut jelly; 1 Fruit Gathering: light sugar, less ice, golden tea jelly; 1 High Mountain Pouchong with Orange: light sugar, less ice, konjac; 1 High Mountain Pouchong with Passion Fruit: light sugar, less ice, coconut jelly.",
 "jobs": {
 "Samuel": "Book the Ubers. Check all 8 drinks against the list.",
 "Hyrum": "Carry the drinks; ask for carriers and 8 straws."
@@ -451,7 +419,7 @@
 ],
 "cat": "errand",
 "loc": "Kitchen 234, 510 E Anderson Ln, Austin, TX 78752",
-"notes": "Leave at 4:00 in the second car. Lucas orders ahead for 4:15. Check the order before leaving. Home by 4:55.",
+"notes": "Leave at 4:00 in the second car. Already ordered, under Lucas, for 4:15. Phone: (832) 970-0631. Check the order before leaving. Home by 4:55.",
 "jobs": {
 "Samuel": "Drive the second car.",
 "Hyrum": "Check the order (it's under Lucas) and carry."
@@ -726,7 +694,7 @@
 "loc": "The house",
 "notes": "",
 "jobs": {
-"Lucas": "Move A and E's car seats into the second car, next to the baby's, for Thinkery.",
+"Lucas": "Move A and E's car seats into the second car, next to the baby's, for Thinkery. Forward the Thinkery tickets to Yu Pei, Joanna and Thomas (they arrive 24 hours ahead).",
 "Yu Pei": "Put A and E to bed.",
 "Joanna": "Put the baby to bed."
 }
@@ -743,7 +711,7 @@
 "loc": "Houndstooth Coffee, 11501 Rock Rose Ave #118, Austin, TX 78758",
 "notes": "Leave at 7:45. Lucas teaches from the car at 10, 12 and 1.",
 "jobs": {
-"Lucas": "Drive. Text the Thinkery QR tickets to Yu Pei, Joanna and Thomas before you leave."
+"Lucas": "Drive. Check that Yu Pei, Joanna and Thomas have the Thinkery tickets before you leave."
 }
 },
 {
@@ -758,7 +726,7 @@
 ],
 "cat": "kids",
 "loc": "Thinkery, 1830 Simond Ave, Austin, TX 78723",
-"notes": "Leave at 7:30. Doors open at 8 for this session, which ends at 10. Lucas sends you the QR tickets. Snacks are allowed in the snack area only. Parking: McBee or Simond garage, free for 3 hours with a Metropolis account (set it up beforehand). Ride: Joanna and Yu Pei drive the three kids in the second car; Thomas takes an Uber.",
+"notes": "Leave at 7:30. Doors open at 8 for this session, which ends at 10. Lucas forwards you the QR tickets on Christmas Day. Snacks are allowed in the snack area only. Parking: McBee or Simond garage, free for 3 hours with a Metropolis account (set it up beforehand). Ride: Joanna and Yu Pei drive the three kids in the second car; Thomas takes an Uber.",
 "jobs": {
 "Yu Pei": "Drive the second car with Joanna and the three kids. Bring snacks and the diaper bag.",
 "Joanna": "Set up the free parking account beforehand. Ride with the kids.",
@@ -918,20 +886,14 @@
 "title": "Kid duty: naps, then playtime (all 3 little ones)",
 "who": [
 "Dad",
-"Thomas",
-"Samuel",
-"Hyrum",
-"Ben"
+"Thomas"
 ],
 "cat": "kids",
 "loc": "The house",
 "notes": "Naps 2:00-3:45 for E and Thomas & Joanna's little one. The ladies are out until about 7:45.",
 "jobs": {
 "Thomas": "In charge of your little one: nap, then snack.",
-"Dad": "Put E down for the nap.",
-"Samuel": "Play with A during naps. Leave at 5:10 for Loro.",
-"Hyrum": "Play with A during naps. Leave at 5:10 for Loro.",
-"Ben": "Play with A during naps."
+"Dad": "Put E down for the nap, then quiet play with A."
 }
 },
 {
@@ -951,6 +913,27 @@
 "Mom": "Drive the second car.",
 "Joanna": "Put the baby down before you leave.",
 "Yu Pei": "Put E down before you leave."
+}
+},
+{
+"date": "2026-12-26",
+"start": "15:00",
+"end": "16:10",
+"title": "Swim: Barton Springs Pool",
+"who": [
+"Samuel",
+"Hyrum",
+"Ben",
+"Lucas"
+],
+"cat": "outdoors",
+"loc": "Barton Springs Pool, 2131 William Barton Dr, Austin, TX 78746",
+"notes": "Leave at 2:35 in Lucas's car; home by 4:35. Free in winter. The water is 68 to 70 degrees all year, so it feels cold getting in. Bring swimsuits, towels, a warm layer and water shoes (the rocks are slippery). Lifeguards are on duty. Change at home if you can.",
+"jobs": {
+"Lucas": "Drive.",
+"Samuel": "Pack the towels. Back in time to leave for Loro at 5:10.",
+"Hyrum": "Stay near Ben in the water.",
+"Ben": "Stay with Lucas, Samuel or Hyrum in the water."
 }
 },
 {
@@ -1414,6 +1397,18 @@
 },
 {
 "date": "2026-12-28",
+"start": "08:45",
+"end": "08:55",
+"title": "Order the La Montaña tacos",
+"who": [
+"Lucas"
+],
+"cat": "errand",
+"loc": "",
+"notes": "Schedule pickup for 11:35 today: https://la-montana-tacos-2-austin-2.cloveronline.com/menu/all or call (737) 203-5570. Online ordering opens at 7:30. 12 Pastor/Trompo, 6 Asada, 5 Suadero, 4 Fajita de Pollo, 3 Dobladita de Queso (for the little ones) (under Antojitos). Onion, cilantro and salsa on the side. About $113 with tax."
+},
+{
+"date": "2026-12-28",
 "start": "09:00",
 "end": "11:45",
 "title": "Home with the baby (morning nap 9:30-11)",
@@ -1463,10 +1458,10 @@
 ],
 "cat": "errand",
 "loc": "La Montaña Tacos, 11212 N IH-35, Austin, TX 78753",
-"notes": "On the way home from the Capitol, so ride in the second car. Lucas orders ahead for 11:35. Home by 12:00.",
+"notes": "On the way home from the Capitol, so ride in the second car. Lucas orders that morning for 11:35. The order: 12 Pastor/Trompo, 6 Asada, 5 Suadero, 4 Fajita de Pollo, 3 Dobladita de Queso (for the little ones). Home by 12:00.",
 "jobs": {
 "Samuel": "Go in and pick up the order (it's under Lucas).",
-"Hyrum": "Check the count (30 tacos) and carry."
+"Hyrum": "Check the order against the list (27 tacos, 3 quesadillas) and carry."
 }
 },
 {
@@ -1955,7 +1950,7 @@
 },
 {
 "date": "2026-12-30",
-"start": "10:25",
+"start": "10:10",
 "end": "11:50",
 "title": "Sandbox VR: Seekers of the Shard: Dragonfire",
 "who": [
@@ -1965,9 +1960,9 @@
 ],
 "cat": "outing",
 "loc": "Sandbox VR, 3100 Esperanza Crossing #100, Austin, TX 78758",
-"notes": "Leave at 10:05 by Uber; home by 12:15. Booked under Samuel for 10:40, 3 players. Check in online before you go; Lucas sends the link. Your game starts at 10:40, so get there early to check in and gear up. It's on the corner of Rock Rose, next to Orangetheory. Wear light clothes you can move in. Phone: (940) 441-8280.",
+"notes": "Leave at 9:50 by Uber; home by 12:15. Booked under Samuel for 10:40, 3 players. Check in online before you go; the link is in Samuel's inbox. Arrive by 10:10, 30 minutes early, to check in and gear up. It's on the corner of Rock Rose, next to Orangetheory. Wear light clothes you can move in. Phone: (940) 441-8280.",
 "jobs": {
-"Samuel": "Book the Ubers. Check in online. Ask the staff for Family Friendly Mode when you arrive.",
+"Samuel": "Find the check-in link in your inbox; send it to Hyrum and Ben's parent. Call before Wednesday to ask for Family Friendly Mode. Book the Ubers.",
 "Hyrum": "Check in online. Stay with Ben.",
 "Ben": "Have a parent do your online check-in with you before Wednesday."
 }
